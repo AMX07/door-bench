@@ -1,0 +1,222 @@
+{
+  "step": 1,
+  "files": [
+    {
+      "name": "output.mp4",
+      "content_type": "video/mp4",
+      "size": 688068
+    },
+    {
+      "name": "last_frame.png",
+      "content_type": "image/png",
+      "size": 1139802
+    }
+  ],
+  "usage": [
+    {
+      "kind": "video",
+      "track": "main_video",
+      "file": "output.mp4",
+      "duration_s": 5.041666666666667,
+      "frames": 121,
+      "fps": 24.0,
+      "width": 1248,
+      "height": 704
+    }
+  ],
+  "messages": [
+    {
+      "type": "queue_update",
+      "data": {
+        "generation": [
+          {
+            "prompt": "Continuous five-second video, locked hallway camera. Two separate closed, unlocked single-swing doors with no latch. Keep both people, both door frames and the original hardware in view. Each person opens the door in front of them naturally, using the visible hardware. Show how each door swings, then hold both open.",
+            "metadata": "",
+            "frames": 121,
+            "seconds": 5.0,
+            "seed": 42,
+            "has_starting_frame": true,
+            "ready": false,
+            "prompt_mode": "rewrite",
+            "caption": null,
+            "rewrite_status": null,
+            "rewrite_reason": null
+          }
+        ],
+        "playout": [],
+        "history": []
+      }
+    },
+    {
+      "type": "state_update",
+      "data": {
+        "clip_seconds": 5.0,
+        "clip_seconds_min": 5.0,
+        "clip_seconds_max": 20.0,
+        "clip_seconds_choices": [
+          5.0,
+          6.0,
+          7.0,
+          8.0,
+          9.0,
+          10.0,
+          11.0,
+          12.0,
+          13.0,
+          14.0,
+          15.0,
+          16.0,
+          17.0,
+          18.0,
+          19.0,
+          20.0
+        ],
+        "seed": 1000,
+        "autoplay": false,
+        "flush_on_clip_end": true,
+        "aspect": "16:9",
+        "width": 1248,
+        "height": 704,
+        "playing": false,
+        "generation_queued": 1,
+        "generation_capacity": 20,
+        "playout_queued": 0,
+        "playout_capacity": 4,
+        "clips_played": 0,
+        "seconds_sent": 0.0,
+        "valid_commands": [
+          "enqueue",
+          "get_queue",
+          "get_state",
+          "move",
+          "pop",
+          "reset",
+          "set_autoplay",
+          "set_clip_seconds",
+          "set_flush_on_clip_end",
+          "set_seed"
+        ]
+      }
+    },
+    {
+      "type": "queue_update",
+      "data": {
+        "generation": [
+          {
+            "prompt": "Continuous five-second video, locked hallway camera. Two separate closed, unlocked single-swing doors with no latch. Keep both people, both door frames and the original hardware in view. Each person opens the door in front of them naturally, using the visible hardware. Show how each door swings, then hold both open.",
+            "metadata": "",
+            "frames": 121,
+            "seconds": 5.0,
+            "seed": 42,
+            "has_starting_frame": true,
+            "ready": false,
+            "prompt_mode": "rewrite",
+            "caption": "{\"video_style\":\"Photorealistic continuous locked-off shot, no cuts or camera movement.\",\"lighting\":\"Bright natural daylight from side windows, clean neutral tones, soft shadows on polished concrete floor.\",\"perspective_view\":\"Static medium-wide frontal view capturing both people, both door frames and all hardware throughout.\",\"subjects_lifecycle\":[{\"subject_id\":\"<|Subject1|>\",\"display_name\":\"Man\",\"subject_attribute\":\"Short brown hair, grey t-shirt, blue jeans, grey sneakers, black wristwatch on left wrist.\"},{\"subject_id\":\"<|Subject2|>\",\"display_name\":\"Woman\",\"subject_attribute\":\"Dark hair in ponytail, navy sweatshirt, khaki pants, white sneakers.\"}],\"init_frame_visual_description\":\"A bright hallway with white walls and polished concrete floor. Two closed single-swing doors sit side by side: a teal door on the left with a vertical brushed-steel push plate, and an orange door on the right with a black vertical pull handle. A man in a grey t-shirt and blue jeans stands with his back to camera directly before the teal door. A woman in a navy sweatshirt and khaki pants stands with her back to camera before the orange door. Both doors are fully closed. Tall windows on each side admit natural daylight.\",\"events\":[{\"event_index\":0,\"time_range_sec\":\"0 to 5\",\"event_description\":\"Both people simultaneously open their respective doors. The man presses the steel push plate on the teal door, which swings inward away from him. The woman grips the black pull handle on the orange door and draws it open toward her. Both doors swing fully open on their hinges, revealing the rooms beyond. Both people remain standing in the doorway as both doors hold open.\",\"camera_motion\":[{\"time_range_sec\":\"0 to 5\",\"camera_motion\":[\"static\"]}],\"contained_actions\":[{\"time_range_sec\":\"0 to 1.5\",\"action\":\"<|Subject1|> raises his right hand and presses the vertical brushed-steel push plate on the teal door, causing the door to begin swinging inward on its hinges.\"},{\"time_range_sec\":\"0 to 1.5\",\"action\":\"<|Subject2|> reaches forward with her right hand, grips the black vertical pull handle on the orange door, and pulls it open toward herself on its hinges.\"},{\"time_range_sec\":\"1.5 to 3.5\",\"action\":\"<|Subject1|> continues pushing the teal door fully inward until it is wide open, stepping slightly aside.\"},{\"time_range_sec\":\"1.5 to 3.5\",\"action\":\"<|Subject2|> continues pulling the orange door fully open toward her, stepping slightly aside.\"},{\"time_range_sec\":\"3.5 to 5\",\"action\":\"<|Subject1|> and <|Subject2|> stand still with both doors fully open, holding the final position.\"}]}],\"quality\":{\"video_quality\":\"Sharp, clean photorealistic rendering with stable figures and consistent door hardware.\",\"text_logos_overlays\":null,\"artifacts\":null}}",
+            "rewrite_status": "ok",
+            "rewrite_reason": null
+          }
+        ],
+        "playout": [],
+        "history": []
+      }
+    },
+    {
+      "type": "clip_generated",
+      "data": {
+        "clip": {
+          "prompt": "Continuous five-second video, locked hallway camera. Two separate closed, unlocked single-swing doors with no latch. Keep both people, both door frames and the original hardware in view. Each person opens the door in front of them naturally, using the visible hardware. Show how each door swings, then hold both open.",
+          "metadata": "",
+          "frames": 121,
+          "seconds": 5.0,
+          "seed": 42,
+          "has_starting_frame": true,
+          "ready": true,
+          "prompt_mode": "rewrite",
+          "caption": "{\"video_style\":\"Photorealistic continuous locked-off shot, no cuts or camera movement.\",\"lighting\":\"Bright natural daylight from side windows, clean neutral tones, soft shadows on polished concrete floor.\",\"perspective_view\":\"Static medium-wide frontal view capturing both people, both door frames and all hardware throughout.\",\"subjects_lifecycle\":[{\"subject_id\":\"<|Subject1|>\",\"display_name\":\"Man\",\"subject_attribute\":\"Short brown hair, grey t-shirt, blue jeans, grey sneakers, black wristwatch on left wrist.\"},{\"subject_id\":\"<|Subject2|>\",\"display_name\":\"Woman\",\"subject_attribute\":\"Dark hair in ponytail, navy sweatshirt, khaki pants, white sneakers.\"}],\"init_frame_visual_description\":\"A bright hallway with white walls and polished concrete floor. Two closed single-swing doors sit side by side: a teal door on the left with a vertical brushed-steel push plate, and an orange door on the right with a black vertical pull handle. A man in a grey t-shirt and blue jeans stands with his back to camera directly before the teal door. A woman in a navy sweatshirt and khaki pants stands with her back to camera before the orange door. Both doors are fully closed. Tall windows on each side admit natural daylight.\",\"events\":[{\"event_index\":0,\"time_range_sec\":\"0 to 5\",\"event_description\":\"Both people simultaneously open their respective doors. The man presses the steel push plate on the teal door, which swings inward away from him. The woman grips the black pull handle on the orange door and draws it open toward her. Both doors swing fully open on their hinges, revealing the rooms beyond. Both people remain standing in the doorway as both doors hold open.\",\"camera_motion\":[{\"time_range_sec\":\"0 to 5\",\"camera_motion\":[\"static\"]}],\"contained_actions\":[{\"time_range_sec\":\"0 to 1.5\",\"action\":\"<|Subject1|> raises his right hand and presses the vertical brushed-steel push plate on the teal door, causing the door to begin swinging inward on its hinges.\"},{\"time_range_sec\":\"0 to 1.5\",\"action\":\"<|Subject2|> reaches forward with her right hand, grips the black vertical pull handle on the orange door, and pulls it open toward herself on its hinges.\"},{\"time_range_sec\":\"1.5 to 3.5\",\"action\":\"<|Subject1|> continues pushing the teal door fully inward until it is wide open, stepping slightly aside.\"},{\"time_range_sec\":\"1.5 to 3.5\",\"action\":\"<|Subject2|> continues pulling the orange door fully open toward her, stepping slightly aside.\"},{\"time_range_sec\":\"3.5 to 5\",\"action\":\"<|Subject1|> and <|Subject2|> stand still with both doors fully open, holding the final position.\"}]}],\"quality\":{\"video_quality\":\"Sharp, clean photorealistic rendering with stable figures and consistent door hardware.\",\"text_logos_overlays\":null,\"artifacts\":null}}",
+          "rewrite_status": "ok",
+          "rewrite_reason": null
+        }
+      }
+    },
+    {
+      "type": "queue_update",
+      "data": {
+        "generation": [],
+        "playout": [
+          {
+            "prompt": "Continuous five-second video, locked hallway camera. Two separate closed, unlocked single-swing doors with no latch. Keep both people, both door frames and the original hardware in view. Each person opens the door in front of them naturally, using the visible hardware. Show how each door swings, then hold both open.",
+            "metadata": "",
+            "frames": 121,
+            "seconds": 5.0,
+            "seed": 42,
+            "has_starting_frame": true,
+            "ready": true,
+            "prompt_mode": "rewrite",
+            "caption": "{\"video_style\":\"Photorealistic continuous locked-off shot, no cuts or camera movement.\",\"lighting\":\"Bright natural daylight from side windows, clean neutral tones, soft shadows on polished concrete floor.\",\"perspective_view\":\"Static medium-wide frontal view capturing both people, both door frames and all hardware throughout.\",\"subjects_lifecycle\":[{\"subject_id\":\"<|Subject1|>\",\"display_name\":\"Man\",\"subject_attribute\":\"Short brown hair, grey t-shirt, blue jeans, grey sneakers, black wristwatch on left wrist.\"},{\"subject_id\":\"<|Subject2|>\",\"display_name\":\"Woman\",\"subject_attribute\":\"Dark hair in ponytail, navy sweatshirt, khaki pants, white sneakers.\"}],\"init_frame_visual_description\":\"A bright hallway with white walls and polished concrete floor. Two closed single-swing doors sit side by side: a teal door on the left with a vertical brushed-steel push plate, and an orange door on the right with a black vertical pull handle. A man in a grey t-shirt and blue jeans stands with his back to camera directly before the teal door. A woman in a navy sweatshirt and khaki pants stands with her back to camera before the orange door. Both doors are fully closed. Tall windows on each side admit natural daylight.\",\"events\":[{\"event_index\":0,\"time_range_sec\":\"0 to 5\",\"event_description\":\"Both people simultaneously open their respective doors. The man presses the steel push plate on the teal door, which swings inward away from him. The woman grips the black pull handle on the orange door and draws it open toward her. Both doors swing fully open on their hinges, revealing the rooms beyond. Both people remain standing in the doorway as both doors hold open.\",\"camera_motion\":[{\"time_range_sec\":\"0 to 5\",\"camera_motion\":[\"static\"]}],\"contained_actions\":[{\"time_range_sec\":\"0 to 1.5\",\"action\":\"<|Subject1|> raises his right hand and presses the vertical brushed-steel push plate on the teal door, causing the door to begin swinging inward on its hinges.\"},{\"time_range_sec\":\"0 to 1.5\",\"action\":\"<|Subject2|> reaches forward with her right hand, grips the black vertical pull handle on the orange door, and pulls it open toward herself on its hinges.\"},{\"time_range_sec\":\"1.5 to 3.5\",\"action\":\"<|Subject1|> continues pushing the teal door fully inward until it is wide open, stepping slightly aside.\"},{\"time_range_sec\":\"1.5 to 3.5\",\"action\":\"<|Subject2|> continues pulling the orange door fully open toward her, stepping slightly aside.\"},{\"time_range_sec\":\"3.5 to 5\",\"action\":\"<|Subject1|> and <|Subject2|> stand still with both doors fully open, holding the final position.\"}]}],\"quality\":{\"video_quality\":\"Sharp, clean photorealistic rendering with stable figures and consistent door hardware.\",\"text_logos_overlays\":null,\"artifacts\":null}}",
+            "rewrite_status": "ok",
+            "rewrite_reason": null
+          }
+        ],
+        "history": []
+      }
+    },
+    {
+      "type": "state_update",
+      "data": {
+        "clip_seconds": 5.0,
+        "clip_seconds_min": 5.0,
+        "clip_seconds_max": 20.0,
+        "clip_seconds_choices": [
+          5.0,
+          6.0,
+          7.0,
+          8.0,
+          9.0,
+          10.0,
+          11.0,
+          12.0,
+          13.0,
+          14.0,
+          15.0,
+          16.0,
+          17.0,
+          18.0,
+          19.0,
+          20.0
+        ],
+        "seed": 1000,
+        "autoplay": false,
+        "flush_on_clip_end": true,
+        "aspect": "16:9",
+        "width": 1248,
+        "height": 704,
+        "playing": false,
+        "generation_queued": 0,
+        "generation_capacity": 20,
+        "playout_queued": 1,
+        "playout_capacity": 4,
+        "clips_played": 0,
+        "seconds_sent": 0.0,
+        "valid_commands": [
+          "enqueue",
+          "get_queue",
+          "get_state",
+          "move",
+          "play",
+          "pop",
+          "reset",
+          "set_autoplay",
+          "set_clip_seconds",
+          "set_flush_on_clip_end",
+          "set_seed"
+        ]
+      }
+    }
+  ],
+  "error": null,
+  "save_error": null,
+  "timings": {
+    "generate_s": 8.227386231999844,
+    "encode_s": 0.47420054487884045
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "model": "reactor/fast-pan2",
+  "input": {
+    "prompt": "One five-second, real-time close-up, fixed camera, no cuts. The person opens the Coke can by steadying the can with the left hand and lifting the back ring of the silver tab with the right index finger.",
+    "seed": 42,
+    "seconds": 5,
+    "prompt_mode": "rewrite"
+  },
+  "image_sha256": "c4ce1320a84c5f670122dba3780674a930e627dff84cec123d07a31145f555ae"
+}

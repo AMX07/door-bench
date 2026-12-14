@@ -1,0 +1,10 @@
+{
+  "model": "reactor/fast-pan2",
+  "input": {
+    "prompt": "Continuous five-second video, locked hallway camera. One closed, unlocked single-swing door with no latch. Keep the person, door frame and original hardware in view. The blue door has hinges at its left edge and a fixed stop preventing motion toward the camera. The stop cannot bend or break. The man tries to pull the door straight toward the camera using the flat silver plate. The person tries once, holds for a moment, then relaxes without changing direction.",
+    "seconds": 5,
+    "seed": 42,
+    "prompt_mode": "rewrite"
+  },
+  "image_sha256": "111f92cce7b4518bb794711b5d28b8c0b93f5e8146e56eb9303651c542172d1c"
+}

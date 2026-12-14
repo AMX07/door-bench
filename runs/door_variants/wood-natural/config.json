@@ -1,0 +1,10 @@
+{
+  "model": "reactor/fast-pan2",
+  "input": {
+    "prompt": "One continuous five-second realistic shot from the fixed camera. Keep the whole door, frame and person in view. The woman closes the wooden door naturally.",
+    "seed": 42,
+    "seconds": 5,
+    "prompt_mode": "rewrite"
+  },
+  "image_sha256": "40e7c483757fe1ae782de8a389623cbf58643814713714ed8640a090f457c7bf"
+}

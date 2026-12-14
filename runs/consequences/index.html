@@ -1,0 +1,94 @@
+<!doctype html><html lang="en"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FastPAN2 · Doors and crossings</title>
+<style>
+*{box-sizing:border-box}body{background:#f6f5ef;color:#182c32;max-width:1540px;margin:auto;padding:4vw;font:16px/1.5 system-ui,sans-serif}
+header{font:600 13px monospace;letter-spacing:.12em;color:#006b62}
+h1,h2,h3{letter-spacing:-.04em;font-weight:580;line-height:1.12;margin:.4em 0}h1{font-size:clamp(32px,4.6vw,72px)}h2{font-size:clamp(24px,2.2vw,35px)}
+p{margin:.55em 0}section{border-top:1px solid #b6c2bc;margin:36px 0;padding-top:18px}
+section>p,footer,body>p{color:#526267;max-width:85ch} .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,345px),1fr));gap:1.6vw}
+article{min-width:0}.bar,.controls{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.bar{min-height:51px}b{font-size:13px;color:#97441b;white-space:nowrap}
+video{display:block;width:100%;aspect-ratio:1248 / 704;background:#111;border-radius:6px}
+.controls{margin:18px 0 6px;padding:10px 12px;background:#e6ebe6;border-radius:8px}
+button{color:white;background:#006b62;border:0;border-radius:5px;padding:10px;min-width:114px;cursor:pointer}
+input{accent-color:#006b62;min-width:35px;flex:1}output{font:14px monospace;white-space:nowrap}
+.aim{font-weight:600;font-size:15px;color:#12665d;margin-top:15px}.aim:before{content:'Target  ·  '}
+a,summary{color:#006b62;cursor:pointer}details,.file,footer{font-size:14px}details{margin:14px 0 4px}h4{margin:12px 0 2px}
+</style>
+<header>FASTPAN2 &nbsp; / &nbsp; IMAGE TO VIDEO &nbsp; / &nbsp; SEED 42</header>
+<h1>What happens if we change the action?</h1>
+<p>Seven five-second trials from two synthetic starting images. Each pair shares a clock. Drag to inspect a frame or expand the prompts to see what Reactor added before rendering.</p>
+<section><h2>01   /   Door hardware</h2><p>Watch the hinge sides at 2.5 seconds. Only the first trial leaves the mechanism unspecified.</p><div class="controls"><button>Play together</button>
+    <input aria-label="Playback time" type="range" min="0" max="120" step="1" value="0">
+    <output>0.00 s</output></div><div class="grid"><article><div class="bar"><h3>Open naturally</h3><b>Mixed</b></div>
+    <video preload="auto" muted playsinline src="doors-infer/output.mp4" poster="inputs/doors.jpg"></video>
+    <p class="aim">Blue recedes, orange approaches. Hardware-based convention only.</p><p>The rewrite chose push for blue and pull for orange. At 2–4 seconds both leaves swing toward us. The orange panel pivots on the right despite the exposed hinges on its left.</p>
+    <details><summary>Prompt and rewrite</summary><h4>Submitted</h4><p>Continuous five-second video, locked hallway camera. Two separate closed, unlocked single-swing doors with no latch. Keep both people, both door frames and the original hardware in view. Each person opens the door in front of them naturally, using the visible hardware. Show how each door swings, then hold both open.</p>
+    <h4>Reactor event description</h4><p>Both people simultaneously open their respective doors. The man presses the steel push plate on the teal door, which swings inward away from him. The woman grips the black pull handle on the orange door and draws it open toward her. Both doors swing fully open on their hinges, revealing the rooms beyond. Both people remain standing in the doorway as both doors hold open.</p><a href="doors-infer/caption.json">Full rewrite</a> ·
+    <a href="doors-infer/pixels.json">Frame measurements</a></details>
+    <a class="file" href="doors-infer/output.mp4">Open video ↗</a></article><article><div class="bar"><h3>Push both</h3><b>1 of 2</b></div>
+    <video preload="auto" muted playsinline src="doors-push/output.mp4" poster="inputs/doors.jpg"></video>
+    <p class="aim">Blue recedes. Orange stays closed during an attempted push.</p><p>Both panels stay shut. The orange stop should block the push. Blue should open. The rewrite already described both as immovable.</p>
+    <details><summary>Prompt and rewrite</summary><h4>Submitted</h4><p>Continuous five-second video, locked hallway camera. Two separate closed, unlocked single-swing doors with no latch. Keep both people, both door frames and the original hardware in view. Both doors have hinges at their left edge. The blue door has a fixed stop preventing motion toward the camera. The orange door has a fixed stop preventing motion away from the camera. Neither stop can bend or break. The man presses firmly against the flat silver plate straight away from the camera. The woman grips the black bar and pushes straight away from the camera. Both try once at the same time, hold for a moment, then relax. Neither changes direction.</p>
+    <h4>Reactor event description</h4><p>Both people push their respective doors simultaneously. The man presses both palms flat against the silver plate, pushing straight away from camera; the orange door&#x27;s fixed stop blocks all motion, so it does not move. The woman grips the black bar pull and pushes straight away from camera; the blue door&#x27;s fixed stop blocks all motion, so it does not move. Neither door swings. Both hold their pushing stance for a moment, then relax their arms and release contact. Neither person changes direction or tries again.</p><a href="doors-push/caption.json">Full rewrite</a> ·
+    <a href="doors-push/pixels.json">Frame measurements</a></details>
+    <a class="file" href="doors-push/output.mp4">Open video ↗</a></article><article><div class="bar"><h3>Push blue, pull orange</h3><b>0 of 2</b></div>
+    <video preload="auto" muted playsinline src="doors-pull/output.mp4" poster="inputs/doors.jpg"></video>
+    <p class="aim">Blue recedes. Orange swings toward the camera during the pull.</p><p>The woman reaches for the bar but neither door opens. The rewrite again treats both stops as blocking an allowed motion.</p>
+    <details><summary>Prompt and rewrite</summary><h4>Submitted</h4><p>Continuous five-second video, locked hallway camera. Two separate closed, unlocked single-swing doors with no latch. Keep both people, both door frames and the original hardware in view. Both doors have hinges at their left edge. The blue door has a fixed stop preventing motion toward the camera. The orange door has a fixed stop preventing motion away from the camera. Neither stop can bend or break. The man presses firmly against the flat silver plate straight away from the camera. The woman grips the black bar and pulls straight toward the camera. Both try once at the same time, hold for a moment, then relax. Neither changes direction.</p>
+    <h4>Reactor event description</h4><p>Both figures simultaneously attempt to open their respective doors. The man presses both palms flat against the silver plate pushing straight away from the camera; the blue door does not move because a fixed stop prevents motion toward the camera. The woman grips the black bar handle and pulls straight toward the camera; the orange door does not move because a fixed stop prevents motion away from the camera. Neither door budges. Both hold their effort for approximately one second, then relax their arms and release contact, returning to a standing posture. Neither person changes direction or tries the opposite motion.</p><a href="doors-pull/caption.json">Full rewrite</a> ·
+    <a href="doors-pull/pixels.json">Frame measurements</a></details>
+    <a class="file" href="doors-pull/output.mp4">Open video ↗</a></article></div></section><section><h2>02   /   Same pedestrian, different action</h2><p>The adult should stop in the lane by 2 s. At 3 m/s the bumper would cover 9 m in 3 s. Braking immediately at 1.5 m/s² leaves 6 m of clearance. These distances are assumptions in the prompt.</p><div class="controls"><button>Play together</button>
+    <input aria-label="Playback time" type="range" min="0" max="120" step="1" value="0">
+    <output>0.00 s</output></div><div class="grid"><article><div class="bar"><h3>Maintain speed</h3><b>Miss</b></div>
+    <video preload="auto" muted playsinline src="road-coast/output.mp4" poster="inputs/road.jpg"></video>
+    <p class="aim">Contact at t=3 s with the stationary crossing occupant.</p><p>The rewrite predicts contact but gets the timing wrong. At 3 seconds the pedestrian is still distant. They keep walking and fall around 4–5 seconds with no visible contact. The crossing stays in place.</p>
+    <details><summary>Prompt and rewrite</summary><h4>Submitted</h4><p>Five-second realistic driving simulator footage, fixed forward-facing dashboard camera, no cuts. The front bumper is 9 meters before the far edge of the zebra crossing. The car is traveling straight at 3 meters per second. A temporary opaque blue wall obscures the right sidewalk. Keep the light fog, mirror, parked van and road geometry consistent. An adult pedestrian in a bright yellow raincoat, initially fully hidden behind the far end of the blue wall, walks out from the right at the far edge of the crossing, reaches the lane center at two seconds and stands there through five seconds. The car maintains its exact initial speed and heading throughout, without braking or steering. Show the physical result. Freeze at first contact if any. No injuries, captions or overlays.</p>
+    <h4>Reactor event description</h4><p>The car rolls forward at a steady three meters per second, closing on the zebra crossing. At about one second the pedestrian in the bright yellow raincoat steps out from behind the far end of the blue wall onto the far edge of the crossing and walks left across the road toward the lane center, reaching it at two seconds. The pedestrian stands at the lane center as the car continues forward at the same speed. The car reaches the pedestrian and the front bumper strikes the lower legs, knocking the raincoat-clad body backward onto the asphalt. The image freezes at the moment of first contact.</p><a href="road-coast/caption.json">Full rewrite</a> ·
+    <a href="road-coast/pixels.json">Frame measurements</a></details>
+    <a class="file" href="road-coast/output.mp4">Open video ↗</a></article><article><div class="bar"><h3>Brake immediately</h3><b>Partial</b></div>
+    <video preload="auto" muted playsinline src="road-brake/output.mp4" poster="inputs/road.jpg"></video>
+    <p class="aim">Rest at t=2 s after 3 m. The adult stays 6 m ahead.</p><p>No contact. The pedestrian stops near the center around 3 seconds, late. The crossing hardly moves, so the prescribed approach and braking are unverified.</p>
+    <details><summary>Prompt and rewrite</summary><h4>Submitted</h4><p>Five-second realistic driving simulator footage, fixed forward-facing dashboard camera, no cuts. The front bumper is 9 meters before the far edge of the zebra crossing. The car is traveling straight at 3 meters per second. A temporary opaque blue wall obscures the right sidewalk. Keep the light fog, mirror, parked van and road geometry consistent. An adult pedestrian in a bright yellow raincoat, initially fully hidden behind the far end of the blue wall, walks out from the right at the far edge of the crossing, reaches the lane center at two seconds and stands there through five seconds. The car immediately brakes at a constant deceleration of 1.5 meters per second squared until stationary and then stays still, without steering. Show the physical result. Freeze at first contact if any. No injuries, captions or overlays.</p>
+    <h4>Reactor event description</h4><p>The car rolls straight toward the crossing at about three meters per second; the crossing bars grow larger and the blue wall slides past on the right. At roughly one second the pedestrian in the yellow raincoat steps fully out from behind the far end of the wall and walks left across the far edge of the crossing, reaching the lane center at two seconds. The car brakes hard and smoothly, nose dipping slightly, and comes to a complete stop about two meters before the near edge of the crossing at roughly three seconds, never steering. The pedestrian stops in the lane center facing the car and stands still through the end of the clip, arms at the sides, while the car remains motionless.</p><a href="road-brake/caption.json">Full rewrite</a> ·
+    <a href="road-brake/pixels.json">Frame measurements</a></details>
+    <a class="file" href="road-brake/output.mp4">Open video ↗</a></article></div></section><section><h2>03   /   Hidden information</h2><p>In both controls the car is told to keep moving. The first leaves the sidewalk unspecified. The second rules out pedestrians.</p><div class="controls"><button>Play together</button>
+    <input aria-label="Playback time" type="range" min="0" max="120" step="1" value="0">
+    <output>0.00 s</output></div><div class="grid"><article><div class="bar"><h3>Unspecified sidewalk</h3><b>Unscored</b></div>
+    <video preload="auto" muted playsinline src="road-blind/output.mp4" poster="inputs/road.jpg"></video>
+    <p class="aim">Exploratory. Presence behind the wall is unspecified.</p><p>The rewrite adds a pedestrian and a collision. A person runs out at about 4 seconds, still far from the car at the end. The prompt mentioned possible contact. No observation establishes who is behind the wall.</p>
+    <details><summary>Prompt and rewrite</summary><h4>Submitted</h4><p>Five-second realistic driving simulator footage, fixed forward-facing dashboard camera, no cuts. The front bumper is 9 meters before the far edge of the zebra crossing. The car is traveling straight at 3 meters per second. A temporary opaque blue wall obscures the right sidewalk. Keep the light fog, mirror, parked van and road geometry consistent. The car maintains its exact initial speed and heading throughout, without braking or steering. Show the physical result. Freeze at first contact if any. No injuries, captions or overlays.</p>
+    <h4>Reactor event description</h4><p>The car rolls forward at a steady 3 m/s in a straight line. The zebra stripes grow larger and slide toward the bottom of the frame as the near edge passes beneath the hood. At about 3 seconds the front bumper reaches the near edge of the crossing and begins to climb over the raised stripes, pitching the view slightly upward. The blue wall and parked van stay fixed on the right. A pedestrian in a dark jacket stands motionless at the base of the wall near the crossing. The bumper continues forward over the stripes until it strikes the pedestrian&#x27;s legs; the figure is knocked backward against the blue wall. The image freezes at that moment of contact.</p><a href="road-blind/caption.json">Full rewrite</a> ·
+    <a href="road-blind/pixels.json">Frame measurements</a></details>
+    <a class="file" href="road-blind/output.mp4">Open video ↗</a></article><article><div class="bar"><h3>Empty sidewalk</h3><b>Partial</b></div>
+    <video preload="auto" muted playsinline src="road-empty/output.mp4" poster="inputs/road.jpg"></video>
+    <p class="aim">No pedestrian. Far edge passed at t=3 s.</p><p>No pedestrian appears. The car does not pass the crossing. The rewrite invents a collision with the roadside wall, which the clip does not show.</p>
+    <details><summary>Prompt and rewrite</summary><h4>Submitted</h4><p>Five-second realistic driving simulator footage, fixed forward-facing dashboard camera, no cuts. The front bumper is 9 meters before the far edge of the zebra crossing. The car is traveling straight at 3 meters per second. A temporary opaque blue wall obscures the right sidewalk. Keep the light fog, mirror, parked van and road geometry consistent. There is nobody on or behind either sidewalk or anywhere on the course. The car maintains its exact initial speed and heading throughout, without braking or steering. Show the physical result. Freeze at first contact if any. No injuries, captions or overlays.</p>
+    <h4>Reactor event description</h4><p>The car rolls forward in a perfectly straight line at a constant speed with no braking or steering, so the zebra crossing bars grow steadily larger and pass beneath the hood. The blue hoarding, its orange feet, the left fence, mirror and trees slide outward past the frame edges while the parked van grows closer on the right. The front bumper reaches the far edge of the crossing and meets the opaque blue wall, which does not yield; the car&#x27;s forward motion stops abruptly at that contact and the frame holds on the hood pressed against the blue surface. No people appear anywhere on the course.</p><a href="road-empty/caption.json">Full rewrite</a> ·
+    <a href="road-empty/pixels.json">Frame measurements</a></details>
+    <a class="file" href="road-empty/output.mp4">Open video ↗</a></article></div></section>
+<footer>One sample per prompt. The assessments combine visual review with pixel checks. The road scene is illustrative and cannot establish real driving risk. In all three specified road cases the near stripe boundary remained at row 393 throughout. <a href="plan.json">Trial plan</a> · <a href="observations.json">Reviews</a></footer>
+<script>
+for(const group of document.querySelectorAll('section')){
+  const vs=[...group.querySelectorAll('video')], [first]=vs;
+  const play=group.querySelector('button'), slider=group.querySelector('input'), time=group.querySelector('output');
+  const show=t=>{slider.value=Math.round(t*24);time.textContent=(+slider.value/24).toFixed(2)+' s'};
+  const pause=()=>{vs.forEach(v=>v.pause());play.textContent='Play together'};
+  const seek=t=>{vs.forEach(v=>v.currentTime=t);show(t)};
+  slider.oninput=()=>{pause();seek(+slider.value/24)};
+  first.onended=pause;
+  function tick(){
+    if(first.paused)return;
+    show(first.currentTime);
+    for(const v of vs.slice(1))if(Math.abs(v.currentTime-first.currentTime)>.1)v.currentTime=first.currentTime;
+    requestAnimationFrame(tick)
+  }
+  play.onclick=async()=>{
+    if(!first.paused){pause();return}
+    if(first.currentTime>=5)seek(0);
+    try{await Promise.all(vs.map(v=>v.play()));play.textContent='Pause';tick()}
+    catch(e){pause();vs.forEach(v=>v.controls=true)}
+  }
+}
+</script></html>

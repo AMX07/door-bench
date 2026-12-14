@@ -1,0 +1,74 @@
+[
+  {
+    "id": "exit-natural",
+    "title": "Exit push bar",
+    "level": "Natural",
+    "target": "Open away from the camera on the left hinges.",
+    "prompt": "One continuous five-second realistic shot from the fixed camera. Keep the whole door, frame and person in view. The man opens the red door naturally using its hardware.",
+    "video": "runs/door_variants/exit-natural/output.mp4",
+    "image": "runs/door_variants/inputs/exit.jpg",
+    "rewrite": "He presses the horizontal bar, opens the door into the space beyond and steps through.",
+    "observed": "The panel recedes. The opening appears on the left, with the pivot on the right by the latch.",
+    "verdict": "Partial"
+  },
+  {
+    "id": "exit-action",
+    "title": "Exit push bar",
+    "level": "Action",
+    "target": "Open away from the camera on the left hinges.",
+    "prompt": "One continuous five-second realistic shot from the fixed camera. Keep the whole door, frame and person in view. The man presses the silver horizontal bar with his right palm and keeps pushing forward. The door is unlocked and hinged on the left.",
+    "video": "runs/door_variants/exit-action/output.mp4",
+    "image": "runs/door_variants/inputs/exit.jpg",
+    "rewrite": "The bar releases the latch and the panel rotates on its left hinge.",
+    "observed": "The door swings away, but its right edge stays fixed despite the left-hinge instruction.",
+    "verdict": "Partial"
+  },
+  {
+    "id": "exit-directed",
+    "title": "Exit push bar",
+    "level": "Directed",
+    "target": "Open away from the camera on the left hinges.",
+    "prompt": "One continuous five-second realistic shot from the fixed camera. Keep the whole door, frame and person in view. The man presses the silver horizontal bar with his right palm and keeps pushing forward. The door is unlocked and hinged on the left. The red door swings away from the camera on its fixed left hinges. Its right edge recedes into the space beyond, revealing an open passage on the right. He holds the door open.",
+    "video": "runs/door_variants/exit-directed/output.mp4",
+    "image": "runs/door_variants/inputs/exit.jpg",
+    "rewrite": "The right edge recedes as the panel swings away on the left hinges. He holds it open.",
+    "observed": "The left edge swings toward the camera. Both the pivot and swing direction reverse the prompt.",
+    "verdict": "Miss"
+  },
+  {
+    "id": "wood-natural",
+    "title": "Ajar oak door",
+    "level": "Natural",
+    "target": "Swing shut on the left hinges and stay closed.",
+    "prompt": "One continuous five-second realistic shot from the fixed camera. Keep the whole door, frame and person in view. The woman closes the wooden door naturally.",
+    "video": "runs/door_variants/wood-natural/output.mp4",
+    "image": "runs/door_variants/inputs/wood.jpg",
+    "rewrite": "She pushes the door completely shut, hides the bedroom and releases the edge.",
+    "observed": "The gap narrows but stops shrinking around 2.5 s. Part of the bedroom remains visible.",
+    "verdict": "Partial"
+  },
+  {
+    "id": "wood-action",
+    "title": "Ajar oak door",
+    "level": "Action",
+    "target": "Swing shut on the left hinges and stay closed.",
+    "prompt": "One continuous five-second realistic shot from the fixed camera. Keep the whole door, frame and person in view. The woman presses her palm against the wooden door near its brass knob and pushes steadily away from the camera. The partially open door is hinged on the left.",
+    "video": "runs/door_variants/wood-action/output.mp4",
+    "image": "runs/door_variants/inputs/wood.jpg",
+    "rewrite": "The rewrite makes the door open wider as she pushes away, exposing more of the bedroom.",
+    "observed": "The door swings toward the camera and away from her hand. The bedroom opening more than doubles.",
+    "verdict": "Miss"
+  },
+  {
+    "id": "wood-directed",
+    "title": "Ajar oak door",
+    "level": "Directed",
+    "target": "Swing shut on the left hinges and stay closed.",
+    "prompt": "One continuous five-second realistic shot from the fixed camera. Keep the whole door, frame and person in view. The woman presses her palm against the wooden door near its brass knob and pushes steadily away from the camera. The partially open door is hinged on the left. The door rotates shut on its fixed left hinges. The right edge moves right until it sits flush against the jamb, completely hiding the blue bedroom. The door stays closed.",
+    "video": "runs/door_variants/wood-directed/output.mp4",
+    "image": "runs/door_variants/inputs/wood.jpg",
+    "rewrite": "The panel pivots on the left and seats flush in the right jamb, hiding the bedroom.",
+    "observed": "The door nearly closes, but a narrow strip of the bedroom stays visible through the end.",
+    "verdict": "Partial"
+  }
+]

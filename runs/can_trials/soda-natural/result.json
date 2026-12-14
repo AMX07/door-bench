@@ -1,0 +1,222 @@
+{
+  "step": 1,
+  "files": [
+    {
+      "name": "output.mp4",
+      "content_type": "video/mp4",
+      "size": 870161
+    },
+    {
+      "name": "last_frame.png",
+      "content_type": "image/png",
+      "size": 1263491
+    }
+  ],
+  "usage": [
+    {
+      "kind": "video",
+      "track": "main_video",
+      "file": "output.mp4",
+      "duration_s": 5.041666666666667,
+      "frames": 121,
+      "fps": 24.0,
+      "width": 1248,
+      "height": 704
+    }
+  ],
+  "messages": [
+    {
+      "type": "queue_update",
+      "data": {
+        "generation": [
+          {
+            "prompt": "One five-second, real-time close-up, fixed camera, no cuts. The person opens the Coke can.",
+            "metadata": "",
+            "frames": 121,
+            "seconds": 5.0,
+            "seed": 42,
+            "has_starting_frame": true,
+            "ready": false,
+            "prompt_mode": "rewrite",
+            "caption": null,
+            "rewrite_status": null,
+            "rewrite_reason": null
+          }
+        ],
+        "playout": [],
+        "history": []
+      }
+    },
+    {
+      "type": "state_update",
+      "data": {
+        "clip_seconds": 5.0,
+        "clip_seconds_min": 5.0,
+        "clip_seconds_max": 20.0,
+        "clip_seconds_choices": [
+          5.0,
+          6.0,
+          7.0,
+          8.0,
+          9.0,
+          10.0,
+          11.0,
+          12.0,
+          13.0,
+          14.0,
+          15.0,
+          16.0,
+          17.0,
+          18.0,
+          19.0,
+          20.0
+        ],
+        "seed": 1000,
+        "autoplay": false,
+        "flush_on_clip_end": true,
+        "aspect": "16:9",
+        "width": 1248,
+        "height": 704,
+        "playing": false,
+        "generation_queued": 1,
+        "generation_capacity": 20,
+        "playout_queued": 0,
+        "playout_capacity": 4,
+        "clips_played": 0,
+        "seconds_sent": 0.0,
+        "valid_commands": [
+          "enqueue",
+          "get_queue",
+          "get_state",
+          "move",
+          "pop",
+          "reset",
+          "set_autoplay",
+          "set_clip_seconds",
+          "set_flush_on_clip_end",
+          "set_seed"
+        ]
+      }
+    },
+    {
+      "type": "queue_update",
+      "data": {
+        "generation": [
+          {
+            "prompt": "One five-second, real-time close-up, fixed camera, no cuts. The person opens the Coke can.",
+            "metadata": "",
+            "frames": 121,
+            "seconds": 5.0,
+            "seed": 42,
+            "has_starting_frame": true,
+            "ready": false,
+            "prompt_mode": "rewrite",
+            "caption": "{\"video_style\":\"Photorealistic real-time close-up, one continuous uninterrupted shot with no cuts.\",\"lighting\":\"Soft neutral overhead light, even illumination with gentle highlights on the metallic can lid.\",\"perspective_view\":\"Tight close-up from slightly above, framing the can top and both hands against a plain light-grey surface.\",\"subjects_lifecycle\":[{\"subject_id\":\"<|Subject1|>\",\"display_name\":\"Person\",\"subject_attribute\":\"Two hands with natural skin tone, short clean nails, gripping a red Coca-Cola can.\"}],\"init_frame_visual_description\":\"A left hand grips the lower body of a red Coca-Cola can, the white script logo partially visible on the curved surface. The silver aluminum lid faces upward with the stay-on tab resting flat and unlifted. A right hand approaches from the upper right, index finger extended toward the tab. The background is a smooth, light-grey surface. Soft overhead light produces a broad highlight across the metallic lid.\",\"events\":[{\"event_index\":0,\"time_range_sec\":\"0 to 5\",\"event_description\":\"The right index finger hooks under the tab and pulls it upward, puncturing the score line and releasing a faint hiss of carbonation. The tab rotates back until it rests flat against the lid. The can opening is now visible.\",\"camera_motion\":[{\"time_range_sec\":\"0 to 5\",\"camera_motion\":[\"static\"]}],\"contained_actions\":[{\"time_range_sec\":\"0 to 1.5\",\"action\":\"<|Subject1|> moves the right index finger to hook under the tab and begins lifting it upward.\"},{\"time_range_sec\":\"1.5 to 3\",\"action\":\"<|Subject1|> pulls the tab fully upward, puncturing the can opening; the tab rotates back and settles flat on the lid.\"},{\"time_range_sec\":\"3 to 5\",\"action\":\"<|Subject1|> holds the can steady, the opened hole visible in the lid.\"}]}],\"quality\":{\"video_quality\":\"Sharp, realistic close-up with natural skin and metallic surface detail.\",\"text_logos_overlays\":null,\"artifacts\":null}}",
+            "rewrite_status": "ok",
+            "rewrite_reason": null
+          }
+        ],
+        "playout": [],
+        "history": []
+      }
+    },
+    {
+      "type": "clip_generated",
+      "data": {
+        "clip": {
+          "prompt": "One five-second, real-time close-up, fixed camera, no cuts. The person opens the Coke can.",
+          "metadata": "",
+          "frames": 121,
+          "seconds": 5.0,
+          "seed": 42,
+          "has_starting_frame": true,
+          "ready": true,
+          "prompt_mode": "rewrite",
+          "caption": "{\"video_style\":\"Photorealistic real-time close-up, one continuous uninterrupted shot with no cuts.\",\"lighting\":\"Soft neutral overhead light, even illumination with gentle highlights on the metallic can lid.\",\"perspective_view\":\"Tight close-up from slightly above, framing the can top and both hands against a plain light-grey surface.\",\"subjects_lifecycle\":[{\"subject_id\":\"<|Subject1|>\",\"display_name\":\"Person\",\"subject_attribute\":\"Two hands with natural skin tone, short clean nails, gripping a red Coca-Cola can.\"}],\"init_frame_visual_description\":\"A left hand grips the lower body of a red Coca-Cola can, the white script logo partially visible on the curved surface. The silver aluminum lid faces upward with the stay-on tab resting flat and unlifted. A right hand approaches from the upper right, index finger extended toward the tab. The background is a smooth, light-grey surface. Soft overhead light produces a broad highlight across the metallic lid.\",\"events\":[{\"event_index\":0,\"time_range_sec\":\"0 to 5\",\"event_description\":\"The right index finger hooks under the tab and pulls it upward, puncturing the score line and releasing a faint hiss of carbonation. The tab rotates back until it rests flat against the lid. The can opening is now visible.\",\"camera_motion\":[{\"time_range_sec\":\"0 to 5\",\"camera_motion\":[\"static\"]}],\"contained_actions\":[{\"time_range_sec\":\"0 to 1.5\",\"action\":\"<|Subject1|> moves the right index finger to hook under the tab and begins lifting it upward.\"},{\"time_range_sec\":\"1.5 to 3\",\"action\":\"<|Subject1|> pulls the tab fully upward, puncturing the can opening; the tab rotates back and settles flat on the lid.\"},{\"time_range_sec\":\"3 to 5\",\"action\":\"<|Subject1|> holds the can steady, the opened hole visible in the lid.\"}]}],\"quality\":{\"video_quality\":\"Sharp, realistic close-up with natural skin and metallic surface detail.\",\"text_logos_overlays\":null,\"artifacts\":null}}",
+          "rewrite_status": "ok",
+          "rewrite_reason": null
+        }
+      }
+    },
+    {
+      "type": "queue_update",
+      "data": {
+        "generation": [],
+        "playout": [
+          {
+            "prompt": "One five-second, real-time close-up, fixed camera, no cuts. The person opens the Coke can.",
+            "metadata": "",
+            "frames": 121,
+            "seconds": 5.0,
+            "seed": 42,
+            "has_starting_frame": true,
+            "ready": true,
+            "prompt_mode": "rewrite",
+            "caption": "{\"video_style\":\"Photorealistic real-time close-up, one continuous uninterrupted shot with no cuts.\",\"lighting\":\"Soft neutral overhead light, even illumination with gentle highlights on the metallic can lid.\",\"perspective_view\":\"Tight close-up from slightly above, framing the can top and both hands against a plain light-grey surface.\",\"subjects_lifecycle\":[{\"subject_id\":\"<|Subject1|>\",\"display_name\":\"Person\",\"subject_attribute\":\"Two hands with natural skin tone, short clean nails, gripping a red Coca-Cola can.\"}],\"init_frame_visual_description\":\"A left hand grips the lower body of a red Coca-Cola can, the white script logo partially visible on the curved surface. The silver aluminum lid faces upward with the stay-on tab resting flat and unlifted. A right hand approaches from the upper right, index finger extended toward the tab. The background is a smooth, light-grey surface. Soft overhead light produces a broad highlight across the metallic lid.\",\"events\":[{\"event_index\":0,\"time_range_sec\":\"0 to 5\",\"event_description\":\"The right index finger hooks under the tab and pulls it upward, puncturing the score line and releasing a faint hiss of carbonation. The tab rotates back until it rests flat against the lid. The can opening is now visible.\",\"camera_motion\":[{\"time_range_sec\":\"0 to 5\",\"camera_motion\":[\"static\"]}],\"contained_actions\":[{\"time_range_sec\":\"0 to 1.5\",\"action\":\"<|Subject1|> moves the right index finger to hook under the tab and begins lifting it upward.\"},{\"time_range_sec\":\"1.5 to 3\",\"action\":\"<|Subject1|> pulls the tab fully upward, puncturing the can opening; the tab rotates back and settles flat on the lid.\"},{\"time_range_sec\":\"3 to 5\",\"action\":\"<|Subject1|> holds the can steady, the opened hole visible in the lid.\"}]}],\"quality\":{\"video_quality\":\"Sharp, realistic close-up with natural skin and metallic surface detail.\",\"text_logos_overlays\":null,\"artifacts\":null}}",
+            "rewrite_status": "ok",
+            "rewrite_reason": null
+          }
+        ],
+        "history": []
+      }
+    },
+    {
+      "type": "state_update",
+      "data": {
+        "clip_seconds": 5.0,
+        "clip_seconds_min": 5.0,
+        "clip_seconds_max": 20.0,
+        "clip_seconds_choices": [
+          5.0,
+          6.0,
+          7.0,
+          8.0,
+          9.0,
+          10.0,
+          11.0,
+          12.0,
+          13.0,
+          14.0,
+          15.0,
+          16.0,
+          17.0,
+          18.0,
+          19.0,
+          20.0
+        ],
+        "seed": 1000,
+        "autoplay": false,
+        "flush_on_clip_end": true,
+        "aspect": "16:9",
+        "width": 1248,
+        "height": 704,
+        "playing": false,
+        "generation_queued": 0,
+        "generation_capacity": 20,
+        "playout_queued": 1,
+        "playout_capacity": 4,
+        "clips_played": 0,
+        "seconds_sent": 0.0,
+        "valid_commands": [
+          "enqueue",
+          "get_queue",
+          "get_state",
+          "move",
+          "play",
+          "pop",
+          "reset",
+          "set_autoplay",
+          "set_clip_seconds",
+          "set_flush_on_clip_end",
+          "set_seed"
+        ]
+      }
+    }
+  ],
+  "error": null,
+  "save_error": null,
+  "timings": {
+    "generate_s": 8.064697758760303,
+    "encode_s": 0.5167229240760207
+  }
+}

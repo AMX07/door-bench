@@ -1,0 +1,10 @@
+{
+  "model": "reactor/fast-pan2",
+  "input": {
+    "prompt": "One continuous five-second realistic shot from the fixed camera. Keep the whole door, frame and person in view. The man opens the red door naturally using its hardware.",
+    "seed": 42,
+    "seconds": 5,
+    "prompt_mode": "rewrite"
+  },
+  "image_sha256": "7f1f14f4d8b598b412fd0cf962174a5331ba1d3ac3cb9511ddc00c63c5a491ab"
+}

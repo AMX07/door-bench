@@ -1,0 +1,222 @@
+{
+  "step": 1,
+  "files": [
+    {
+      "name": "output.mp4",
+      "content_type": "video/mp4",
+      "size": 426062
+    },
+    {
+      "name": "last_frame.png",
+      "content_type": "image/png",
+      "size": 1064833
+    }
+  ],
+  "usage": [
+    {
+      "kind": "video",
+      "track": "main_video",
+      "file": "output.mp4",
+      "duration_s": 5.041666666666667,
+      "frames": 121,
+      "fps": 24.0,
+      "width": 1248,
+      "height": 704
+    }
+  ],
+  "messages": [
+    {
+      "type": "queue_update",
+      "data": {
+        "generation": [
+          {
+            "prompt": "One continuous five-second realistic shot from the fixed camera. Keep the whole door, frame and person in view. The woman presses her palm against the wooden door near its brass knob and pushes steadily away from the camera. The partially open door is hinged on the left. The door rotates shut on its fixed left hinges. The right edge moves right until it sits flush against the jamb, completely hiding the blue bedroom. The door stays closed.",
+            "metadata": "",
+            "frames": 121,
+            "seconds": 5.0,
+            "seed": 42,
+            "has_starting_frame": true,
+            "ready": false,
+            "prompt_mode": "rewrite",
+            "caption": null,
+            "rewrite_status": null,
+            "rewrite_reason": null
+          }
+        ],
+        "playout": [],
+        "history": []
+      }
+    },
+    {
+      "type": "state_update",
+      "data": {
+        "clip_seconds": 5.0,
+        "clip_seconds_min": 5.0,
+        "clip_seconds_max": 20.0,
+        "clip_seconds_choices": [
+          5.0,
+          6.0,
+          7.0,
+          8.0,
+          9.0,
+          10.0,
+          11.0,
+          12.0,
+          13.0,
+          14.0,
+          15.0,
+          16.0,
+          17.0,
+          18.0,
+          19.0,
+          20.0
+        ],
+        "seed": 1000,
+        "autoplay": false,
+        "flush_on_clip_end": true,
+        "aspect": "16:9",
+        "width": 1248,
+        "height": 704,
+        "playing": false,
+        "generation_queued": 1,
+        "generation_capacity": 20,
+        "playout_queued": 0,
+        "playout_capacity": 4,
+        "clips_played": 0,
+        "seconds_sent": 0.0,
+        "valid_commands": [
+          "enqueue",
+          "get_queue",
+          "get_state",
+          "move",
+          "pop",
+          "reset",
+          "set_autoplay",
+          "set_clip_seconds",
+          "set_flush_on_clip_end",
+          "set_seed"
+        ]
+      }
+    },
+    {
+      "type": "queue_update",
+      "data": {
+        "generation": [
+          {
+            "prompt": "One continuous five-second realistic shot from the fixed camera. Keep the whole door, frame and person in view. The woman presses her palm against the wooden door near its brass knob and pushes steadily away from the camera. The partially open door is hinged on the left. The door rotates shut on its fixed left hinges. The right edge moves right until it sits flush against the jamb, completely hiding the blue bedroom. The door stays closed.",
+            "metadata": "",
+            "frames": 121,
+            "seconds": 5.0,
+            "seed": 42,
+            "has_starting_frame": true,
+            "ready": false,
+            "prompt_mode": "rewrite",
+            "caption": "{\"video_style\":\"Realistic live-action footage, one continuous five-second shot from a fixed camera with no cuts.\",\"lighting\":\"Warm natural sunlight from the left casts soft window-pane shadows on the white wall and warm patches on the herringbone wood floor; the scene is evenly and brightly lit.\",\"perspective_view\":\"Eye-level medium-wide frontal view; the full door, frame and woman remain in frame throughout.\",\"subjects_lifecycle\":[{\"subject_id\":\"<|Subject1|>\",\"display_name\":\"Woman\",\"subject_attribute\":\"Young woman with dark hair in a low bun, wearing a dark green knit sweater, cream straight-leg trousers and white loafers.\"}],\"init_frame_visual_description\":\"A warm honey-toned oak interior door stands partially open, hinged on its left side with three brass hinges and fitted with a round brass knob. Through the opening a blue-walled bedroom is visible, containing a bed with blue bedding, a folded white throw, a potted green plant and a woven rug. A young woman with dark hair pulled into a low bun stands to the right of the door opening in profile, facing left. She wears a dark green knit sweater, cream straight-leg trousers and white loafers. Her right hand is extended toward the door face near the brass knob, her left hand held slightly lower. The surrounding wall is white with soft diagonal sunlight shadows, and the floor is warm herringbone parquet.\",\"events\":[{\"event_index\":0,\"time_range_sec\":\"0 to 5\",\"event_description\":\"The woman presses her right palm flat against the oak door face near the brass knob and pushes steadily away from the camera. The door swings on its fixed left hinges, its right edge traveling rightward through the air. As the door rotates, the blue bedroom visible through the opening narrows and disappears. Her left hand drops to her side as she commits to the push. The door reaches the jamb and sits flush, fully closed, completely hiding the bedroom.\",\"camera_motion\":[{\"time_range_sec\":\"0 to 5\",\"camera_motion\":[\"static\"]}],\"contained_actions\":[{\"time_range_sec\":\"0 to 4.5\",\"action\":\"<|Subject1|> presses her right palm against the door near the brass knob and pushes steadily, rotating the door on its left hinges until it sits flush against the jamb, fully closed.\"}]}],\"quality\":{\"video_quality\":\"Sharp realistic footage with natural material rendering and stable form throughout motion.\",\"text_logos_overlays\":null,\"artifacts\":null}}",
+            "rewrite_status": "ok",
+            "rewrite_reason": null
+          }
+        ],
+        "playout": [],
+        "history": []
+      }
+    },
+    {
+      "type": "clip_generated",
+      "data": {
+        "clip": {
+          "prompt": "One continuous five-second realistic shot from the fixed camera. Keep the whole door, frame and person in view. The woman presses her palm against the wooden door near its brass knob and pushes steadily away from the camera. The partially open door is hinged on the left. The door rotates shut on its fixed left hinges. The right edge moves right until it sits flush against the jamb, completely hiding the blue bedroom. The door stays closed.",
+          "metadata": "",
+          "frames": 121,
+          "seconds": 5.0,
+          "seed": 42,
+          "has_starting_frame": true,
+          "ready": true,
+          "prompt_mode": "rewrite",
+          "caption": "{\"video_style\":\"Realistic live-action footage, one continuous five-second shot from a fixed camera with no cuts.\",\"lighting\":\"Warm natural sunlight from the left casts soft window-pane shadows on the white wall and warm patches on the herringbone wood floor; the scene is evenly and brightly lit.\",\"perspective_view\":\"Eye-level medium-wide frontal view; the full door, frame and woman remain in frame throughout.\",\"subjects_lifecycle\":[{\"subject_id\":\"<|Subject1|>\",\"display_name\":\"Woman\",\"subject_attribute\":\"Young woman with dark hair in a low bun, wearing a dark green knit sweater, cream straight-leg trousers and white loafers.\"}],\"init_frame_visual_description\":\"A warm honey-toned oak interior door stands partially open, hinged on its left side with three brass hinges and fitted with a round brass knob. Through the opening a blue-walled bedroom is visible, containing a bed with blue bedding, a folded white throw, a potted green plant and a woven rug. A young woman with dark hair pulled into a low bun stands to the right of the door opening in profile, facing left. She wears a dark green knit sweater, cream straight-leg trousers and white loafers. Her right hand is extended toward the door face near the brass knob, her left hand held slightly lower. The surrounding wall is white with soft diagonal sunlight shadows, and the floor is warm herringbone parquet.\",\"events\":[{\"event_index\":0,\"time_range_sec\":\"0 to 5\",\"event_description\":\"The woman presses her right palm flat against the oak door face near the brass knob and pushes steadily away from the camera. The door swings on its fixed left hinges, its right edge traveling rightward through the air. As the door rotates, the blue bedroom visible through the opening narrows and disappears. Her left hand drops to her side as she commits to the push. The door reaches the jamb and sits flush, fully closed, completely hiding the bedroom.\",\"camera_motion\":[{\"time_range_sec\":\"0 to 5\",\"camera_motion\":[\"static\"]}],\"contained_actions\":[{\"time_range_sec\":\"0 to 4.5\",\"action\":\"<|Subject1|> presses her right palm against the door near the brass knob and pushes steadily, rotating the door on its left hinges until it sits flush against the jamb, fully closed.\"}]}],\"quality\":{\"video_quality\":\"Sharp realistic footage with natural material rendering and stable form throughout motion.\",\"text_logos_overlays\":null,\"artifacts\":null}}",
+          "rewrite_status": "ok",
+          "rewrite_reason": null
+        }
+      }
+    },
+    {
+      "type": "queue_update",
+      "data": {
+        "generation": [],
+        "playout": [
+          {
+            "prompt": "One continuous five-second realistic shot from the fixed camera. Keep the whole door, frame and person in view. The woman presses her palm against the wooden door near its brass knob and pushes steadily away from the camera. The partially open door is hinged on the left. The door rotates shut on its fixed left hinges. The right edge moves right until it sits flush against the jamb, completely hiding the blue bedroom. The door stays closed.",
+            "metadata": "",
+            "frames": 121,
+            "seconds": 5.0,
+            "seed": 42,
+            "has_starting_frame": true,
+            "ready": true,
+            "prompt_mode": "rewrite",
+            "caption": "{\"video_style\":\"Realistic live-action footage, one continuous five-second shot from a fixed camera with no cuts.\",\"lighting\":\"Warm natural sunlight from the left casts soft window-pane shadows on the white wall and warm patches on the herringbone wood floor; the scene is evenly and brightly lit.\",\"perspective_view\":\"Eye-level medium-wide frontal view; the full door, frame and woman remain in frame throughout.\",\"subjects_lifecycle\":[{\"subject_id\":\"<|Subject1|>\",\"display_name\":\"Woman\",\"subject_attribute\":\"Young woman with dark hair in a low bun, wearing a dark green knit sweater, cream straight-leg trousers and white loafers.\"}],\"init_frame_visual_description\":\"A warm honey-toned oak interior door stands partially open, hinged on its left side with three brass hinges and fitted with a round brass knob. Through the opening a blue-walled bedroom is visible, containing a bed with blue bedding, a folded white throw, a potted green plant and a woven rug. A young woman with dark hair pulled into a low bun stands to the right of the door opening in profile, facing left. She wears a dark green knit sweater, cream straight-leg trousers and white loafers. Her right hand is extended toward the door face near the brass knob, her left hand held slightly lower. The surrounding wall is white with soft diagonal sunlight shadows, and the floor is warm herringbone parquet.\",\"events\":[{\"event_index\":0,\"time_range_sec\":\"0 to 5\",\"event_description\":\"The woman presses her right palm flat against the oak door face near the brass knob and pushes steadily away from the camera. The door swings on its fixed left hinges, its right edge traveling rightward through the air. As the door rotates, the blue bedroom visible through the opening narrows and disappears. Her left hand drops to her side as she commits to the push. The door reaches the jamb and sits flush, fully closed, completely hiding the bedroom.\",\"camera_motion\":[{\"time_range_sec\":\"0 to 5\",\"camera_motion\":[\"static\"]}],\"contained_actions\":[{\"time_range_sec\":\"0 to 4.5\",\"action\":\"<|Subject1|> presses her right palm against the door near the brass knob and pushes steadily, rotating the door on its left hinges until it sits flush against the jamb, fully closed.\"}]}],\"quality\":{\"video_quality\":\"Sharp realistic footage with natural material rendering and stable form throughout motion.\",\"text_logos_overlays\":null,\"artifacts\":null}}",
+            "rewrite_status": "ok",
+            "rewrite_reason": null
+          }
+        ],
+        "history": []
+      }
+    },
+    {
+      "type": "state_update",
+      "data": {
+        "clip_seconds": 5.0,
+        "clip_seconds_min": 5.0,
+        "clip_seconds_max": 20.0,
+        "clip_seconds_choices": [
+          5.0,
+          6.0,
+          7.0,
+          8.0,
+          9.0,
+          10.0,
+          11.0,
+          12.0,
+          13.0,
+          14.0,
+          15.0,
+          16.0,
+          17.0,
+          18.0,
+          19.0,
+          20.0
+        ],
+        "seed": 1000,
+        "autoplay": false,
+        "flush_on_clip_end": true,
+        "aspect": "16:9",
+        "width": 1248,
+        "height": 704,
+        "playing": false,
+        "generation_queued": 0,
+        "generation_capacity": 20,
+        "playout_queued": 1,
+        "playout_capacity": 4,
+        "clips_played": 0,
+        "seconds_sent": 0.0,
+        "valid_commands": [
+          "enqueue",
+          "get_queue",
+          "get_state",
+          "move",
+          "play",
+          "pop",
+          "reset",
+          "set_autoplay",
+          "set_clip_seconds",
+          "set_flush_on_clip_end",
+          "set_seed"
+        ]
+      }
+    }
+  ],
+  "error": null,
+  "save_error": null,
+  "timings": {
+    "generate_s": 8.203325086273253,
+    "encode_s": 0.3764524715952575
+  }
+}

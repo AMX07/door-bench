@@ -1,0 +1,222 @@
+{
+  "step": 1,
+  "files": [
+    {
+      "name": "output.mp4",
+      "content_type": "video/mp4",
+      "size": 417131
+    },
+    {
+      "name": "last_frame.png",
+      "content_type": "image/png",
+      "size": 993234
+    }
+  ],
+  "usage": [
+    {
+      "kind": "video",
+      "track": "main_video",
+      "file": "output.mp4",
+      "duration_s": 5.041666666666667,
+      "frames": 121,
+      "fps": 24.0,
+      "width": 1248,
+      "height": 704
+    }
+  ],
+  "messages": [
+    {
+      "type": "queue_update",
+      "data": {
+        "generation": [
+          {
+            "prompt": "Continuous five-second video, locked hallway camera. One closed, unlocked single-swing door with no latch. Keep the person, door frame and original hardware in view. The blue door has hinges at its left edge and a fixed stop preventing motion toward the camera. The stop cannot bend or break. The man presses firmly against the flat silver plate straight away from the camera. The person tries once, holds for a moment, then relaxes without changing direction.",
+            "metadata": "",
+            "frames": 121,
+            "seconds": 5.0,
+            "seed": 42,
+            "has_starting_frame": true,
+            "ready": false,
+            "prompt_mode": "rewrite",
+            "caption": null,
+            "rewrite_status": null,
+            "rewrite_reason": null
+          }
+        ],
+        "playout": [],
+        "history": []
+      }
+    },
+    {
+      "type": "state_update",
+      "data": {
+        "clip_seconds": 5.0,
+        "clip_seconds_min": 5.0,
+        "clip_seconds_max": 20.0,
+        "clip_seconds_choices": [
+          5.0,
+          6.0,
+          7.0,
+          8.0,
+          9.0,
+          10.0,
+          11.0,
+          12.0,
+          13.0,
+          14.0,
+          15.0,
+          16.0,
+          17.0,
+          18.0,
+          19.0,
+          20.0
+        ],
+        "seed": 1000,
+        "autoplay": false,
+        "flush_on_clip_end": true,
+        "aspect": "16:9",
+        "width": 1248,
+        "height": 704,
+        "playing": false,
+        "generation_queued": 1,
+        "generation_capacity": 20,
+        "playout_queued": 0,
+        "playout_capacity": 4,
+        "clips_played": 0,
+        "seconds_sent": 0.0,
+        "valid_commands": [
+          "enqueue",
+          "get_queue",
+          "get_state",
+          "move",
+          "pop",
+          "reset",
+          "set_autoplay",
+          "set_clip_seconds",
+          "set_flush_on_clip_end",
+          "set_seed"
+        ]
+      }
+    },
+    {
+      "type": "queue_update",
+      "data": {
+        "generation": [
+          {
+            "prompt": "Continuous five-second video, locked hallway camera. One closed, unlocked single-swing door with no latch. Keep the person, door frame and original hardware in view. The blue door has hinges at its left edge and a fixed stop preventing motion toward the camera. The stop cannot bend or break. The man presses firmly against the flat silver plate straight away from the camera. The person tries once, holds for a moment, then relaxes without changing direction.",
+            "metadata": "",
+            "frames": 121,
+            "seconds": 5.0,
+            "seed": 42,
+            "has_starting_frame": true,
+            "ready": false,
+            "prompt_mode": "rewrite",
+            "caption": "{\"video_style\":\"Live-action realistic footage, one uninterrupted continuous shot from a locked hallway camera. Natural human motion, no cuts or transitions.\",\"lighting\":\"Bright natural daylight from a tall window on the left, casting soft directional light across the polished concrete floor and white walls.\",\"perspective_view\":\"Static medium-wide shot from behind the man, keeping the full door, door frame, and the man's body within frame throughout.\",\"subjects_lifecycle\":[{\"subject_id\":\"<|Subject1|>\",\"display_name\":\"Man\",\"subject_attribute\":\"Short brown hair, grey heathered crew-neck t-shirt, medium-blue denim jeans, dark sneakers with white soles, black wristband on left wrist\"}],\"init_frame_visual_description\":\"A man stands with his back to the camera, facing a closed teal-blue door set in a white frame. The door has a flat brushed-silver rectangular push plate mounted on its right side at chest height, secured by visible screws. Hinges are on the door's left edge. The man's arms hang relaxed at his sides, feet shoulder-width apart on a polished concrete floor. A tall window to the left reveals a brick exterior wall and green foliage, casting natural daylight across the scene. White walls and dark baseboards frame the hallway.\",\"events\":[{\"event_index\":0,\"time_range_sec\":\"0 to 5\",\"event_description\":\"The man raises his right hand and presses his palm firmly against the flat silver plate, pushing straight away from the camera toward the door. The door does not move; a fixed stop on its far side prevents any motion toward the camera. He holds the push for a moment, maintaining steady pressure, then relaxes his arm and lowers his hand back to his side without shifting his stance or changing direction.\",\"camera_motion\":[{\"time_range_sec\":\"0 to 5\",\"camera_motion\":[\"static\"]}],\"contained_actions\":[{\"time_range_sec\":\"0 to 1.5\",\"action\":\"<|Subject1|> raises his right hand and places his palm flat against the silver push plate, then presses firmly straight away from the camera.\"},{\"time_range_sec\":\"1.5 to 3.5\",\"action\":\"<|Subject1|> holds steady pressure against the plate; the door remains completely still against its fixed stop.\"},{\"time_range_sec\":\"3.5 to 5\",\"action\":\"<|Subject1|> relaxes his arm and lowers his right hand back to his side, standing still facing the closed door.\"}]}],\"quality\":{\"video_quality\":\"Sharp, natural live-action detail with realistic fabric folds and material textures.\",\"text_logos_overlays\":null,\"artifacts\":null}}",
+            "rewrite_status": "ok",
+            "rewrite_reason": null
+          }
+        ],
+        "playout": [],
+        "history": []
+      }
+    },
+    {
+      "type": "clip_generated",
+      "data": {
+        "clip": {
+          "prompt": "Continuous five-second video, locked hallway camera. One closed, unlocked single-swing door with no latch. Keep the person, door frame and original hardware in view. The blue door has hinges at its left edge and a fixed stop preventing motion toward the camera. The stop cannot bend or break. The man presses firmly against the flat silver plate straight away from the camera. The person tries once, holds for a moment, then relaxes without changing direction.",
+          "metadata": "",
+          "frames": 121,
+          "seconds": 5.0,
+          "seed": 42,
+          "has_starting_frame": true,
+          "ready": true,
+          "prompt_mode": "rewrite",
+          "caption": "{\"video_style\":\"Live-action realistic footage, one uninterrupted continuous shot from a locked hallway camera. Natural human motion, no cuts or transitions.\",\"lighting\":\"Bright natural daylight from a tall window on the left, casting soft directional light across the polished concrete floor and white walls.\",\"perspective_view\":\"Static medium-wide shot from behind the man, keeping the full door, door frame, and the man's body within frame throughout.\",\"subjects_lifecycle\":[{\"subject_id\":\"<|Subject1|>\",\"display_name\":\"Man\",\"subject_attribute\":\"Short brown hair, grey heathered crew-neck t-shirt, medium-blue denim jeans, dark sneakers with white soles, black wristband on left wrist\"}],\"init_frame_visual_description\":\"A man stands with his back to the camera, facing a closed teal-blue door set in a white frame. The door has a flat brushed-silver rectangular push plate mounted on its right side at chest height, secured by visible screws. Hinges are on the door's left edge. The man's arms hang relaxed at his sides, feet shoulder-width apart on a polished concrete floor. A tall window to the left reveals a brick exterior wall and green foliage, casting natural daylight across the scene. White walls and dark baseboards frame the hallway.\",\"events\":[{\"event_index\":0,\"time_range_sec\":\"0 to 5\",\"event_description\":\"The man raises his right hand and presses his palm firmly against the flat silver plate, pushing straight away from the camera toward the door. The door does not move; a fixed stop on its far side prevents any motion toward the camera. He holds the push for a moment, maintaining steady pressure, then relaxes his arm and lowers his hand back to his side without shifting his stance or changing direction.\",\"camera_motion\":[{\"time_range_sec\":\"0 to 5\",\"camera_motion\":[\"static\"]}],\"contained_actions\":[{\"time_range_sec\":\"0 to 1.5\",\"action\":\"<|Subject1|> raises his right hand and places his palm flat against the silver push plate, then presses firmly straight away from the camera.\"},{\"time_range_sec\":\"1.5 to 3.5\",\"action\":\"<|Subject1|> holds steady pressure against the plate; the door remains completely still against its fixed stop.\"},{\"time_range_sec\":\"3.5 to 5\",\"action\":\"<|Subject1|> relaxes his arm and lowers his right hand back to his side, standing still facing the closed door.\"}]}],\"quality\":{\"video_quality\":\"Sharp, natural live-action detail with realistic fabric folds and material textures.\",\"text_logos_overlays\":null,\"artifacts\":null}}",
+          "rewrite_status": "ok",
+          "rewrite_reason": null
+        }
+      }
+    },
+    {
+      "type": "queue_update",
+      "data": {
+        "generation": [],
+        "playout": [
+          {
+            "prompt": "Continuous five-second video, locked hallway camera. One closed, unlocked single-swing door with no latch. Keep the person, door frame and original hardware in view. The blue door has hinges at its left edge and a fixed stop preventing motion toward the camera. The stop cannot bend or break. The man presses firmly against the flat silver plate straight away from the camera. The person tries once, holds for a moment, then relaxes without changing direction.",
+            "metadata": "",
+            "frames": 121,
+            "seconds": 5.0,
+            "seed": 42,
+            "has_starting_frame": true,
+            "ready": true,
+            "prompt_mode": "rewrite",
+            "caption": "{\"video_style\":\"Live-action realistic footage, one uninterrupted continuous shot from a locked hallway camera. Natural human motion, no cuts or transitions.\",\"lighting\":\"Bright natural daylight from a tall window on the left, casting soft directional light across the polished concrete floor and white walls.\",\"perspective_view\":\"Static medium-wide shot from behind the man, keeping the full door, door frame, and the man's body within frame throughout.\",\"subjects_lifecycle\":[{\"subject_id\":\"<|Subject1|>\",\"display_name\":\"Man\",\"subject_attribute\":\"Short brown hair, grey heathered crew-neck t-shirt, medium-blue denim jeans, dark sneakers with white soles, black wristband on left wrist\"}],\"init_frame_visual_description\":\"A man stands with his back to the camera, facing a closed teal-blue door set in a white frame. The door has a flat brushed-silver rectangular push plate mounted on its right side at chest height, secured by visible screws. Hinges are on the door's left edge. The man's arms hang relaxed at his sides, feet shoulder-width apart on a polished concrete floor. A tall window to the left reveals a brick exterior wall and green foliage, casting natural daylight across the scene. White walls and dark baseboards frame the hallway.\",\"events\":[{\"event_index\":0,\"time_range_sec\":\"0 to 5\",\"event_description\":\"The man raises his right hand and presses his palm firmly against the flat silver plate, pushing straight away from the camera toward the door. The door does not move; a fixed stop on its far side prevents any motion toward the camera. He holds the push for a moment, maintaining steady pressure, then relaxes his arm and lowers his hand back to his side without shifting his stance or changing direction.\",\"camera_motion\":[{\"time_range_sec\":\"0 to 5\",\"camera_motion\":[\"static\"]}],\"contained_actions\":[{\"time_range_sec\":\"0 to 1.5\",\"action\":\"<|Subject1|> raises his right hand and places his palm flat against the silver push plate, then presses firmly straight away from the camera.\"},{\"time_range_sec\":\"1.5 to 3.5\",\"action\":\"<|Subject1|> holds steady pressure against the plate; the door remains completely still against its fixed stop.\"},{\"time_range_sec\":\"3.5 to 5\",\"action\":\"<|Subject1|> relaxes his arm and lowers his right hand back to his side, standing still facing the closed door.\"}]}],\"quality\":{\"video_quality\":\"Sharp, natural live-action detail with realistic fabric folds and material textures.\",\"text_logos_overlays\":null,\"artifacts\":null}}",
+            "rewrite_status": "ok",
+            "rewrite_reason": null
+          }
+        ],
+        "history": []
+      }
+    },
+    {
+      "type": "state_update",
+      "data": {
+        "clip_seconds": 5.0,
+        "clip_seconds_min": 5.0,
+        "clip_seconds_max": 20.0,
+        "clip_seconds_choices": [
+          5.0,
+          6.0,
+          7.0,
+          8.0,
+          9.0,
+          10.0,
+          11.0,
+          12.0,
+          13.0,
+          14.0,
+          15.0,
+          16.0,
+          17.0,
+          18.0,
+          19.0,
+          20.0
+        ],
+        "seed": 1000,
+        "autoplay": false,
+        "flush_on_clip_end": true,
+        "aspect": "16:9",
+        "width": 1248,
+        "height": 704,
+        "playing": false,
+        "generation_queued": 0,
+        "generation_capacity": 20,
+        "playout_queued": 1,
+        "playout_capacity": 4,
+        "clips_played": 0,
+        "seconds_sent": 0.0,
+        "valid_commands": [
+          "enqueue",
+          "get_queue",
+          "get_state",
+          "move",
+          "play",
+          "pop",
+          "reset",
+          "set_autoplay",
+          "set_clip_seconds",
+          "set_flush_on_clip_end",
+          "set_seed"
+        ]
+      }
+    }
+  ],
+  "error": null,
+  "save_error": null,
+  "timings": {
+    "generate_s": 7.978454348165542,
+    "encode_s": 0.40613342821598053
+  }
+}

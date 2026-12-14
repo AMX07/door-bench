@@ -1,0 +1,10 @@
+{
+  "model": "reactor/fast-pan2",
+  "input": {
+    "prompt": "Continuous five-second video, locked hallway camera. Two separate closed, unlocked single-swing doors with no latch. Keep both people, both door frames and the original hardware in view. Both doors have hinges at their left edge. The blue door has a fixed stop preventing motion toward the camera. The orange door has a fixed stop preventing motion away from the camera. Neither stop can bend or break. The man presses firmly against the flat silver plate straight away from the camera. The woman grips the black bar and pushes straight away from the camera. Both try once at the same time, hold for a moment, then relax. Neither changes direction.",
+    "seed": 42,
+    "seconds": 5,
+    "prompt_mode": "rewrite"
+  },
+  "image_sha256": "4b023775cb3336bffa59aec2b3bfb4fc02a76ec22f095367c94ec6a7b5edf955"
+}

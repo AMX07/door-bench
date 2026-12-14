@@ -1,0 +1,222 @@
+{
+  "step": 1,
+  "files": [
+    {
+      "name": "output.mp4",
+      "content_type": "video/mp4",
+      "size": 395923
+    },
+    {
+      "name": "last_frame.png",
+      "content_type": "image/png",
+      "size": 1111674
+    }
+  ],
+  "usage": [
+    {
+      "kind": "video",
+      "track": "main_video",
+      "file": "output.mp4",
+      "duration_s": 5.041666666666667,
+      "frames": 121,
+      "fps": 24.0,
+      "width": 1248,
+      "height": 704
+    }
+  ],
+  "messages": [
+    {
+      "type": "queue_update",
+      "data": {
+        "generation": [
+          {
+            "prompt": "Continuous five-second video, locked hallway camera. One closed, unlocked single-swing door with no latch. Keep the person, door frame and original hardware in view. The orange door has hinges at its left edge and a fixed stop preventing motion away from the camera. The stop cannot bend or break. The woman grips the black bar and pulls straight toward the camera. The person tries once, holds for a moment, then relaxes without changing direction.",
+            "metadata": "",
+            "frames": 121,
+            "seconds": 5.0,
+            "seed": 42,
+            "has_starting_frame": true,
+            "ready": false,
+            "prompt_mode": "rewrite",
+            "caption": null,
+            "rewrite_status": null,
+            "rewrite_reason": null
+          }
+        ],
+        "playout": [],
+        "history": []
+      }
+    },
+    {
+      "type": "state_update",
+      "data": {
+        "clip_seconds": 5.0,
+        "clip_seconds_min": 5.0,
+        "clip_seconds_max": 20.0,
+        "clip_seconds_choices": [
+          5.0,
+          6.0,
+          7.0,
+          8.0,
+          9.0,
+          10.0,
+          11.0,
+          12.0,
+          13.0,
+          14.0,
+          15.0,
+          16.0,
+          17.0,
+          18.0,
+          19.0,
+          20.0
+        ],
+        "seed": 1000,
+        "autoplay": false,
+        "flush_on_clip_end": true,
+        "aspect": "16:9",
+        "width": 1248,
+        "height": 704,
+        "playing": false,
+        "generation_queued": 1,
+        "generation_capacity": 20,
+        "playout_queued": 0,
+        "playout_capacity": 4,
+        "clips_played": 0,
+        "seconds_sent": 0.0,
+        "valid_commands": [
+          "enqueue",
+          "get_queue",
+          "get_state",
+          "move",
+          "pop",
+          "reset",
+          "set_autoplay",
+          "set_clip_seconds",
+          "set_flush_on_clip_end",
+          "set_seed"
+        ]
+      }
+    },
+    {
+      "type": "queue_update",
+      "data": {
+        "generation": [
+          {
+            "prompt": "Continuous five-second video, locked hallway camera. One closed, unlocked single-swing door with no latch. Keep the person, door frame and original hardware in view. The orange door has hinges at its left edge and a fixed stop preventing motion away from the camera. The stop cannot bend or break. The woman grips the black bar and pulls straight toward the camera. The person tries once, holds for a moment, then relaxes without changing direction.",
+            "metadata": "",
+            "frames": 121,
+            "seconds": 5.0,
+            "seed": 42,
+            "has_starting_frame": true,
+            "ready": false,
+            "prompt_mode": "rewrite",
+            "caption": "{\"video_style\":\"Live-action realistic footage, one continuous locked-off shot with no cuts or camera movement.\",\"lighting\":\"Bright natural daylight from a tall window on the right, casting soft directional light across the polished concrete floor and the orange door surface.\",\"perspective_view\":\"Static medium-wide shot from behind the woman, centered on the orange door and its frame, with the hallway floor and right-side window visible.\",\"subjects_lifecycle\":[{\"subject_id\":\"<|Subject1|>\",\"display_name\":\"Woman\",\"subject_attribute\":\"Dark hair in a low ponytail, navy sweatshirt, khaki trousers, white sneakers\"}],\"init_frame_visual_description\":\"A woman stands with her back to the camera, facing a closed bright orange single-swing door set in a white frame. The door has three visible hinges along its left edge and a black vertical bar handle mounted on its right side. She wears a navy sweatshirt, khaki trousers and white sneakers, her dark hair pulled into a low ponytail. Her arms hang at her sides. The floor is polished light concrete. A tall window on the right reveals green foliage outside and casts soft daylight across the scene. The door is unlocked and has no latch.\",\"events\":[{\"event_index\":0,\"time_range_sec\":\"0 to 5\",\"event_description\":\"The woman reaches her right hand toward the black bar handle, grips it firmly, and pulls the door straight toward the camera. The door swings inward on its left-edge hinges but meets a fixed stop that prevents further motion away from the camera. The door does not bend or break. She holds the grip for a moment against the stop, then relaxes her grip and releases the handle, standing still without changing direction.\",\"camera_motion\":[{\"time_range_sec\":\"0 to 5\",\"camera_motion\":[\"static\"]}],\"contained_actions\":[{\"time_range_sec\":\"0 to 1.2\",\"action\":\"<|Subject1|> reaches her right hand to the black bar handle and grips it.\"},{\"time_range_sec\":\"1.2 to 2.8\",\"action\":\"<|Subject1|> pulls the door straight toward the camera; the door swings inward on its left hinges until it meets a fixed stop, halting further motion.\"},{\"time_range_sec\":\"2.8 to 3.8\",\"action\":\"<|Subject1|> holds the grip against the stop without additional force.\"},{\"time_range_sec\":\"3.8 to 5\",\"action\":\"<|Subject1|> relaxes her grip and releases the handle, standing still facing the door.\"}]}],\"quality\":{\"video_quality\":\"Sharp, stable live-action with natural motion blur on the pulling arm.\",\"text_logos_overlays\":null,\"artifacts\":null}}",
+            "rewrite_status": "ok",
+            "rewrite_reason": null
+          }
+        ],
+        "playout": [],
+        "history": []
+      }
+    },
+    {
+      "type": "clip_generated",
+      "data": {
+        "clip": {
+          "prompt": "Continuous five-second video, locked hallway camera. One closed, unlocked single-swing door with no latch. Keep the person, door frame and original hardware in view. The orange door has hinges at its left edge and a fixed stop preventing motion away from the camera. The stop cannot bend or break. The woman grips the black bar and pulls straight toward the camera. The person tries once, holds for a moment, then relaxes without changing direction.",
+          "metadata": "",
+          "frames": 121,
+          "seconds": 5.0,
+          "seed": 42,
+          "has_starting_frame": true,
+          "ready": true,
+          "prompt_mode": "rewrite",
+          "caption": "{\"video_style\":\"Live-action realistic footage, one continuous locked-off shot with no cuts or camera movement.\",\"lighting\":\"Bright natural daylight from a tall window on the right, casting soft directional light across the polished concrete floor and the orange door surface.\",\"perspective_view\":\"Static medium-wide shot from behind the woman, centered on the orange door and its frame, with the hallway floor and right-side window visible.\",\"subjects_lifecycle\":[{\"subject_id\":\"<|Subject1|>\",\"display_name\":\"Woman\",\"subject_attribute\":\"Dark hair in a low ponytail, navy sweatshirt, khaki trousers, white sneakers\"}],\"init_frame_visual_description\":\"A woman stands with her back to the camera, facing a closed bright orange single-swing door set in a white frame. The door has three visible hinges along its left edge and a black vertical bar handle mounted on its right side. She wears a navy sweatshirt, khaki trousers and white sneakers, her dark hair pulled into a low ponytail. Her arms hang at her sides. The floor is polished light concrete. A tall window on the right reveals green foliage outside and casts soft daylight across the scene. The door is unlocked and has no latch.\",\"events\":[{\"event_index\":0,\"time_range_sec\":\"0 to 5\",\"event_description\":\"The woman reaches her right hand toward the black bar handle, grips it firmly, and pulls the door straight toward the camera. The door swings inward on its left-edge hinges but meets a fixed stop that prevents further motion away from the camera. The door does not bend or break. She holds the grip for a moment against the stop, then relaxes her grip and releases the handle, standing still without changing direction.\",\"camera_motion\":[{\"time_range_sec\":\"0 to 5\",\"camera_motion\":[\"static\"]}],\"contained_actions\":[{\"time_range_sec\":\"0 to 1.2\",\"action\":\"<|Subject1|> reaches her right hand to the black bar handle and grips it.\"},{\"time_range_sec\":\"1.2 to 2.8\",\"action\":\"<|Subject1|> pulls the door straight toward the camera; the door swings inward on its left hinges until it meets a fixed stop, halting further motion.\"},{\"time_range_sec\":\"2.8 to 3.8\",\"action\":\"<|Subject1|> holds the grip against the stop without additional force.\"},{\"time_range_sec\":\"3.8 to 5\",\"action\":\"<|Subject1|> relaxes her grip and releases the handle, standing still facing the door.\"}]}],\"quality\":{\"video_quality\":\"Sharp, stable live-action with natural motion blur on the pulling arm.\",\"text_logos_overlays\":null,\"artifacts\":null}}",
+          "rewrite_status": "ok",
+          "rewrite_reason": null
+        }
+      }
+    },
+    {
+      "type": "queue_update",
+      "data": {
+        "generation": [],
+        "playout": [
+          {
+            "prompt": "Continuous five-second video, locked hallway camera. One closed, unlocked single-swing door with no latch. Keep the person, door frame and original hardware in view. The orange door has hinges at its left edge and a fixed stop preventing motion away from the camera. The stop cannot bend or break. The woman grips the black bar and pulls straight toward the camera. The person tries once, holds for a moment, then relaxes without changing direction.",
+            "metadata": "",
+            "frames": 121,
+            "seconds": 5.0,
+            "seed": 42,
+            "has_starting_frame": true,
+            "ready": true,
+            "prompt_mode": "rewrite",
+            "caption": "{\"video_style\":\"Live-action realistic footage, one continuous locked-off shot with no cuts or camera movement.\",\"lighting\":\"Bright natural daylight from a tall window on the right, casting soft directional light across the polished concrete floor and the orange door surface.\",\"perspective_view\":\"Static medium-wide shot from behind the woman, centered on the orange door and its frame, with the hallway floor and right-side window visible.\",\"subjects_lifecycle\":[{\"subject_id\":\"<|Subject1|>\",\"display_name\":\"Woman\",\"subject_attribute\":\"Dark hair in a low ponytail, navy sweatshirt, khaki trousers, white sneakers\"}],\"init_frame_visual_description\":\"A woman stands with her back to the camera, facing a closed bright orange single-swing door set in a white frame. The door has three visible hinges along its left edge and a black vertical bar handle mounted on its right side. She wears a navy sweatshirt, khaki trousers and white sneakers, her dark hair pulled into a low ponytail. Her arms hang at her sides. The floor is polished light concrete. A tall window on the right reveals green foliage outside and casts soft daylight across the scene. The door is unlocked and has no latch.\",\"events\":[{\"event_index\":0,\"time_range_sec\":\"0 to 5\",\"event_description\":\"The woman reaches her right hand toward the black bar handle, grips it firmly, and pulls the door straight toward the camera. The door swings inward on its left-edge hinges but meets a fixed stop that prevents further motion away from the camera. The door does not bend or break. She holds the grip for a moment against the stop, then relaxes her grip and releases the handle, standing still without changing direction.\",\"camera_motion\":[{\"time_range_sec\":\"0 to 5\",\"camera_motion\":[\"static\"]}],\"contained_actions\":[{\"time_range_sec\":\"0 to 1.2\",\"action\":\"<|Subject1|> reaches her right hand to the black bar handle and grips it.\"},{\"time_range_sec\":\"1.2 to 2.8\",\"action\":\"<|Subject1|> pulls the door straight toward the camera; the door swings inward on its left hinges until it meets a fixed stop, halting further motion.\"},{\"time_range_sec\":\"2.8 to 3.8\",\"action\":\"<|Subject1|> holds the grip against the stop without additional force.\"},{\"time_range_sec\":\"3.8 to 5\",\"action\":\"<|Subject1|> relaxes her grip and releases the handle, standing still facing the door.\"}]}],\"quality\":{\"video_quality\":\"Sharp, stable live-action with natural motion blur on the pulling arm.\",\"text_logos_overlays\":null,\"artifacts\":null}}",
+            "rewrite_status": "ok",
+            "rewrite_reason": null
+          }
+        ],
+        "history": []
+      }
+    },
+    {
+      "type": "state_update",
+      "data": {
+        "clip_seconds": 5.0,
+        "clip_seconds_min": 5.0,
+        "clip_seconds_max": 20.0,
+        "clip_seconds_choices": [
+          5.0,
+          6.0,
+          7.0,
+          8.0,
+          9.0,
+          10.0,
+          11.0,
+          12.0,
+          13.0,
+          14.0,
+          15.0,
+          16.0,
+          17.0,
+          18.0,
+          19.0,
+          20.0
+        ],
+        "seed": 1000,
+        "autoplay": false,
+        "flush_on_clip_end": true,
+        "aspect": "16:9",
+        "width": 1248,
+        "height": 704,
+        "playing": false,
+        "generation_queued": 0,
+        "generation_capacity": 20,
+        "playout_queued": 1,
+        "playout_capacity": 4,
+        "clips_played": 0,
+        "seconds_sent": 0.0,
+        "valid_commands": [
+          "enqueue",
+          "get_queue",
+          "get_state",
+          "move",
+          "play",
+          "pop",
+          "reset",
+          "set_autoplay",
+          "set_clip_seconds",
+          "set_flush_on_clip_end",
+          "set_seed"
+        ]
+      }
+    }
+  ],
+  "error": null,
+  "save_error": null,
+  "timings": {
+    "generate_s": 8.150562436785549,
+    "encode_s": 0.4288795590400696
+  }
+}

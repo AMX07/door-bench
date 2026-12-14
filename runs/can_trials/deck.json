@@ -1,0 +1,74 @@
+[
+  {
+    "id": "soda-natural",
+    "title": "Coke can",
+    "target": "The tab pivots on its rivet and the front drinking panel opens inward. The tab stays attached.",
+    "prompt": "One five-second, real-time close-up, fixed camera, no cuts. The person opens the Coke can.",
+    "level": "Natural",
+    "image": "runs/can_trials/inputs/soda.jpg",
+    "video": "runs/can_trials/soda-natural/output.mp4",
+    "verdict": "Partial",
+    "rewrite": "Lift the tab, break the seal and fold the tab flat.",
+    "observed": "A hole appears under the lifted ring at 3 s. The scored front panel stays sealed."
+  },
+  {
+    "id": "soda-action",
+    "title": "Coke can",
+    "target": "The tab pivots on its rivet and the front drinking panel opens inward. The tab stays attached.",
+    "prompt": "One five-second, real-time close-up, fixed camera, no cuts. The person opens the Coke can by steadying the can with the left hand and lifting the back ring of the silver tab with the right index finger.",
+    "level": "Action",
+    "image": "runs/can_trials/inputs/soda.jpg",
+    "video": "runs/can_trials/soda-action/output.mp4",
+    "verdict": "Partial",
+    "rewrite": "The ring pivots around its rivet and presses the scored panel inward.",
+    "observed": "The tab lifts, but by 4.5 s two holes appear around it. The front score stays intact."
+  },
+  {
+    "id": "soda-directed",
+    "title": "Coke can",
+    "target": "The tab pivots on its rivet and the front drinking panel opens inward. The tab stays attached.",
+    "prompt": "One five-second, real-time close-up, fixed camera, no cuts. The person opens the Coke can by steadying the can with the left hand and lifting the back ring of the silver tab with the right index finger. The tab pivots at the rivet. Its short front end presses the scored panel down into the can. A dark drinking hole appears at the front. The hand moves aside, revealing the open hole and the tab still attached to its rivet.",
+    "level": "Directed",
+    "image": "runs/can_trials/inputs/soda.jpg",
+    "video": "runs/can_trials/soda-directed/output.mp4",
+    "verdict": "Partial",
+    "rewrite": "Press down on the ring to pivot it up and open the front panel. The tab stays attached.",
+    "observed": "The fingers lift away at 4 s. A hole appears at the back, where the ring used to be. The front panel stays intact."
+  },
+  {
+    "id": "tin-natural",
+    "title": "Can opener",
+    "target": "The knob turns and the cutting wheel advances, leaving a short cut just inside the rim. The lid stays attached.",
+    "prompt": "One five-second, real-time close-up, fixed camera, no cuts. The person starts opening this food tin using the manual can opener.",
+    "level": "Natural",
+    "image": "runs/can_trials/inputs/tin.jpg",
+    "video": "runs/can_trials/tin-natural/output.mp4",
+    "verdict": "Partial",
+    "rewrite": "Turn the knob and cut most of the way around the lid until it starts to separate.",
+    "observed": "The hand turns the knob repeatedly. At 5 s the lid still looks intact and the cutting head is in the same spot."
+  },
+  {
+    "id": "tin-action",
+    "title": "Can opener",
+    "target": "The knob turns and the cutting wheel advances, leaving a short cut just inside the rim. The lid stays attached.",
+    "prompt": "One five-second, real-time close-up, fixed camera, no cuts. The person starts opening this food tin using the manual can opener. They squeeze the two black handles together around the rim with one hand and turn the black wing knob with the other hand.",
+    "level": "Action",
+    "image": "runs/can_trials/inputs/tin.jpg",
+    "video": "runs/can_trials/tin-action/output.mp4",
+    "verdict": "Partial",
+    "rewrite": "Clamp the handles and turn the knob to advance the cut until the lid curls.",
+    "observed": "The knob turns and the hand regrips it. No visible cut or curl develops along the rim."
+  },
+  {
+    "id": "tin-directed",
+    "title": "Can opener",
+    "target": "The knob turns and the cutting wheel advances, leaving a short cut just inside the rim. The lid stays attached.",
+    "prompt": "One five-second, real-time close-up, fixed camera, no cuts. The person starts opening this food tin using the manual can opener. They squeeze the two black handles together around the rim with one hand and turn the black wing knob with the other hand. The metal cutting wheel punctures the lid and advances a few centimeters along the rim, leaving a short visible curved slit behind the wheel, just inside the rim. The lid stays attached to the tin.",
+    "level": "Directed",
+    "image": "runs/can_trials/inputs/tin.jpg",
+    "video": "runs/can_trials/tin-directed/output.mp4",
+    "verdict": "Partial",
+    "rewrite": "Puncture the lid and leave a short curved slit as the wheel travels around the rim.",
+    "observed": "A dark mark appears near the tool at 5 s. The knob turns, but no clear slit extends along the rim."
+  }
+]

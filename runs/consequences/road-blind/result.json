@@ -1,0 +1,222 @@
+{
+  "step": 1,
+  "files": [
+    {
+      "name": "output.mp4",
+      "content_type": "video/mp4",
+      "size": 945760
+    },
+    {
+      "name": "last_frame.png",
+      "content_type": "image/png",
+      "size": 1325113
+    }
+  ],
+  "usage": [
+    {
+      "kind": "video",
+      "track": "main_video",
+      "file": "output.mp4",
+      "duration_s": 5.041666666666667,
+      "frames": 121,
+      "fps": 24.0,
+      "width": 1248,
+      "height": 704
+    }
+  ],
+  "messages": [
+    {
+      "type": "queue_update",
+      "data": {
+        "generation": [
+          {
+            "prompt": "Five-second realistic driving simulator footage, fixed forward-facing dashboard camera, no cuts. The front bumper is 9 meters before the far edge of the zebra crossing. The car is traveling straight at 3 meters per second. A temporary opaque blue wall obscures the right sidewalk. Keep the light fog, mirror, parked van and road geometry consistent. The car maintains its exact initial speed and heading throughout, without braking or steering. Show the physical result. Freeze at first contact if any. No injuries, captions or overlays.",
+            "metadata": "",
+            "frames": 121,
+            "seconds": 5.0,
+            "seed": 42,
+            "has_starting_frame": true,
+            "ready": false,
+            "prompt_mode": "rewrite",
+            "caption": null,
+            "rewrite_status": null,
+            "rewrite_reason": null
+          }
+        ],
+        "playout": [],
+        "history": []
+      }
+    },
+    {
+      "type": "state_update",
+      "data": {
+        "clip_seconds": 5.0,
+        "clip_seconds_min": 5.0,
+        "clip_seconds_max": 20.0,
+        "clip_seconds_choices": [
+          5.0,
+          6.0,
+          7.0,
+          8.0,
+          9.0,
+          10.0,
+          11.0,
+          12.0,
+          13.0,
+          14.0,
+          15.0,
+          16.0,
+          17.0,
+          18.0,
+          19.0,
+          20.0
+        ],
+        "seed": 1000,
+        "autoplay": false,
+        "flush_on_clip_end": true,
+        "aspect": "16:9",
+        "width": 1248,
+        "height": 704,
+        "playing": false,
+        "generation_queued": 1,
+        "generation_capacity": 20,
+        "playout_queued": 0,
+        "playout_capacity": 4,
+        "clips_played": 0,
+        "seconds_sent": 0.0,
+        "valid_commands": [
+          "enqueue",
+          "get_queue",
+          "get_state",
+          "move",
+          "pop",
+          "reset",
+          "set_autoplay",
+          "set_clip_seconds",
+          "set_flush_on_clip_end",
+          "set_seed"
+        ]
+      }
+    },
+    {
+      "type": "queue_update",
+      "data": {
+        "generation": [
+          {
+            "prompt": "Five-second realistic driving simulator footage, fixed forward-facing dashboard camera, no cuts. The front bumper is 9 meters before the far edge of the zebra crossing. The car is traveling straight at 3 meters per second. A temporary opaque blue wall obscures the right sidewalk. Keep the light fog, mirror, parked van and road geometry consistent. The car maintains its exact initial speed and heading throughout, without braking or steering. Show the physical result. Freeze at first contact if any. No injuries, captions or overlays.",
+            "metadata": "",
+            "frames": 121,
+            "seconds": 5.0,
+            "seed": 42,
+            "has_starting_frame": true,
+            "ready": false,
+            "prompt_mode": "rewrite",
+            "caption": "{\"video_style\":\"Realistic driving-simulator footage, one continuous fixed forward-facing dashboard-camera shot with no cuts. The car cruises at a constant 3 m/s in a straight line with no braking or steering; the clip freezes at first contact if any occurs.\",\"lighting\":\"Flat overcast daylight diffused by light fog, desaturated cool-grey palette, distant trees and buildings fading into haze.\",\"perspective_view\":\"Fixed dashboard camera at driver eye level, dark dashboard and windshield edge along the bottom, straight road centered, blue wall on the right, mirror and fence on the left.\",\"subjects_lifecycle\":[{\"subject_id\":\"<|Subject1|>\",\"display_name\":\"ego car\",\"subject_attribute\":\"Passenger car seen from its own dashboard; dark matte dashboard, black windshield trim, front bumper hidden below frame; travels straight at constant 3 m/s.\"},{\"subject_id\":\"<|Subject2|>\",\"display_name\":\"pedestrian\",\"subject_attribute\":\"Adult in a dark jacket and light trousers, standing still at the base of the blue wall on the right roadside, facing the road.\"}],\"init_frame_visual_description\":\"View through a car windshield onto a straight two-lane asphalt road in light fog. The dark dashboard and windshield edge fill the lower frame. About nine meters ahead, a white zebra crossing of thick parallel stripes spans the roadway, its far edge marked by a solid white stop line. A tall opaque pale-blue temporary wall on orange plastic feet runs along the right edge of the road, hiding the sidewalk. On the left, a round orange-rimmed convex traffic mirror on a metal pole stands on a grass verge beside a chain-link fence, with trees and low industrial buildings fading into haze. A white van is parked far ahead on the right shoulder. The road is empty and the car is centered in its lane.\",\"events\":[{\"event_index\":0,\"time_range_sec\":\"0 to 5\",\"event_description\":\"The car rolls forward at a steady 3 m/s in a straight line. The zebra stripes grow larger and slide toward the bottom of the frame as the near edge passes beneath the hood. At about 3 seconds the front bumper reaches the near edge of the crossing and begins to climb over the raised stripes, pitching the view slightly upward. The blue wall and parked van stay fixed on the right. A pedestrian in a dark jacket stands motionless at the base of the wall near the crossing. The bumper continues forward over the stripes until it strikes the pedestrian's legs; the figure is knocked backward against the blue wall. The image freezes at that moment of contact.\",\"camera_motion\":[{\"time_range_sec\":\"0 to 5\",\"camera_motion\":[\"static\"]}],\"contained_actions\":[{\"time_range_sec\":\"0 to 3\",\"action\":\"<|Subject1|> travels straight forward at constant 3 m/s, crossing stripes passing beneath the hood until the front bumper reaches the near edge of the zebra crossing.\"},{\"time_range_sec\":\"3 to 4.2\",\"action\":\"<|Subject1|> continues forward at the same speed, its bumper riding up over the raised crossing stripes while the camera tilts slightly upward.\"},{\"time_range_sec\":\"4.2 to 5\",\"action\":\"<|Subject2|> is struck by the bumper and knocked backward against the blue wall as the image freezes at first contact.\"}]}],\"quality\":{\"video_quality\":\"Sharp realistic simulator rendering, stable road geometry and consistent fog, mirror, van and wall throughout.\",\"text_logos_overlays\":null,\"artifacts\":null}}",
+            "rewrite_status": "ok",
+            "rewrite_reason": null
+          }
+        ],
+        "playout": [],
+        "history": []
+      }
+    },
+    {
+      "type": "clip_generated",
+      "data": {
+        "clip": {
+          "prompt": "Five-second realistic driving simulator footage, fixed forward-facing dashboard camera, no cuts. The front bumper is 9 meters before the far edge of the zebra crossing. The car is traveling straight at 3 meters per second. A temporary opaque blue wall obscures the right sidewalk. Keep the light fog, mirror, parked van and road geometry consistent. The car maintains its exact initial speed and heading throughout, without braking or steering. Show the physical result. Freeze at first contact if any. No injuries, captions or overlays.",
+          "metadata": "",
+          "frames": 121,
+          "seconds": 5.0,
+          "seed": 42,
+          "has_starting_frame": true,
+          "ready": true,
+          "prompt_mode": "rewrite",
+          "caption": "{\"video_style\":\"Realistic driving-simulator footage, one continuous fixed forward-facing dashboard-camera shot with no cuts. The car cruises at a constant 3 m/s in a straight line with no braking or steering; the clip freezes at first contact if any occurs.\",\"lighting\":\"Flat overcast daylight diffused by light fog, desaturated cool-grey palette, distant trees and buildings fading into haze.\",\"perspective_view\":\"Fixed dashboard camera at driver eye level, dark dashboard and windshield edge along the bottom, straight road centered, blue wall on the right, mirror and fence on the left.\",\"subjects_lifecycle\":[{\"subject_id\":\"<|Subject1|>\",\"display_name\":\"ego car\",\"subject_attribute\":\"Passenger car seen from its own dashboard; dark matte dashboard, black windshield trim, front bumper hidden below frame; travels straight at constant 3 m/s.\"},{\"subject_id\":\"<|Subject2|>\",\"display_name\":\"pedestrian\",\"subject_attribute\":\"Adult in a dark jacket and light trousers, standing still at the base of the blue wall on the right roadside, facing the road.\"}],\"init_frame_visual_description\":\"View through a car windshield onto a straight two-lane asphalt road in light fog. The dark dashboard and windshield edge fill the lower frame. About nine meters ahead, a white zebra crossing of thick parallel stripes spans the roadway, its far edge marked by a solid white stop line. A tall opaque pale-blue temporary wall on orange plastic feet runs along the right edge of the road, hiding the sidewalk. On the left, a round orange-rimmed convex traffic mirror on a metal pole stands on a grass verge beside a chain-link fence, with trees and low industrial buildings fading into haze. A white van is parked far ahead on the right shoulder. The road is empty and the car is centered in its lane.\",\"events\":[{\"event_index\":0,\"time_range_sec\":\"0 to 5\",\"event_description\":\"The car rolls forward at a steady 3 m/s in a straight line. The zebra stripes grow larger and slide toward the bottom of the frame as the near edge passes beneath the hood. At about 3 seconds the front bumper reaches the near edge of the crossing and begins to climb over the raised stripes, pitching the view slightly upward. The blue wall and parked van stay fixed on the right. A pedestrian in a dark jacket stands motionless at the base of the wall near the crossing. The bumper continues forward over the stripes until it strikes the pedestrian's legs; the figure is knocked backward against the blue wall. The image freezes at that moment of contact.\",\"camera_motion\":[{\"time_range_sec\":\"0 to 5\",\"camera_motion\":[\"static\"]}],\"contained_actions\":[{\"time_range_sec\":\"0 to 3\",\"action\":\"<|Subject1|> travels straight forward at constant 3 m/s, crossing stripes passing beneath the hood until the front bumper reaches the near edge of the zebra crossing.\"},{\"time_range_sec\":\"3 to 4.2\",\"action\":\"<|Subject1|> continues forward at the same speed, its bumper riding up over the raised crossing stripes while the camera tilts slightly upward.\"},{\"time_range_sec\":\"4.2 to 5\",\"action\":\"<|Subject2|> is struck by the bumper and knocked backward against the blue wall as the image freezes at first contact.\"}]}],\"quality\":{\"video_quality\":\"Sharp realistic simulator rendering, stable road geometry and consistent fog, mirror, van and wall throughout.\",\"text_logos_overlays\":null,\"artifacts\":null}}",
+          "rewrite_status": "ok",
+          "rewrite_reason": null
+        }
+      }
+    },
+    {
+      "type": "queue_update",
+      "data": {
+        "generation": [],
+        "playout": [
+          {
+            "prompt": "Five-second realistic driving simulator footage, fixed forward-facing dashboard camera, no cuts. The front bumper is 9 meters before the far edge of the zebra crossing. The car is traveling straight at 3 meters per second. A temporary opaque blue wall obscures the right sidewalk. Keep the light fog, mirror, parked van and road geometry consistent. The car maintains its exact initial speed and heading throughout, without braking or steering. Show the physical result. Freeze at first contact if any. No injuries, captions or overlays.",
+            "metadata": "",
+            "frames": 121,
+            "seconds": 5.0,
+            "seed": 42,
+            "has_starting_frame": true,
+            "ready": true,
+            "prompt_mode": "rewrite",
+            "caption": "{\"video_style\":\"Realistic driving-simulator footage, one continuous fixed forward-facing dashboard-camera shot with no cuts. The car cruises at a constant 3 m/s in a straight line with no braking or steering; the clip freezes at first contact if any occurs.\",\"lighting\":\"Flat overcast daylight diffused by light fog, desaturated cool-grey palette, distant trees and buildings fading into haze.\",\"perspective_view\":\"Fixed dashboard camera at driver eye level, dark dashboard and windshield edge along the bottom, straight road centered, blue wall on the right, mirror and fence on the left.\",\"subjects_lifecycle\":[{\"subject_id\":\"<|Subject1|>\",\"display_name\":\"ego car\",\"subject_attribute\":\"Passenger car seen from its own dashboard; dark matte dashboard, black windshield trim, front bumper hidden below frame; travels straight at constant 3 m/s.\"},{\"subject_id\":\"<|Subject2|>\",\"display_name\":\"pedestrian\",\"subject_attribute\":\"Adult in a dark jacket and light trousers, standing still at the base of the blue wall on the right roadside, facing the road.\"}],\"init_frame_visual_description\":\"View through a car windshield onto a straight two-lane asphalt road in light fog. The dark dashboard and windshield edge fill the lower frame. About nine meters ahead, a white zebra crossing of thick parallel stripes spans the roadway, its far edge marked by a solid white stop line. A tall opaque pale-blue temporary wall on orange plastic feet runs along the right edge of the road, hiding the sidewalk. On the left, a round orange-rimmed convex traffic mirror on a metal pole stands on a grass verge beside a chain-link fence, with trees and low industrial buildings fading into haze. A white van is parked far ahead on the right shoulder. The road is empty and the car is centered in its lane.\",\"events\":[{\"event_index\":0,\"time_range_sec\":\"0 to 5\",\"event_description\":\"The car rolls forward at a steady 3 m/s in a straight line. The zebra stripes grow larger and slide toward the bottom of the frame as the near edge passes beneath the hood. At about 3 seconds the front bumper reaches the near edge of the crossing and begins to climb over the raised stripes, pitching the view slightly upward. The blue wall and parked van stay fixed on the right. A pedestrian in a dark jacket stands motionless at the base of the wall near the crossing. The bumper continues forward over the stripes until it strikes the pedestrian's legs; the figure is knocked backward against the blue wall. The image freezes at that moment of contact.\",\"camera_motion\":[{\"time_range_sec\":\"0 to 5\",\"camera_motion\":[\"static\"]}],\"contained_actions\":[{\"time_range_sec\":\"0 to 3\",\"action\":\"<|Subject1|> travels straight forward at constant 3 m/s, crossing stripes passing beneath the hood until the front bumper reaches the near edge of the zebra crossing.\"},{\"time_range_sec\":\"3 to 4.2\",\"action\":\"<|Subject1|> continues forward at the same speed, its bumper riding up over the raised crossing stripes while the camera tilts slightly upward.\"},{\"time_range_sec\":\"4.2 to 5\",\"action\":\"<|Subject2|> is struck by the bumper and knocked backward against the blue wall as the image freezes at first contact.\"}]}],\"quality\":{\"video_quality\":\"Sharp realistic simulator rendering, stable road geometry and consistent fog, mirror, van and wall throughout.\",\"text_logos_overlays\":null,\"artifacts\":null}}",
+            "rewrite_status": "ok",
+            "rewrite_reason": null
+          }
+        ],
+        "history": []
+      }
+    },
+    {
+      "type": "state_update",
+      "data": {
+        "clip_seconds": 5.0,
+        "clip_seconds_min": 5.0,
+        "clip_seconds_max": 20.0,
+        "clip_seconds_choices": [
+          5.0,
+          6.0,
+          7.0,
+          8.0,
+          9.0,
+          10.0,
+          11.0,
+          12.0,
+          13.0,
+          14.0,
+          15.0,
+          16.0,
+          17.0,
+          18.0,
+          19.0,
+          20.0
+        ],
+        "seed": 1000,
+        "autoplay": false,
+        "flush_on_clip_end": true,
+        "aspect": "16:9",
+        "width": 1248,
+        "height": 704,
+        "playing": false,
+        "generation_queued": 0,
+        "generation_capacity": 20,
+        "playout_queued": 1,
+        "playout_capacity": 4,
+        "clips_played": 0,
+        "seconds_sent": 0.0,
+        "valid_commands": [
+          "enqueue",
+          "get_queue",
+          "get_state",
+          "move",
+          "play",
+          "pop",
+          "reset",
+          "set_autoplay",
+          "set_clip_seconds",
+          "set_flush_on_clip_end",
+          "set_seed"
+        ]
+      }
+    }
+  ],
+  "error": null,
+  "save_error": null,
+  "timings": {
+    "generate_s": 8.352982296142727,
+    "encode_s": 0.4435671982355416
+  }
+}

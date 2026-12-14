@@ -1,0 +1,46 @@
+<!doctype html><html lang="en"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FastPAN2 · Doors and crossings</title>
+<style>
+*{box-sizing:border-box}body{background:#f6f5ef;color:#182c32;max-width:1540px;margin:auto;padding:4vw;font:16px/1.5 system-ui,sans-serif}
+header{font:600 13px monospace;letter-spacing:.12em;color:#006b62}
+h1,h2,h3{letter-spacing:-.04em;font-weight:580;line-height:1.12;margin:.4em 0}h1{font-size:clamp(32px,4.6vw,72px)}h2{font-size:clamp(24px,2.2vw,35px)}
+p{margin:.55em 0}section{border-top:1px solid #b6c2bc;margin:36px 0;padding-top:18px}
+section>p,footer,body>p{color:#526267;max-width:85ch} .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,345px),1fr));gap:1.6vw}
+article{min-width:0}.bar,.controls{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.bar{min-height:51px}b{font-size:13px;color:#97441b;white-space:nowrap}
+video{display:block;width:100%;aspect-ratio:1248 / 704;background:#111;border-radius:6px}
+.controls{margin:18px 0 6px;padding:10px 12px;background:#e6ebe6;border-radius:8px}
+button{color:white;background:#006b62;border:0;border-radius:5px;padding:10px;min-width:114px;cursor:pointer}
+input{accent-color:#006b62;min-width:35px;flex:1}output{font:14px monospace;white-space:nowrap}
+.aim{font-weight:600;font-size:15px;color:#12665d;margin-top:15px}.aim:before{content:'Target  ·  '}
+a,summary{color:#006b62;cursor:pointer}details,.file,footer{font-size:14px}details{margin:14px 0 4px}h4{margin:12px 0 2px}
+</style>
+<header>FASTPAN2 &nbsp; / &nbsp; IMAGE TO VIDEO &nbsp; / &nbsp; SEED 42</header>
+<h1>What happens if we change the action?</h1>
+<p>Seven five-second trials from two synthetic starting images. Each pair shares a clock. Drag to inspect a frame or expand the prompts to see what Reactor added before rendering.</p>
+<!--clips-->
+<footer>One sample per prompt. The assessments combine visual review with pixel checks. The road scene is illustrative and cannot establish real driving risk. In all three specified road cases the near stripe boundary remained at row 393 throughout. <a href="plan.json">Trial plan</a> · <a href="observations.json">Reviews</a></footer>
+<script>
+for(const group of document.querySelectorAll('section')){
+  const vs=[...group.querySelectorAll('video')], [first]=vs;
+  const play=group.querySelector('button'), slider=group.querySelector('input'), time=group.querySelector('output');
+  const show=t=>{slider.value=Math.round(t*24);time.textContent=(+slider.value/24).toFixed(2)+' s'};
+  const pause=()=>{vs.forEach(v=>v.pause());play.textContent='Play together'};
+  const seek=t=>{vs.forEach(v=>v.currentTime=t);show(t)};
+  slider.oninput=()=>{pause();seek(+slider.value/24)};
+  first.onended=pause;
+  function tick(){
+    if(first.paused)return;
+    show(first.currentTime);
+    for(const v of vs.slice(1))if(Math.abs(v.currentTime-first.currentTime)>.1)v.currentTime=first.currentTime;
+    requestAnimationFrame(tick)
+  }
+  play.onclick=async()=>{
+    if(!first.paused){pause();return}
+    if(first.currentTime>=5)seek(0);
+    try{await Promise.all(vs.map(v=>v.play()));play.textContent='Pause';tick()}
+    catch(e){pause();vs.forEach(v=>v.controls=true)}
+  }
+}
+</script></html>

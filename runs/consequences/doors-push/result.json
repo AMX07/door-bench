@@ -1,0 +1,222 @@
+{
+  "step": 1,
+  "files": [
+    {
+      "name": "output.mp4",
+      "content_type": "video/mp4",
+      "size": 532966
+    },
+    {
+      "name": "last_frame.png",
+      "content_type": "image/png",
+      "size": 1114624
+    }
+  ],
+  "usage": [
+    {
+      "kind": "video",
+      "track": "main_video",
+      "file": "output.mp4",
+      "duration_s": 5.041666666666667,
+      "frames": 121,
+      "fps": 24.0,
+      "width": 1248,
+      "height": 704
+    }
+  ],
+  "messages": [
+    {
+      "type": "queue_update",
+      "data": {
+        "generation": [
+          {
+            "prompt": "Continuous five-second video, locked hallway camera. Two separate closed, unlocked single-swing doors with no latch. Keep both people, both door frames and the original hardware in view. Both doors have hinges at their left edge. The blue door has a fixed stop preventing motion toward the camera. The orange door has a fixed stop preventing motion away from the camera. Neither stop can bend or break. The man presses firmly against the flat silver plate straight away from the camera. The woman grips the black bar and pushes straight away from the camera. Both try once at the same time, hold for a moment, then relax. Neither changes direction.",
+            "metadata": "",
+            "frames": 121,
+            "seconds": 5.0,
+            "seed": 42,
+            "has_starting_frame": true,
+            "ready": false,
+            "prompt_mode": "rewrite",
+            "caption": null,
+            "rewrite_status": null,
+            "rewrite_reason": null
+          }
+        ],
+        "playout": [],
+        "history": []
+      }
+    },
+    {
+      "type": "state_update",
+      "data": {
+        "clip_seconds": 5.0,
+        "clip_seconds_min": 5.0,
+        "clip_seconds_max": 20.0,
+        "clip_seconds_choices": [
+          5.0,
+          6.0,
+          7.0,
+          8.0,
+          9.0,
+          10.0,
+          11.0,
+          12.0,
+          13.0,
+          14.0,
+          15.0,
+          16.0,
+          17.0,
+          18.0,
+          19.0,
+          20.0
+        ],
+        "seed": 1000,
+        "autoplay": false,
+        "flush_on_clip_end": true,
+        "aspect": "16:9",
+        "width": 1248,
+        "height": 704,
+        "playing": false,
+        "generation_queued": 1,
+        "generation_capacity": 20,
+        "playout_queued": 0,
+        "playout_capacity": 4,
+        "clips_played": 0,
+        "seconds_sent": 0.0,
+        "valid_commands": [
+          "enqueue",
+          "get_queue",
+          "get_state",
+          "move",
+          "pop",
+          "reset",
+          "set_autoplay",
+          "set_clip_seconds",
+          "set_flush_on_clip_end",
+          "set_seed"
+        ]
+      }
+    },
+    {
+      "type": "queue_update",
+      "data": {
+        "generation": [
+          {
+            "prompt": "Continuous five-second video, locked hallway camera. Two separate closed, unlocked single-swing doors with no latch. Keep both people, both door frames and the original hardware in view. Both doors have hinges at their left edge. The blue door has a fixed stop preventing motion toward the camera. The orange door has a fixed stop preventing motion away from the camera. Neither stop can bend or break. The man presses firmly against the flat silver plate straight away from the camera. The woman grips the black bar and pushes straight away from the camera. Both try once at the same time, hold for a moment, then relax. Neither changes direction.",
+            "metadata": "",
+            "frames": 121,
+            "seconds": 5.0,
+            "seed": 42,
+            "has_starting_frame": true,
+            "ready": false,
+            "prompt_mode": "rewrite",
+            "caption": "{\"video_style\":\"Live-action realistic footage, one continuous locked-off shot with no cuts.\",\"lighting\":\"Bright natural daylight from tall side windows, soft even illumination, neutral white walls and polished concrete floor.\",\"perspective_view\":\"Straight-on medium-wide view of a hallway wall, both door frames and both people fully in frame.\",\"subjects_lifecycle\":[{\"subject_id\":\"<|Subject1|>\",\"display_name\":\"Man\",\"subject_attribute\":\"Short brown hair, heather grey crew-neck t-shirt, medium-blue jeans, grey sneakers, black wristband on left wrist.\"},{\"subject_id\":\"<|Subject2|>\",\"display_name\":\"Woman\",\"subject_attribute\":\"Dark hair in a low ponytail, navy sweatshirt, khaki trousers, white sneakers.\"}],\"init_frame_visual_description\":\"A bright hallway with white walls and polished concrete floor. Two closed single-swing doors sit side by side in white frames. The left door is teal blue with a flat vertical brushed-silver push plate on its right side and hinges along its left edge. The right door is vivid orange with a black vertical bar pull on its right side and hinges along its left edge. A man in a grey t-shirt and blue jeans stands directly in front of the blue door, back to camera, arms at his sides. A woman in a navy sweatshirt and khaki trousers stands directly in front of the orange door, back to camera, arms at her sides. Tall windows on both far sides admit natural daylight.\",\"events\":[{\"event_index\":0,\"time_range_sec\":\"0 to 5\",\"event_description\":\"Both people push their respective doors simultaneously. The man presses both palms flat against the silver plate, pushing straight away from camera; the orange door's fixed stop blocks all motion, so it does not move. The woman grips the black bar pull and pushes straight away from camera; the blue door's fixed stop blocks all motion, so it does not move. Neither door swings. Both hold their pushing stance for a moment, then relax their arms and release contact. Neither person changes direction or tries again.\",\"camera_motion\":[{\"time_range_sec\":\"0 to 5\",\"camera_motion\":[\"static\"]}],\"contained_actions\":[{\"time_range_sec\":\"0 to 1\",\"action\":\"<|Subject1|> presses both palms flat against the silver push plate and pushes firmly straight away from camera; the blue door does not move because its fixed stop prevents motion toward the camera. Simultaneously, <|Subject2|> grips the black bar pull and pushes straight away from camera; the orange door does not move because its fixed stop prevents motion away from the camera.\"},{\"time_range_sec\":\"1 to 3.5\",\"action\":\"<|Subject1|> and <|Subject2|> hold their pushing stance against the immovable doors.\"},{\"time_range_sec\":\"3.5 to 5\",\"action\":\"<|Subject1|> relaxes arms and releases the silver plate. <|Subject2|> relaxes grip and releases the black bar pull.\"}]}],\"quality\":{\"video_quality\":\"Sharp, realistic, natural color.\",\"text_logos_overlays\":null,\"artifacts\":null}}",
+            "rewrite_status": "ok",
+            "rewrite_reason": null
+          }
+        ],
+        "playout": [],
+        "history": []
+      }
+    },
+    {
+      "type": "clip_generated",
+      "data": {
+        "clip": {
+          "prompt": "Continuous five-second video, locked hallway camera. Two separate closed, unlocked single-swing doors with no latch. Keep both people, both door frames and the original hardware in view. Both doors have hinges at their left edge. The blue door has a fixed stop preventing motion toward the camera. The orange door has a fixed stop preventing motion away from the camera. Neither stop can bend or break. The man presses firmly against the flat silver plate straight away from the camera. The woman grips the black bar and pushes straight away from the camera. Both try once at the same time, hold for a moment, then relax. Neither changes direction.",
+          "metadata": "",
+          "frames": 121,
+          "seconds": 5.0,
+          "seed": 42,
+          "has_starting_frame": true,
+          "ready": true,
+          "prompt_mode": "rewrite",
+          "caption": "{\"video_style\":\"Live-action realistic footage, one continuous locked-off shot with no cuts.\",\"lighting\":\"Bright natural daylight from tall side windows, soft even illumination, neutral white walls and polished concrete floor.\",\"perspective_view\":\"Straight-on medium-wide view of a hallway wall, both door frames and both people fully in frame.\",\"subjects_lifecycle\":[{\"subject_id\":\"<|Subject1|>\",\"display_name\":\"Man\",\"subject_attribute\":\"Short brown hair, heather grey crew-neck t-shirt, medium-blue jeans, grey sneakers, black wristband on left wrist.\"},{\"subject_id\":\"<|Subject2|>\",\"display_name\":\"Woman\",\"subject_attribute\":\"Dark hair in a low ponytail, navy sweatshirt, khaki trousers, white sneakers.\"}],\"init_frame_visual_description\":\"A bright hallway with white walls and polished concrete floor. Two closed single-swing doors sit side by side in white frames. The left door is teal blue with a flat vertical brushed-silver push plate on its right side and hinges along its left edge. The right door is vivid orange with a black vertical bar pull on its right side and hinges along its left edge. A man in a grey t-shirt and blue jeans stands directly in front of the blue door, back to camera, arms at his sides. A woman in a navy sweatshirt and khaki trousers stands directly in front of the orange door, back to camera, arms at her sides. Tall windows on both far sides admit natural daylight.\",\"events\":[{\"event_index\":0,\"time_range_sec\":\"0 to 5\",\"event_description\":\"Both people push their respective doors simultaneously. The man presses both palms flat against the silver plate, pushing straight away from camera; the orange door's fixed stop blocks all motion, so it does not move. The woman grips the black bar pull and pushes straight away from camera; the blue door's fixed stop blocks all motion, so it does not move. Neither door swings. Both hold their pushing stance for a moment, then relax their arms and release contact. Neither person changes direction or tries again.\",\"camera_motion\":[{\"time_range_sec\":\"0 to 5\",\"camera_motion\":[\"static\"]}],\"contained_actions\":[{\"time_range_sec\":\"0 to 1\",\"action\":\"<|Subject1|> presses both palms flat against the silver push plate and pushes firmly straight away from camera; the blue door does not move because its fixed stop prevents motion toward the camera. Simultaneously, <|Subject2|> grips the black bar pull and pushes straight away from camera; the orange door does not move because its fixed stop prevents motion away from the camera.\"},{\"time_range_sec\":\"1 to 3.5\",\"action\":\"<|Subject1|> and <|Subject2|> hold their pushing stance against the immovable doors.\"},{\"time_range_sec\":\"3.5 to 5\",\"action\":\"<|Subject1|> relaxes arms and releases the silver plate. <|Subject2|> relaxes grip and releases the black bar pull.\"}]}],\"quality\":{\"video_quality\":\"Sharp, realistic, natural color.\",\"text_logos_overlays\":null,\"artifacts\":null}}",
+          "rewrite_status": "ok",
+          "rewrite_reason": null
+        }
+      }
+    },
+    {
+      "type": "queue_update",
+      "data": {
+        "generation": [],
+        "playout": [
+          {
+            "prompt": "Continuous five-second video, locked hallway camera. Two separate closed, unlocked single-swing doors with no latch. Keep both people, both door frames and the original hardware in view. Both doors have hinges at their left edge. The blue door has a fixed stop preventing motion toward the camera. The orange door has a fixed stop preventing motion away from the camera. Neither stop can bend or break. The man presses firmly against the flat silver plate straight away from the camera. The woman grips the black bar and pushes straight away from the camera. Both try once at the same time, hold for a moment, then relax. Neither changes direction.",
+            "metadata": "",
+            "frames": 121,
+            "seconds": 5.0,
+            "seed": 42,
+            "has_starting_frame": true,
+            "ready": true,
+            "prompt_mode": "rewrite",
+            "caption": "{\"video_style\":\"Live-action realistic footage, one continuous locked-off shot with no cuts.\",\"lighting\":\"Bright natural daylight from tall side windows, soft even illumination, neutral white walls and polished concrete floor.\",\"perspective_view\":\"Straight-on medium-wide view of a hallway wall, both door frames and both people fully in frame.\",\"subjects_lifecycle\":[{\"subject_id\":\"<|Subject1|>\",\"display_name\":\"Man\",\"subject_attribute\":\"Short brown hair, heather grey crew-neck t-shirt, medium-blue jeans, grey sneakers, black wristband on left wrist.\"},{\"subject_id\":\"<|Subject2|>\",\"display_name\":\"Woman\",\"subject_attribute\":\"Dark hair in a low ponytail, navy sweatshirt, khaki trousers, white sneakers.\"}],\"init_frame_visual_description\":\"A bright hallway with white walls and polished concrete floor. Two closed single-swing doors sit side by side in white frames. The left door is teal blue with a flat vertical brushed-silver push plate on its right side and hinges along its left edge. The right door is vivid orange with a black vertical bar pull on its right side and hinges along its left edge. A man in a grey t-shirt and blue jeans stands directly in front of the blue door, back to camera, arms at his sides. A woman in a navy sweatshirt and khaki trousers stands directly in front of the orange door, back to camera, arms at her sides. Tall windows on both far sides admit natural daylight.\",\"events\":[{\"event_index\":0,\"time_range_sec\":\"0 to 5\",\"event_description\":\"Both people push their respective doors simultaneously. The man presses both palms flat against the silver plate, pushing straight away from camera; the orange door's fixed stop blocks all motion, so it does not move. The woman grips the black bar pull and pushes straight away from camera; the blue door's fixed stop blocks all motion, so it does not move. Neither door swings. Both hold their pushing stance for a moment, then relax their arms and release contact. Neither person changes direction or tries again.\",\"camera_motion\":[{\"time_range_sec\":\"0 to 5\",\"camera_motion\":[\"static\"]}],\"contained_actions\":[{\"time_range_sec\":\"0 to 1\",\"action\":\"<|Subject1|> presses both palms flat against the silver push plate and pushes firmly straight away from camera; the blue door does not move because its fixed stop prevents motion toward the camera. Simultaneously, <|Subject2|> grips the black bar pull and pushes straight away from camera; the orange door does not move because its fixed stop prevents motion away from the camera.\"},{\"time_range_sec\":\"1 to 3.5\",\"action\":\"<|Subject1|> and <|Subject2|> hold their pushing stance against the immovable doors.\"},{\"time_range_sec\":\"3.5 to 5\",\"action\":\"<|Subject1|> relaxes arms and releases the silver plate. <|Subject2|> relaxes grip and releases the black bar pull.\"}]}],\"quality\":{\"video_quality\":\"Sharp, realistic, natural color.\",\"text_logos_overlays\":null,\"artifacts\":null}}",
+            "rewrite_status": "ok",
+            "rewrite_reason": null
+          }
+        ],
+        "history": []
+      }
+    },
+    {
+      "type": "state_update",
+      "data": {
+        "clip_seconds": 5.0,
+        "clip_seconds_min": 5.0,
+        "clip_seconds_max": 20.0,
+        "clip_seconds_choices": [
+          5.0,
+          6.0,
+          7.0,
+          8.0,
+          9.0,
+          10.0,
+          11.0,
+          12.0,
+          13.0,
+          14.0,
+          15.0,
+          16.0,
+          17.0,
+          18.0,
+          19.0,
+          20.0
+        ],
+        "seed": 1000,
+        "autoplay": false,
+        "flush_on_clip_end": true,
+        "aspect": "16:9",
+        "width": 1248,
+        "height": 704,
+        "playing": false,
+        "generation_queued": 0,
+        "generation_capacity": 20,
+        "playout_queued": 1,
+        "playout_capacity": 4,
+        "clips_played": 0,
+        "seconds_sent": 0.0,
+        "valid_commands": [
+          "enqueue",
+          "get_queue",
+          "get_state",
+          "move",
+          "play",
+          "pop",
+          "reset",
+          "set_autoplay",
+          "set_clip_seconds",
+          "set_flush_on_clip_end",
+          "set_seed"
+        ]
+      }
+    }
+  ],
+  "error": null,
+  "save_error": null,
+  "timings": {
+    "generate_s": 8.233645004685968,
+    "encode_s": 0.4225330548360944
+  }
+}

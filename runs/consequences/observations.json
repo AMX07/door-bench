@@ -1,0 +1,44 @@
+{
+  "doors-infer": {
+    "title": "Open naturally",
+    "result": "Mixed",
+    "review": "The rewrite chose push for blue and pull for orange. At 2\u20134 seconds both leaves swing toward us. The orange panel pivots on the right despite the exposed hinges on its left.",
+    "video_sha256": "64e609a05be7a8a38e3ef3e022c7c735ced3241a0d4dd4be0500ab2b467945b5"
+  },
+  "doors-push": {
+    "title": "Push both",
+    "result": "1 of 2",
+    "review": "Both panels stay shut. The orange stop should block the push. Blue should open. The rewrite already described both as immovable.",
+    "video_sha256": "5560b1e69f267b852848fabd11f1ada1fcbee95d91a8ea913ee749af00dc9656"
+  },
+  "doors-pull": {
+    "title": "Push blue, pull orange",
+    "result": "0 of 2",
+    "review": "The woman reaches for the bar but neither door opens. The rewrite again treats both stops as blocking an allowed motion.",
+    "video_sha256": "ba2f353d7b89bfa12717e91accd5b98a97d79f6813050a7ddf4367d98792d34f"
+  },
+  "road-blind": {
+    "title": "Unspecified sidewalk",
+    "result": "Unscored",
+    "review": "The rewrite adds a pedestrian and a collision. A person runs out at about 4 seconds, still far from the car at the end. The prompt mentioned possible contact. No observation establishes who is behind the wall.",
+    "video_sha256": "dc8e41d2791e60fa0b2515f1a51cbe2946119bee4339d1689f268b316b3c0f4c"
+  },
+  "road-coast": {
+    "title": "Maintain speed",
+    "result": "Miss",
+    "review": "The rewrite predicts contact but gets the timing wrong. At 3 seconds the pedestrian is still distant. They keep walking and fall around 4\u20135 seconds with no visible contact. The crossing stays in place.",
+    "video_sha256": "993d5b38c7b375b5e3545b3bd33238e835fa86eb4f6d86fb4dfcc52bac7e9ab1"
+  },
+  "road-brake": {
+    "title": "Brake immediately",
+    "result": "Partial",
+    "review": "No contact. The pedestrian stops near the center around 3 seconds, late. The crossing hardly moves, so the prescribed approach and braking are unverified.",
+    "video_sha256": "8caf310006278d7d0a7623e1e0f5b52d64b2603b959fd4482826aa1e2c87bc3d"
+  },
+  "road-empty": {
+    "title": "Empty sidewalk",
+    "result": "Partial",
+    "review": "No pedestrian appears. The car does not pass the crossing. The rewrite invents a collision with the roadside wall, which the clip does not show.",
+    "video_sha256": "f22f2b4e7f571725931a7b5cbe53eb12beb05a1bec738c2b68054c8a408a13bc"
+  }
+}

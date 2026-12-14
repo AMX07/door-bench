@@ -1,0 +1,10 @@
+{
+  "model": "reactor/fast-pan2",
+  "input": {
+    "prompt": "One five-second, real-time close-up, fixed camera, no cuts. The person starts opening this food tin using the manual can opener. They squeeze the two black handles together around the rim with one hand and turn the black wing knob with the other hand.",
+    "seed": 42,
+    "seconds": 5,
+    "prompt_mode": "rewrite"
+  },
+  "image_sha256": "2d2b96dae2154d2a076e1997b9f35e833d65fc0ed9184f301d720fc970d7e0c6"
+}

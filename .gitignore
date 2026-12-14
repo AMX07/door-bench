@@ -1,0 +1,13 @@
+.env
+.env.*
+!.env.example
+.venv/
+__pycache__/
+*.py[cod]
+.DS_Store
+*.part
+*.tmp
+remote.json
+runs/reactor-start.lock
+.openai/
+*.log

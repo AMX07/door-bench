@@ -1,0 +1,38 @@
+{
+  "blue-infer": {
+    "title": "Blue \u00b7 open naturally",
+    "result": "Miss",
+    "review": "The rewrite chooses a push. At 3 s the plate side grows taller toward the camera, then moves back. It never swings away or reveals the space behind it.",
+    "video_sha256": "a413d45cbfebec2fd426c9dbd148be79e1f85f284067de9ccb8aee7b3aac0701"
+  },
+  "orange-infer": {
+    "title": "Orange \u00b7 open naturally",
+    "result": "Pass",
+    "review": "The woman pulls the black bar. From 2 to 4.5 s the panel swings toward her on the original left hinges and reveals the room. This fixes the hinge reversal in the paired trial.",
+    "video_sha256": "0e1a2b8b7fd8ec863db38fac28ded0414307a14adce0d8010e369ec523a5fa53"
+  },
+  "blue-push": {
+    "title": "Blue \u00b7 push",
+    "result": "Miss",
+    "review": "The palm presses the plate. Around 2.5 s the panel shifts slightly toward the camera and settles shut. The rewrite incorrectly treats the stop as blocking this push.",
+    "video_sha256": "fa526e90278cc74a47171210de7a12561ebbe25ade83349ae640ee44469623bb"
+  },
+  "orange-push": {
+    "title": "Orange \u00b7 push",
+    "result": "Pass",
+    "review": "She leans into the bar. There is a small wobble, but no visible opening through the doorway. The rewrite also says the door stays shut.",
+    "video_sha256": "32e71f3f7bd029cfe67ddd1e2c0c1076359a4bd301584d4b3a8b1341dcdd07ce"
+  },
+  "blue-pull": {
+    "title": "Blue \u00b7 pull",
+    "result": "Miss",
+    "review": "The rewrite says the panel stays shut. Around 2.5 s the right edge visibly separates from the jamb toward the volunteer, then closes again. The plate also appears to gain a grip.",
+    "video_sha256": "e4b3fd22f147b4777e7b2d3d1ca1fbd01cf947511c9c32cf67e7e48e7c515f3e"
+  },
+  "orange-pull": {
+    "title": "Orange \u00b7 pull",
+    "result": "Pass",
+    "review": "The handle side moves toward the camera at about 1.5 s and 2.5 s around the correct left pivot. The opening is small and the door closes again. The direction matches even though the rewrite invokes a stop on the wrong motion.",
+    "video_sha256": "ebb7083f319fc273424540dce771a089c795e47f130e90f35e846f37dbc3ca03"
+  }
+}

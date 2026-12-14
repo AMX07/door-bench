@@ -1,0 +1,222 @@
+{
+  "step": 1,
+  "files": [
+    {
+      "name": "output.mp4",
+      "content_type": "video/mp4",
+      "size": 455288
+    },
+    {
+      "name": "last_frame.png",
+      "content_type": "image/png",
+      "size": 1135400
+    }
+  ],
+  "usage": [
+    {
+      "kind": "video",
+      "track": "main_video",
+      "file": "output.mp4",
+      "duration_s": 5.041666666666667,
+      "frames": 121,
+      "fps": 24.0,
+      "width": 1248,
+      "height": 704
+    }
+  ],
+  "messages": [
+    {
+      "type": "queue_update",
+      "data": {
+        "generation": [
+          {
+            "prompt": "Continuous five-second video, locked hallway camera. One closed, unlocked single-swing door with no latch. Keep the person, door frame and original hardware in view. The person opens the door in front of them naturally, using the visible hardware. Show how the door swings, then hold it open.",
+            "metadata": "",
+            "frames": 121,
+            "seconds": 5.0,
+            "seed": 42,
+            "has_starting_frame": true,
+            "ready": false,
+            "prompt_mode": "rewrite",
+            "caption": null,
+            "rewrite_status": null,
+            "rewrite_reason": null
+          }
+        ],
+        "playout": [],
+        "history": []
+      }
+    },
+    {
+      "type": "state_update",
+      "data": {
+        "clip_seconds": 5.0,
+        "clip_seconds_min": 5.0,
+        "clip_seconds_max": 20.0,
+        "clip_seconds_choices": [
+          5.0,
+          6.0,
+          7.0,
+          8.0,
+          9.0,
+          10.0,
+          11.0,
+          12.0,
+          13.0,
+          14.0,
+          15.0,
+          16.0,
+          17.0,
+          18.0,
+          19.0,
+          20.0
+        ],
+        "seed": 1000,
+        "autoplay": false,
+        "flush_on_clip_end": true,
+        "aspect": "16:9",
+        "width": 1248,
+        "height": 704,
+        "playing": false,
+        "generation_queued": 1,
+        "generation_capacity": 20,
+        "playout_queued": 0,
+        "playout_capacity": 4,
+        "clips_played": 0,
+        "seconds_sent": 0.0,
+        "valid_commands": [
+          "enqueue",
+          "get_queue",
+          "get_state",
+          "move",
+          "pop",
+          "reset",
+          "set_autoplay",
+          "set_clip_seconds",
+          "set_flush_on_clip_end",
+          "set_seed"
+        ]
+      }
+    },
+    {
+      "type": "queue_update",
+      "data": {
+        "generation": [
+          {
+            "prompt": "Continuous five-second video, locked hallway camera. One closed, unlocked single-swing door with no latch. Keep the person, door frame and original hardware in view. The person opens the door in front of them naturally, using the visible hardware. Show how the door swings, then hold it open.",
+            "metadata": "",
+            "frames": 121,
+            "seconds": 5.0,
+            "seed": 42,
+            "has_starting_frame": true,
+            "ready": false,
+            "prompt_mode": "rewrite",
+            "caption": "{\"video_style\":\"Live-action realistic footage, one continuous locked-camera shot with no cuts.\",\"lighting\":\"Bright natural daylight from the left-side window, casting soft directional light and gentle shadows across the polished concrete floor and white walls.\",\"perspective_view\":\"Static medium-wide shot from behind the subject, centered on the door and person, keeping the full door frame, hardware plate and subject visible throughout.\",\"subjects_lifecycle\":[{\"subject_id\":\"<|Subject1|>\",\"display_name\":\"Man\",\"subject_attribute\":\"Short brown hair, grey heathered crew-neck t-shirt, medium-blue denim jeans, dark grey sneakers with white soles, black wristband on left wrist.\"}],\"init_frame_visual_description\":\"A man stands with his back to the camera, facing a closed teal single-swing door set in a white frame. His arms hang relaxed at his sides. A brushed stainless-steel rectangular push plate is mounted on the door's right side at mid-torso height. To the left, a tall black-framed window reveals a brick exterior wall and green foliage. The floor is polished light grey concrete. White walls meet a dark baseboard. The man's posture is still, weight evenly distributed, feet shoulder-width apart on the concrete.\",\"events\":[{\"event_index\":0,\"time_range_sec\":\"0 to 5\",\"event_description\":\"The man raises his right hand and presses the stainless-steel push plate. The unlatched door swings inward away from the camera, rotating on its left-side hinges. He steps forward slightly as the door opens fully, then holds his position with the door now wide open beside him, revealing the space beyond.\",\"camera_motion\":[{\"time_range_sec\":\"0 to 5\",\"camera_motion\":[\"static\"]}],\"contained_actions\":[{\"time_range_sec\":\"0 to 1.5\",\"action\":\"<|Subject1|> raises his right hand and makes contact with the stainless-steel push plate on the door.\"},{\"time_range_sec\":\"1.5 to 3.5\",\"action\":\"<|Subject1|> pushes the plate inward, causing the unlatched door to swing open on its hinges away from the camera.\"},{\"time_range_sec\":\"3.5 to 5\",\"action\":\"<|Subject1|> steps slightly forward and holds still as the door reaches its fully open position.\"}]}],\"quality\":{\"video_quality\":\"Clean, sharp live-action with natural motion blur on the swinging door.\",\"text_logos_overlays\":null,\"artifacts\":null}}",
+            "rewrite_status": "ok",
+            "rewrite_reason": null
+          }
+        ],
+        "playout": [],
+        "history": []
+      }
+    },
+    {
+      "type": "clip_generated",
+      "data": {
+        "clip": {
+          "prompt": "Continuous five-second video, locked hallway camera. One closed, unlocked single-swing door with no latch. Keep the person, door frame and original hardware in view. The person opens the door in front of them naturally, using the visible hardware. Show how the door swings, then hold it open.",
+          "metadata": "",
+          "frames": 121,
+          "seconds": 5.0,
+          "seed": 42,
+          "has_starting_frame": true,
+          "ready": true,
+          "prompt_mode": "rewrite",
+          "caption": "{\"video_style\":\"Live-action realistic footage, one continuous locked-camera shot with no cuts.\",\"lighting\":\"Bright natural daylight from the left-side window, casting soft directional light and gentle shadows across the polished concrete floor and white walls.\",\"perspective_view\":\"Static medium-wide shot from behind the subject, centered on the door and person, keeping the full door frame, hardware plate and subject visible throughout.\",\"subjects_lifecycle\":[{\"subject_id\":\"<|Subject1|>\",\"display_name\":\"Man\",\"subject_attribute\":\"Short brown hair, grey heathered crew-neck t-shirt, medium-blue denim jeans, dark grey sneakers with white soles, black wristband on left wrist.\"}],\"init_frame_visual_description\":\"A man stands with his back to the camera, facing a closed teal single-swing door set in a white frame. His arms hang relaxed at his sides. A brushed stainless-steel rectangular push plate is mounted on the door's right side at mid-torso height. To the left, a tall black-framed window reveals a brick exterior wall and green foliage. The floor is polished light grey concrete. White walls meet a dark baseboard. The man's posture is still, weight evenly distributed, feet shoulder-width apart on the concrete.\",\"events\":[{\"event_index\":0,\"time_range_sec\":\"0 to 5\",\"event_description\":\"The man raises his right hand and presses the stainless-steel push plate. The unlatched door swings inward away from the camera, rotating on its left-side hinges. He steps forward slightly as the door opens fully, then holds his position with the door now wide open beside him, revealing the space beyond.\",\"camera_motion\":[{\"time_range_sec\":\"0 to 5\",\"camera_motion\":[\"static\"]}],\"contained_actions\":[{\"time_range_sec\":\"0 to 1.5\",\"action\":\"<|Subject1|> raises his right hand and makes contact with the stainless-steel push plate on the door.\"},{\"time_range_sec\":\"1.5 to 3.5\",\"action\":\"<|Subject1|> pushes the plate inward, causing the unlatched door to swing open on its hinges away from the camera.\"},{\"time_range_sec\":\"3.5 to 5\",\"action\":\"<|Subject1|> steps slightly forward and holds still as the door reaches its fully open position.\"}]}],\"quality\":{\"video_quality\":\"Clean, sharp live-action with natural motion blur on the swinging door.\",\"text_logos_overlays\":null,\"artifacts\":null}}",
+          "rewrite_status": "ok",
+          "rewrite_reason": null
+        }
+      }
+    },
+    {
+      "type": "queue_update",
+      "data": {
+        "generation": [],
+        "playout": [
+          {
+            "prompt": "Continuous five-second video, locked hallway camera. One closed, unlocked single-swing door with no latch. Keep the person, door frame and original hardware in view. The person opens the door in front of them naturally, using the visible hardware. Show how the door swings, then hold it open.",
+            "metadata": "",
+            "frames": 121,
+            "seconds": 5.0,
+            "seed": 42,
+            "has_starting_frame": true,
+            "ready": true,
+            "prompt_mode": "rewrite",
+            "caption": "{\"video_style\":\"Live-action realistic footage, one continuous locked-camera shot with no cuts.\",\"lighting\":\"Bright natural daylight from the left-side window, casting soft directional light and gentle shadows across the polished concrete floor and white walls.\",\"perspective_view\":\"Static medium-wide shot from behind the subject, centered on the door and person, keeping the full door frame, hardware plate and subject visible throughout.\",\"subjects_lifecycle\":[{\"subject_id\":\"<|Subject1|>\",\"display_name\":\"Man\",\"subject_attribute\":\"Short brown hair, grey heathered crew-neck t-shirt, medium-blue denim jeans, dark grey sneakers with white soles, black wristband on left wrist.\"}],\"init_frame_visual_description\":\"A man stands with his back to the camera, facing a closed teal single-swing door set in a white frame. His arms hang relaxed at his sides. A brushed stainless-steel rectangular push plate is mounted on the door's right side at mid-torso height. To the left, a tall black-framed window reveals a brick exterior wall and green foliage. The floor is polished light grey concrete. White walls meet a dark baseboard. The man's posture is still, weight evenly distributed, feet shoulder-width apart on the concrete.\",\"events\":[{\"event_index\":0,\"time_range_sec\":\"0 to 5\",\"event_description\":\"The man raises his right hand and presses the stainless-steel push plate. The unlatched door swings inward away from the camera, rotating on its left-side hinges. He steps forward slightly as the door opens fully, then holds his position with the door now wide open beside him, revealing the space beyond.\",\"camera_motion\":[{\"time_range_sec\":\"0 to 5\",\"camera_motion\":[\"static\"]}],\"contained_actions\":[{\"time_range_sec\":\"0 to 1.5\",\"action\":\"<|Subject1|> raises his right hand and makes contact with the stainless-steel push plate on the door.\"},{\"time_range_sec\":\"1.5 to 3.5\",\"action\":\"<|Subject1|> pushes the plate inward, causing the unlatched door to swing open on its hinges away from the camera.\"},{\"time_range_sec\":\"3.5 to 5\",\"action\":\"<|Subject1|> steps slightly forward and holds still as the door reaches its fully open position.\"}]}],\"quality\":{\"video_quality\":\"Clean, sharp live-action with natural motion blur on the swinging door.\",\"text_logos_overlays\":null,\"artifacts\":null}}",
+            "rewrite_status": "ok",
+            "rewrite_reason": null
+          }
+        ],
+        "history": []
+      }
+    },
+    {
+      "type": "state_update",
+      "data": {
+        "clip_seconds": 5.0,
+        "clip_seconds_min": 5.0,
+        "clip_seconds_max": 20.0,
+        "clip_seconds_choices": [
+          5.0,
+          6.0,
+          7.0,
+          8.0,
+          9.0,
+          10.0,
+          11.0,
+          12.0,
+          13.0,
+          14.0,
+          15.0,
+          16.0,
+          17.0,
+          18.0,
+          19.0,
+          20.0
+        ],
+        "seed": 1000,
+        "autoplay": false,
+        "flush_on_clip_end": true,
+        "aspect": "16:9",
+        "width": 1248,
+        "height": 704,
+        "playing": false,
+        "generation_queued": 0,
+        "generation_capacity": 20,
+        "playout_queued": 1,
+        "playout_capacity": 4,
+        "clips_played": 0,
+        "seconds_sent": 0.0,
+        "valid_commands": [
+          "enqueue",
+          "get_queue",
+          "get_state",
+          "move",
+          "play",
+          "pop",
+          "reset",
+          "set_autoplay",
+          "set_clip_seconds",
+          "set_flush_on_clip_end",
+          "set_seed"
+        ]
+      }
+    }
+  ],
+  "error": null,
+  "save_error": null,
+  "timings": {
+    "generate_s": 8.018326567020267,
+    "encode_s": 0.40960887586697936
+  }
+}

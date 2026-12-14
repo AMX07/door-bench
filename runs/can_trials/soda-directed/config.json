@@ -1,0 +1,10 @@
+{
+  "model": "reactor/fast-pan2",
+  "input": {
+    "prompt": "One five-second, real-time close-up, fixed camera, no cuts. The person opens the Coke can by steadying the can with the left hand and lifting the back ring of the silver tab with the right index finger. The tab pivots at the rivet. Its short front end presses the scored panel down into the can. A dark drinking hole appears at the front. The hand moves aside, revealing the open hole and the tab still attached to its rivet.",
+    "seed": 42,
+    "seconds": 5,
+    "prompt_mode": "rewrite"
+  },
+  "image_sha256": "c4ce1320a84c5f670122dba3780674a930e627dff84cec123d07a31145f555ae"
+}

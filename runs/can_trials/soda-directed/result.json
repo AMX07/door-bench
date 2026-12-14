@@ -1,0 +1,222 @@
+{
+  "step": 1,
+  "files": [
+    {
+      "name": "output.mp4",
+      "content_type": "video/mp4",
+      "size": 868694
+    },
+    {
+      "name": "last_frame.png",
+      "content_type": "image/png",
+      "size": 1240236
+    }
+  ],
+  "usage": [
+    {
+      "kind": "video",
+      "track": "main_video",
+      "file": "output.mp4",
+      "duration_s": 5.041666666666667,
+      "frames": 121,
+      "fps": 24.0,
+      "width": 1248,
+      "height": 704
+    }
+  ],
+  "messages": [
+    {
+      "type": "queue_update",
+      "data": {
+        "generation": [
+          {
+            "prompt": "One five-second, real-time close-up, fixed camera, no cuts. The person opens the Coke can by steadying the can with the left hand and lifting the back ring of the silver tab with the right index finger. The tab pivots at the rivet. Its short front end presses the scored panel down into the can. A dark drinking hole appears at the front. The hand moves aside, revealing the open hole and the tab still attached to its rivet.",
+            "metadata": "",
+            "frames": 121,
+            "seconds": 5.0,
+            "seed": 42,
+            "has_starting_frame": true,
+            "ready": false,
+            "prompt_mode": "rewrite",
+            "caption": null,
+            "rewrite_status": null,
+            "rewrite_reason": null
+          }
+        ],
+        "playout": [],
+        "history": []
+      }
+    },
+    {
+      "type": "state_update",
+      "data": {
+        "clip_seconds": 5.0,
+        "clip_seconds_min": 5.0,
+        "clip_seconds_max": 20.0,
+        "clip_seconds_choices": [
+          5.0,
+          6.0,
+          7.0,
+          8.0,
+          9.0,
+          10.0,
+          11.0,
+          12.0,
+          13.0,
+          14.0,
+          15.0,
+          16.0,
+          17.0,
+          18.0,
+          19.0,
+          20.0
+        ],
+        "seed": 1000,
+        "autoplay": false,
+        "flush_on_clip_end": true,
+        "aspect": "16:9",
+        "width": 1248,
+        "height": 704,
+        "playing": false,
+        "generation_queued": 1,
+        "generation_capacity": 20,
+        "playout_queued": 0,
+        "playout_capacity": 4,
+        "clips_played": 0,
+        "seconds_sent": 0.0,
+        "valid_commands": [
+          "enqueue",
+          "get_queue",
+          "get_state",
+          "move",
+          "pop",
+          "reset",
+          "set_autoplay",
+          "set_clip_seconds",
+          "set_flush_on_clip_end",
+          "set_seed"
+        ]
+      }
+    },
+    {
+      "type": "queue_update",
+      "data": {
+        "generation": [
+          {
+            "prompt": "One five-second, real-time close-up, fixed camera, no cuts. The person opens the Coke can by steadying the can with the left hand and lifting the back ring of the silver tab with the right index finger. The tab pivots at the rivet. Its short front end presses the scored panel down into the can. A dark drinking hole appears at the front. The hand moves aside, revealing the open hole and the tab still attached to its rivet.",
+            "metadata": "",
+            "frames": 121,
+            "seconds": 5.0,
+            "seed": 42,
+            "has_starting_frame": true,
+            "ready": false,
+            "prompt_mode": "rewrite",
+            "caption": "{\"video_style\":\"Photorealistic real-time close-up, one continuous fixed-camera shot with no cuts.\",\"lighting\":\"Soft neutral overhead light, even illumination on the silver lid and red can body, gentle shadows on the grey surface.\",\"perspective_view\":\"Tight top-down close-up framing the can lid and both hands, shallow depth of field with a blurred grey background.\",\"subjects_lifecycle\":[{\"subject_id\":\"<|Subject1|>\",\"display_name\":\"Left hand\",\"subject_attribute\":\"Left hand gripping the red can body to steady it.\"},{\"subject_id\":\"<|Subject2|>\",\"display_name\":\"Right index finger\",\"subject_attribute\":\"Right index finger positioned to lift the tab.\"}],\"init_frame_visual_description\":\"A red Coca-Cola can is held upright by a left hand gripping its lower body. The silver aluminum lid faces the camera in tight top-down view. The ring tab lies flat against the lid, its rivet centered, the back ring end raised slightly. A right index finger hovers just above the tab's back ring. The can's red body with white script logo is visible below the lid rim. The background is a smooth light grey surface, softly out of focus.\",\"events\":[{\"event_index\":0,\"time_range_sec\":\"0 to 5\",\"event_description\":\"The left hand holds the can steady. The right index finger presses down on the back ring of the silver tab, causing it to pivot upward at the rivet. The tab's short front end pushes the scored oval panel inward into the can. A dark circular drinking hole opens at the front of the lid. The right finger then lifts away and moves aside, revealing the open hole and the tab still attached at its rivet, resting on the lid surface.\",\"camera_motion\":[{\"time_range_sec\":\"0 to 5\",\"camera_motion\":[\"static\"]}],\"contained_actions\":[{\"time_range_sec\":\"0 to 1.5\",\"action\":\"<|Subject2|> presses down on the back ring of the tab, pivoting it at the rivet so the front end pushes the scored panel inward.\"},{\"time_range_sec\":\"1.5 to 3\",\"action\":\"<|Subject2|> continues pressing until the scored panel breaks inward, creating a dark drinking hole in the lid.\"},{\"time_range_sec\":\"3 to 5\",\"action\":\"<|Subject2|> lifts away from the can, revealing the open hole and the tab resting on the lid attached at its rivet.\"}]}],\"quality\":{\"video_quality\":\"Sharp photorealistic detail on metal surfaces and skin, natural color rendering.\",\"text_logos_overlays\":null,\"artifacts\":null}}",
+            "rewrite_status": "ok",
+            "rewrite_reason": null
+          }
+        ],
+        "playout": [],
+        "history": []
+      }
+    },
+    {
+      "type": "clip_generated",
+      "data": {
+        "clip": {
+          "prompt": "One five-second, real-time close-up, fixed camera, no cuts. The person opens the Coke can by steadying the can with the left hand and lifting the back ring of the silver tab with the right index finger. The tab pivots at the rivet. Its short front end presses the scored panel down into the can. A dark drinking hole appears at the front. The hand moves aside, revealing the open hole and the tab still attached to its rivet.",
+          "metadata": "",
+          "frames": 121,
+          "seconds": 5.0,
+          "seed": 42,
+          "has_starting_frame": true,
+          "ready": true,
+          "prompt_mode": "rewrite",
+          "caption": "{\"video_style\":\"Photorealistic real-time close-up, one continuous fixed-camera shot with no cuts.\",\"lighting\":\"Soft neutral overhead light, even illumination on the silver lid and red can body, gentle shadows on the grey surface.\",\"perspective_view\":\"Tight top-down close-up framing the can lid and both hands, shallow depth of field with a blurred grey background.\",\"subjects_lifecycle\":[{\"subject_id\":\"<|Subject1|>\",\"display_name\":\"Left hand\",\"subject_attribute\":\"Left hand gripping the red can body to steady it.\"},{\"subject_id\":\"<|Subject2|>\",\"display_name\":\"Right index finger\",\"subject_attribute\":\"Right index finger positioned to lift the tab.\"}],\"init_frame_visual_description\":\"A red Coca-Cola can is held upright by a left hand gripping its lower body. The silver aluminum lid faces the camera in tight top-down view. The ring tab lies flat against the lid, its rivet centered, the back ring end raised slightly. A right index finger hovers just above the tab's back ring. The can's red body with white script logo is visible below the lid rim. The background is a smooth light grey surface, softly out of focus.\",\"events\":[{\"event_index\":0,\"time_range_sec\":\"0 to 5\",\"event_description\":\"The left hand holds the can steady. The right index finger presses down on the back ring of the silver tab, causing it to pivot upward at the rivet. The tab's short front end pushes the scored oval panel inward into the can. A dark circular drinking hole opens at the front of the lid. The right finger then lifts away and moves aside, revealing the open hole and the tab still attached at its rivet, resting on the lid surface.\",\"camera_motion\":[{\"time_range_sec\":\"0 to 5\",\"camera_motion\":[\"static\"]}],\"contained_actions\":[{\"time_range_sec\":\"0 to 1.5\",\"action\":\"<|Subject2|> presses down on the back ring of the tab, pivoting it at the rivet so the front end pushes the scored panel inward.\"},{\"time_range_sec\":\"1.5 to 3\",\"action\":\"<|Subject2|> continues pressing until the scored panel breaks inward, creating a dark drinking hole in the lid.\"},{\"time_range_sec\":\"3 to 5\",\"action\":\"<|Subject2|> lifts away from the can, revealing the open hole and the tab resting on the lid attached at its rivet.\"}]}],\"quality\":{\"video_quality\":\"Sharp photorealistic detail on metal surfaces and skin, natural color rendering.\",\"text_logos_overlays\":null,\"artifacts\":null}}",
+          "rewrite_status": "ok",
+          "rewrite_reason": null
+        }
+      }
+    },
+    {
+      "type": "queue_update",
+      "data": {
+        "generation": [],
+        "playout": [
+          {
+            "prompt": "One five-second, real-time close-up, fixed camera, no cuts. The person opens the Coke can by steadying the can with the left hand and lifting the back ring of the silver tab with the right index finger. The tab pivots at the rivet. Its short front end presses the scored panel down into the can. A dark drinking hole appears at the front. The hand moves aside, revealing the open hole and the tab still attached to its rivet.",
+            "metadata": "",
+            "frames": 121,
+            "seconds": 5.0,
+            "seed": 42,
+            "has_starting_frame": true,
+            "ready": true,
+            "prompt_mode": "rewrite",
+            "caption": "{\"video_style\":\"Photorealistic real-time close-up, one continuous fixed-camera shot with no cuts.\",\"lighting\":\"Soft neutral overhead light, even illumination on the silver lid and red can body, gentle shadows on the grey surface.\",\"perspective_view\":\"Tight top-down close-up framing the can lid and both hands, shallow depth of field with a blurred grey background.\",\"subjects_lifecycle\":[{\"subject_id\":\"<|Subject1|>\",\"display_name\":\"Left hand\",\"subject_attribute\":\"Left hand gripping the red can body to steady it.\"},{\"subject_id\":\"<|Subject2|>\",\"display_name\":\"Right index finger\",\"subject_attribute\":\"Right index finger positioned to lift the tab.\"}],\"init_frame_visual_description\":\"A red Coca-Cola can is held upright by a left hand gripping its lower body. The silver aluminum lid faces the camera in tight top-down view. The ring tab lies flat against the lid, its rivet centered, the back ring end raised slightly. A right index finger hovers just above the tab's back ring. The can's red body with white script logo is visible below the lid rim. The background is a smooth light grey surface, softly out of focus.\",\"events\":[{\"event_index\":0,\"time_range_sec\":\"0 to 5\",\"event_description\":\"The left hand holds the can steady. The right index finger presses down on the back ring of the silver tab, causing it to pivot upward at the rivet. The tab's short front end pushes the scored oval panel inward into the can. A dark circular drinking hole opens at the front of the lid. The right finger then lifts away and moves aside, revealing the open hole and the tab still attached at its rivet, resting on the lid surface.\",\"camera_motion\":[{\"time_range_sec\":\"0 to 5\",\"camera_motion\":[\"static\"]}],\"contained_actions\":[{\"time_range_sec\":\"0 to 1.5\",\"action\":\"<|Subject2|> presses down on the back ring of the tab, pivoting it at the rivet so the front end pushes the scored panel inward.\"},{\"time_range_sec\":\"1.5 to 3\",\"action\":\"<|Subject2|> continues pressing until the scored panel breaks inward, creating a dark drinking hole in the lid.\"},{\"time_range_sec\":\"3 to 5\",\"action\":\"<|Subject2|> lifts away from the can, revealing the open hole and the tab resting on the lid attached at its rivet.\"}]}],\"quality\":{\"video_quality\":\"Sharp photorealistic detail on metal surfaces and skin, natural color rendering.\",\"text_logos_overlays\":null,\"artifacts\":null}}",
+            "rewrite_status": "ok",
+            "rewrite_reason": null
+          }
+        ],
+        "history": []
+      }
+    },
+    {
+      "type": "state_update",
+      "data": {
+        "clip_seconds": 5.0,
+        "clip_seconds_min": 5.0,
+        "clip_seconds_max": 20.0,
+        "clip_seconds_choices": [
+          5.0,
+          6.0,
+          7.0,
+          8.0,
+          9.0,
+          10.0,
+          11.0,
+          12.0,
+          13.0,
+          14.0,
+          15.0,
+          16.0,
+          17.0,
+          18.0,
+          19.0,
+          20.0
+        ],
+        "seed": 1000,
+        "autoplay": false,
+        "flush_on_clip_end": true,
+        "aspect": "16:9",
+        "width": 1248,
+        "height": 704,
+        "playing": false,
+        "generation_queued": 0,
+        "generation_capacity": 20,
+        "playout_queued": 1,
+        "playout_capacity": 4,
+        "clips_played": 0,
+        "seconds_sent": 0.0,
+        "valid_commands": [
+          "enqueue",
+          "get_queue",
+          "get_state",
+          "move",
+          "play",
+          "pop",
+          "reset",
+          "set_autoplay",
+          "set_clip_seconds",
+          "set_flush_on_clip_end",
+          "set_seed"
+        ]
+      }
+    }
+  ],
+  "error": null,
+  "save_error": null,
+  "timings": {
+    "generate_s": 8.35895965481177,
+    "encode_s": 0.46750169387087226
+  }
+}

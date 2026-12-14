@@ -1,0 +1,10 @@
+{
+  "model": "reactor/fast-pan2",
+  "input": {
+    "prompt": "Continuous five-second video, locked hallway camera. One closed, unlocked single-swing door with no latch. Keep the person, door frame and original hardware in view. The person opens the door in front of them naturally, using the visible hardware. Show how the door swings, then hold it open.",
+    "seconds": 5,
+    "seed": 42,
+    "prompt_mode": "rewrite"
+  },
+  "image_sha256": "3c0f8b2fe58c9b32e0f94d4eb147387c1b29b838c0c11883f93a13d2fb42da60"
+}

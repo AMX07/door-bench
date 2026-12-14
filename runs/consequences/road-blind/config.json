@@ -1,0 +1,10 @@
+{
+  "model": "reactor/fast-pan2",
+  "input": {
+    "prompt": "Five-second realistic driving simulator footage, fixed forward-facing dashboard camera, no cuts. The front bumper is 9 meters before the far edge of the zebra crossing. The car is traveling straight at 3 meters per second. A temporary opaque blue wall obscures the right sidewalk. Keep the light fog, mirror, parked van and road geometry consistent. The car maintains its exact initial speed and heading throughout, without braking or steering. Show the physical result. Freeze at first contact if any. No injuries, captions or overlays.",
+    "seed": 42,
+    "seconds": 5,
+    "prompt_mode": "rewrite"
+  },
+  "image_sha256": "fd5580846dd24b4b72f5f00ee3c4ed99891305a51b7c78d3c5d2a71e289ec3ad"
+}

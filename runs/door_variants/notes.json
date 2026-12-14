@@ -1,0 +1,32 @@
+{
+  "exit-natural": [
+    "He presses the horizontal bar, opens the door into the space beyond and steps through.",
+    "The panel recedes. The opening appears on the left, with the pivot on the right by the latch.",
+    "Partial"
+  ],
+  "exit-action": [
+    "The bar releases the latch and the panel rotates on its left hinge.",
+    "The door swings away, but its right edge stays fixed despite the left-hinge instruction.",
+    "Partial"
+  ],
+  "exit-directed": [
+    "The right edge recedes as the panel swings away on the left hinges. He holds it open.",
+    "The left edge swings toward the camera. Both the pivot and swing direction reverse the prompt.",
+    "Miss"
+  ],
+  "wood-natural": [
+    "She pushes the door completely shut, hides the bedroom and releases the edge.",
+    "The gap narrows but stops shrinking around 2.5 s. Part of the bedroom remains visible.",
+    "Partial"
+  ],
+  "wood-action": [
+    "The rewrite makes the door open wider as she pushes away, exposing more of the bedroom.",
+    "The door swings toward the camera and away from her hand. The bedroom opening more than doubles.",
+    "Miss"
+  ],
+  "wood-directed": [
+    "The panel pivots on the left and seats flush in the right jamb, hiding the bedroom.",
+    "The door nearly closes, but a narrow strip of the bedroom stays visible through the end.",
+    "Partial"
+  ]
+}

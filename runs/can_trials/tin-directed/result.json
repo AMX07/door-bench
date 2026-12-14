@@ -1,0 +1,222 @@
+{
+  "step": 1,
+  "files": [
+    {
+      "name": "output.mp4",
+      "content_type": "video/mp4",
+      "size": 986286
+    },
+    {
+      "name": "last_frame.png",
+      "content_type": "image/png",
+      "size": 1313709
+    }
+  ],
+  "usage": [
+    {
+      "kind": "video",
+      "track": "main_video",
+      "file": "output.mp4",
+      "duration_s": 5.041666666666667,
+      "frames": 121,
+      "fps": 24.0,
+      "width": 1248,
+      "height": 704
+    }
+  ],
+  "messages": [
+    {
+      "type": "queue_update",
+      "data": {
+        "generation": [
+          {
+            "prompt": "One five-second, real-time close-up, fixed camera, no cuts. The person starts opening this food tin using the manual can opener. They squeeze the two black handles together around the rim with one hand and turn the black wing knob with the other hand. The metal cutting wheel punctures the lid and advances a few centimeters along the rim, leaving a short visible curved slit behind the wheel, just inside the rim. The lid stays attached to the tin.",
+            "metadata": "",
+            "frames": 121,
+            "seconds": 5.0,
+            "seed": 42,
+            "has_starting_frame": true,
+            "ready": false,
+            "prompt_mode": "rewrite",
+            "caption": null,
+            "rewrite_status": null,
+            "rewrite_reason": null
+          }
+        ],
+        "playout": [],
+        "history": []
+      }
+    },
+    {
+      "type": "state_update",
+      "data": {
+        "clip_seconds": 5.0,
+        "clip_seconds_min": 5.0,
+        "clip_seconds_max": 20.0,
+        "clip_seconds_choices": [
+          5.0,
+          6.0,
+          7.0,
+          8.0,
+          9.0,
+          10.0,
+          11.0,
+          12.0,
+          13.0,
+          14.0,
+          15.0,
+          16.0,
+          17.0,
+          18.0,
+          19.0,
+          20.0
+        ],
+        "seed": 1000,
+        "autoplay": false,
+        "flush_on_clip_end": true,
+        "aspect": "16:9",
+        "width": 1248,
+        "height": 704,
+        "playing": false,
+        "generation_queued": 1,
+        "generation_capacity": 20,
+        "playout_queued": 0,
+        "playout_capacity": 4,
+        "clips_played": 0,
+        "seconds_sent": 0.0,
+        "valid_commands": [
+          "enqueue",
+          "get_queue",
+          "get_state",
+          "move",
+          "pop",
+          "reset",
+          "set_autoplay",
+          "set_clip_seconds",
+          "set_flush_on_clip_end",
+          "set_seed"
+        ]
+      }
+    },
+    {
+      "type": "queue_update",
+      "data": {
+        "generation": [
+          {
+            "prompt": "One five-second, real-time close-up, fixed camera, no cuts. The person starts opening this food tin using the manual can opener. They squeeze the two black handles together around the rim with one hand and turn the black wing knob with the other hand. The metal cutting wheel punctures the lid and advances a few centimeters along the rim, leaving a short visible curved slit behind the wheel, just inside the rim. The lid stays attached to the tin.",
+            "metadata": "",
+            "frames": 121,
+            "seconds": 5.0,
+            "seed": 42,
+            "has_starting_frame": true,
+            "ready": false,
+            "prompt_mode": "rewrite",
+            "caption": "{\"video_style\":\"Photorealistic real-time close-up, one uninterrupted continuous shot with no cuts. The camera stays fixed throughout, holding the same framing from start to finish.\",\"lighting\":\"Bright, even overhead studio light. Soft diffuse shadows fall on the neutral light-grey surface. The tin and opener body show clean specular highlights on their brushed metal surfaces.\",\"perspective_view\":\"Close-up, slightly elevated angle looking down at the tin top and the opener mechanism. The tin occupies the right half of the frame; the hands and opener fill the left and center.\",\"subjects_lifecycle\":[{\"subject_id\":\"<|Subject1|>\",\"display_name\":\"Person's hands\",\"subject_attribute\":\"Two light-skinned hands. The left hand grips the two black rubberized handles of the can opener. The right hand reaches to the black wing knob on top of the opener head.\"},{\"subject_id\":\"<|Subject2|>\",\"display_name\":\"Manual can opener\",\"subject_attribute\":\"Silver stainless-steel body with two black rubberized handles, a small metal cutting wheel at the front, and a black plastic wing knob on top for turning.\"},{\"subject_id\":\"<|Subject3|>\",\"display_name\":\"Food tin\",\"subject_attribute\":\"Cylindrical silver tin with horizontal ridges along its body and a flat sealed lid on top featuring concentric circular grooves.\"}],\"init_frame_visual_description\":\"A close-up, slightly elevated view shows a silver cylindrical food tin resting upright on a smooth light-grey surface. The tin's flat top lid has concentric circular grooves and a clean sealed rim. A manual can opener with two black rubberized handles and a stainless-steel body is positioned at the left edge of the tin's rim. A person's left hand grips both handles firmly, while the right hand hovers above the black wing knob on the opener head. The cutting wheel sits against the outer edge of the lid rim. Bright, even overhead light produces soft shadows and clean specular highlights on the metal surfaces.\",\"events\":[{\"event_index\":0,\"time_range_sec\":\"0 to 5\",\"event_description\":\"The left hand squeezes the two black handles together, pressing the cutting wheel firmly through the tin lid at the rim. The right hand begins turning the black wing knob clockwise in steady rotations. The cutting wheel punctures the lid and advances along the rim, leaving a short visible curved slit just inside the rim behind the wheel. The lid remains attached to the tin body throughout. The camera stays fixed, keeping the tin top and opener mechanism in frame.\",\"camera_motion\":[{\"time_range_sec\":\"0 to 5\",\"camera_motion\":[\"static\"]}],\"contained_actions\":[{\"time_range_sec\":\"0 to 1\",\"action\":\"<|Subject1|> left hand squeezes the two black handles of <|Subject2|> together, pressing the cutting wheel into the tin lid rim.\"},{\"time_range_sec\":\"1 to 5\",\"action\":\"<|Subject1|> right hand turns the black wing knob of <|Subject2|> clockwise in steady rotations while the left hand maintains the squeeze. The cutting wheel punctures the lid and advances a few centimeters along the rim, leaving a short curved slit just inside the rim. The lid stays attached to <|Subject3|>.\"}]}],\"quality\":{\"video_quality\":\"Photorealistic, sharp detail on metal surfaces and skin, natural motion blur on the turning knob.\",\"text_logos_overlays\":null,\"artifacts\":null}}",
+            "rewrite_status": "ok",
+            "rewrite_reason": null
+          }
+        ],
+        "playout": [],
+        "history": []
+      }
+    },
+    {
+      "type": "clip_generated",
+      "data": {
+        "clip": {
+          "prompt": "One five-second, real-time close-up, fixed camera, no cuts. The person starts opening this food tin using the manual can opener. They squeeze the two black handles together around the rim with one hand and turn the black wing knob with the other hand. The metal cutting wheel punctures the lid and advances a few centimeters along the rim, leaving a short visible curved slit behind the wheel, just inside the rim. The lid stays attached to the tin.",
+          "metadata": "",
+          "frames": 121,
+          "seconds": 5.0,
+          "seed": 42,
+          "has_starting_frame": true,
+          "ready": true,
+          "prompt_mode": "rewrite",
+          "caption": "{\"video_style\":\"Photorealistic real-time close-up, one uninterrupted continuous shot with no cuts. The camera stays fixed throughout, holding the same framing from start to finish.\",\"lighting\":\"Bright, even overhead studio light. Soft diffuse shadows fall on the neutral light-grey surface. The tin and opener body show clean specular highlights on their brushed metal surfaces.\",\"perspective_view\":\"Close-up, slightly elevated angle looking down at the tin top and the opener mechanism. The tin occupies the right half of the frame; the hands and opener fill the left and center.\",\"subjects_lifecycle\":[{\"subject_id\":\"<|Subject1|>\",\"display_name\":\"Person's hands\",\"subject_attribute\":\"Two light-skinned hands. The left hand grips the two black rubberized handles of the can opener. The right hand reaches to the black wing knob on top of the opener head.\"},{\"subject_id\":\"<|Subject2|>\",\"display_name\":\"Manual can opener\",\"subject_attribute\":\"Silver stainless-steel body with two black rubberized handles, a small metal cutting wheel at the front, and a black plastic wing knob on top for turning.\"},{\"subject_id\":\"<|Subject3|>\",\"display_name\":\"Food tin\",\"subject_attribute\":\"Cylindrical silver tin with horizontal ridges along its body and a flat sealed lid on top featuring concentric circular grooves.\"}],\"init_frame_visual_description\":\"A close-up, slightly elevated view shows a silver cylindrical food tin resting upright on a smooth light-grey surface. The tin's flat top lid has concentric circular grooves and a clean sealed rim. A manual can opener with two black rubberized handles and a stainless-steel body is positioned at the left edge of the tin's rim. A person's left hand grips both handles firmly, while the right hand hovers above the black wing knob on the opener head. The cutting wheel sits against the outer edge of the lid rim. Bright, even overhead light produces soft shadows and clean specular highlights on the metal surfaces.\",\"events\":[{\"event_index\":0,\"time_range_sec\":\"0 to 5\",\"event_description\":\"The left hand squeezes the two black handles together, pressing the cutting wheel firmly through the tin lid at the rim. The right hand begins turning the black wing knob clockwise in steady rotations. The cutting wheel punctures the lid and advances along the rim, leaving a short visible curved slit just inside the rim behind the wheel. The lid remains attached to the tin body throughout. The camera stays fixed, keeping the tin top and opener mechanism in frame.\",\"camera_motion\":[{\"time_range_sec\":\"0 to 5\",\"camera_motion\":[\"static\"]}],\"contained_actions\":[{\"time_range_sec\":\"0 to 1\",\"action\":\"<|Subject1|> left hand squeezes the two black handles of <|Subject2|> together, pressing the cutting wheel into the tin lid rim.\"},{\"time_range_sec\":\"1 to 5\",\"action\":\"<|Subject1|> right hand turns the black wing knob of <|Subject2|> clockwise in steady rotations while the left hand maintains the squeeze. The cutting wheel punctures the lid and advances a few centimeters along the rim, leaving a short curved slit just inside the rim. The lid stays attached to <|Subject3|>.\"}]}],\"quality\":{\"video_quality\":\"Photorealistic, sharp detail on metal surfaces and skin, natural motion blur on the turning knob.\",\"text_logos_overlays\":null,\"artifacts\":null}}",
+          "rewrite_status": "ok",
+          "rewrite_reason": null
+        }
+      }
+    },
+    {
+      "type": "queue_update",
+      "data": {
+        "generation": [],
+        "playout": [
+          {
+            "prompt": "One five-second, real-time close-up, fixed camera, no cuts. The person starts opening this food tin using the manual can opener. They squeeze the two black handles together around the rim with one hand and turn the black wing knob with the other hand. The metal cutting wheel punctures the lid and advances a few centimeters along the rim, leaving a short visible curved slit behind the wheel, just inside the rim. The lid stays attached to the tin.",
+            "metadata": "",
+            "frames": 121,
+            "seconds": 5.0,
+            "seed": 42,
+            "has_starting_frame": true,
+            "ready": true,
+            "prompt_mode": "rewrite",
+            "caption": "{\"video_style\":\"Photorealistic real-time close-up, one uninterrupted continuous shot with no cuts. The camera stays fixed throughout, holding the same framing from start to finish.\",\"lighting\":\"Bright, even overhead studio light. Soft diffuse shadows fall on the neutral light-grey surface. The tin and opener body show clean specular highlights on their brushed metal surfaces.\",\"perspective_view\":\"Close-up, slightly elevated angle looking down at the tin top and the opener mechanism. The tin occupies the right half of the frame; the hands and opener fill the left and center.\",\"subjects_lifecycle\":[{\"subject_id\":\"<|Subject1|>\",\"display_name\":\"Person's hands\",\"subject_attribute\":\"Two light-skinned hands. The left hand grips the two black rubberized handles of the can opener. The right hand reaches to the black wing knob on top of the opener head.\"},{\"subject_id\":\"<|Subject2|>\",\"display_name\":\"Manual can opener\",\"subject_attribute\":\"Silver stainless-steel body with two black rubberized handles, a small metal cutting wheel at the front, and a black plastic wing knob on top for turning.\"},{\"subject_id\":\"<|Subject3|>\",\"display_name\":\"Food tin\",\"subject_attribute\":\"Cylindrical silver tin with horizontal ridges along its body and a flat sealed lid on top featuring concentric circular grooves.\"}],\"init_frame_visual_description\":\"A close-up, slightly elevated view shows a silver cylindrical food tin resting upright on a smooth light-grey surface. The tin's flat top lid has concentric circular grooves and a clean sealed rim. A manual can opener with two black rubberized handles and a stainless-steel body is positioned at the left edge of the tin's rim. A person's left hand grips both handles firmly, while the right hand hovers above the black wing knob on the opener head. The cutting wheel sits against the outer edge of the lid rim. Bright, even overhead light produces soft shadows and clean specular highlights on the metal surfaces.\",\"events\":[{\"event_index\":0,\"time_range_sec\":\"0 to 5\",\"event_description\":\"The left hand squeezes the two black handles together, pressing the cutting wheel firmly through the tin lid at the rim. The right hand begins turning the black wing knob clockwise in steady rotations. The cutting wheel punctures the lid and advances along the rim, leaving a short visible curved slit just inside the rim behind the wheel. The lid remains attached to the tin body throughout. The camera stays fixed, keeping the tin top and opener mechanism in frame.\",\"camera_motion\":[{\"time_range_sec\":\"0 to 5\",\"camera_motion\":[\"static\"]}],\"contained_actions\":[{\"time_range_sec\":\"0 to 1\",\"action\":\"<|Subject1|> left hand squeezes the two black handles of <|Subject2|> together, pressing the cutting wheel into the tin lid rim.\"},{\"time_range_sec\":\"1 to 5\",\"action\":\"<|Subject1|> right hand turns the black wing knob of <|Subject2|> clockwise in steady rotations while the left hand maintains the squeeze. The cutting wheel punctures the lid and advances a few centimeters along the rim, leaving a short curved slit just inside the rim. The lid stays attached to <|Subject3|>.\"}]}],\"quality\":{\"video_quality\":\"Photorealistic, sharp detail on metal surfaces and skin, natural motion blur on the turning knob.\",\"text_logos_overlays\":null,\"artifacts\":null}}",
+            "rewrite_status": "ok",
+            "rewrite_reason": null
+          }
+        ],
+        "history": []
+      }
+    },
+    {
+      "type": "state_update",
+      "data": {
+        "clip_seconds": 5.0,
+        "clip_seconds_min": 5.0,
+        "clip_seconds_max": 20.0,
+        "clip_seconds_choices": [
+          5.0,
+          6.0,
+          7.0,
+          8.0,
+          9.0,
+          10.0,
+          11.0,
+          12.0,
+          13.0,
+          14.0,
+          15.0,
+          16.0,
+          17.0,
+          18.0,
+          19.0,
+          20.0
+        ],
+        "seed": 1000,
+        "autoplay": false,
+        "flush_on_clip_end": true,
+        "aspect": "16:9",
+        "width": 1248,
+        "height": 704,
+        "playing": false,
+        "generation_queued": 0,
+        "generation_capacity": 20,
+        "playout_queued": 1,
+        "playout_capacity": 4,
+        "clips_played": 0,
+        "seconds_sent": 0.0,
+        "valid_commands": [
+          "enqueue",
+          "get_queue",
+          "get_state",
+          "move",
+          "play",
+          "pop",
+          "reset",
+          "set_autoplay",
+          "set_clip_seconds",
+          "set_flush_on_clip_end",
+          "set_seed"
+        ]
+      }
+    }
+  ],
+  "error": null,
+  "save_error": null,
+  "timings": {
+    "generate_s": 8.320836703758687,
+    "encode_s": 0.49776446213945746
+  }
+}

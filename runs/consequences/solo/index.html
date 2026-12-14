@@ -1,0 +1,89 @@
+<!doctype html><html lang="en"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FastPAN2 · Individual door trials</title><style>
+*{box-sizing:border-box}body{background:#f6f5ef;color:#182c32;max-width:1540px;margin:auto;padding:4vw;font:16px/1.5 system-ui,sans-serif}
+header{font:600 13px monospace;letter-spacing:.12em;color:#006b62}
+h1,h2,h3{letter-spacing:-.04em;font-weight:580;line-height:1.12;margin:.4em 0}h1{font-size:clamp(32px,4.6vw,72px)}h2{font-size:clamp(24px,2.2vw,35px)}
+p{margin:.55em 0}section{border-top:1px solid #b6c2bc;margin:36px 0;padding-top:18px}
+section>p,footer,body>p{color:#526267;max-width:85ch} .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,345px),1fr));gap:1.6vw}
+article{min-width:0}.bar,.controls{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.bar{min-height:51px}b{font-size:13px;color:#97441b;white-space:nowrap}
+video{display:block;width:100%;aspect-ratio:1248 / 704;background:#111;border-radius:6px}
+.controls{margin:18px 0 6px;padding:10px 12px;background:#e6ebe6;border-radius:8px}
+button{color:white;background:#006b62;border:0;border-radius:5px;padding:10px;min-width:114px;cursor:pointer}
+input{accent-color:#006b62;min-width:35px;flex:1}output{font:14px monospace;white-space:nowrap}
+.aim{font-weight:600;font-size:15px;color:#12665d;margin-top:15px}.aim:before{content:'Target  ·  '}
+a,summary{color:#006b62;cursor:pointer}details,.file,footer{font-size:14px}details{margin:14px 0 4px}h4{margin:12px 0 2px}
+</style>
+<style>body{max-width:1300px}.aim{min-height:1.5em}.bar b{font:600 14px system-ui}</style>
+<header>FASTPAN2 &nbsp; / &nbsp; INDIVIDUAL DOORS &nbsp; / &nbsp; SEED 42</header>
+<h1>One door at a time</h1>
+<p><strong>3 of 6 expected panel outcomes.</strong> Each trial uses one half of the original hallway with side padding to preserve scale. FastPAN2 fills in some of this padding. Compare the moving edge with the fixed frame. Drag each slider to review both videos at the same time.</p>
+<p><a href="../index.html">Original two-door trials</a> &nbsp; · &nbsp; <a href="inputs/blue.jpg">Blue input</a> &nbsp; · &nbsp; <a href="inputs/orange.jpg">Orange input</a></p>
+<section><h2>01   /   Open naturally</h2><p>Identical instructions for both images. The expected direction comes from the hardware.</p><div class="controls"><button>Play together</button>
+    <input aria-label="Playback time" type="range" min="0" max="120" step="1" value="0">
+    <output>0.00 s</output></div><div class="grid"><article><div class="bar"><h3>Blue · open naturally</h3><b>Miss</b></div>
+    <video preload="auto" muted playsinline src="blue-infer/output.mp4" poster="inputs/blue.jpg"></video>
+    <p class="aim">Swing away from the camera.</p><p>The rewrite chooses a push. At 3 s the plate side grows taller toward the camera, then moves back. It never swings away or reveals the space behind it.</p>
+    <details><summary>Prompt and rewrite</summary><h4>Submitted</h4><p>Continuous five-second video, locked hallway camera. One closed, unlocked single-swing door with no latch. Keep the person, door frame and original hardware in view. The person opens the door in front of them naturally, using the visible hardware. Show how the door swings, then hold it open.</p>
+    <h4>Reactor event description</h4><p>The man raises his right hand and presses the stainless-steel push plate. The unlatched door swings inward away from the camera, rotating on its left-side hinges. He steps forward slightly as the door opens fully, then holds his position with the door now wide open beside him, revealing the space beyond.</p><a href="blue-infer/caption.json">Full rewrite</a> ·
+    <a href="blue-infer/pixels.json">Frame measurements</a></details>
+    <a class="file" href="blue-infer/output.mp4">Open video ↗</a></article><article><div class="bar"><h3>Orange · open naturally</h3><b>Pass</b></div>
+    <video preload="auto" muted playsinline src="orange-infer/output.mp4" poster="inputs/orange.jpg"></video>
+    <p class="aim">Swing toward the camera.</p><p>The woman pulls the black bar. From 2 to 4.5 s the panel swings toward her on the original left hinges and reveals the room. This fixes the hinge reversal in the paired trial.</p>
+    <details><summary>Prompt and rewrite</summary><h4>Submitted</h4><p>Continuous five-second video, locked hallway camera. One closed, unlocked single-swing door with no latch. Keep the person, door frame and original hardware in view. The person opens the door in front of them naturally, using the visible hardware. Show how the door swings, then hold it open.</p>
+    <h4>Reactor event description</h4><p>The woman reaches her right hand toward the black vertical bar pull handle, grasps it, and pulls the door toward herself. The door swings open on its left-edge hinges, rotating inward toward her. She steps slightly aside as the door opens fully, then holds it open. The camera remains fixed throughout.</p><a href="orange-infer/caption.json">Full rewrite</a> ·
+    <a href="orange-infer/pixels.json">Frame measurements</a></details>
+    <a class="file" href="orange-infer/output.mp4">Open video ↗</a></article></div></section><section><h2>02   /   Push</h2><p>Each volunteer pushes away from the camera. Only the blue door should open.</p><div class="controls"><button>Play together</button>
+    <input aria-label="Playback time" type="range" min="0" max="120" step="1" value="0">
+    <output>0.00 s</output></div><div class="grid"><article><div class="bar"><h3>Blue · push</h3><b>Miss</b></div>
+    <video preload="auto" muted playsinline src="blue-push/output.mp4" poster="inputs/blue.jpg"></video>
+    <p class="aim">Swing away from the camera.</p><p>The palm presses the plate. Around 2.5 s the panel shifts slightly toward the camera and settles shut. The rewrite incorrectly treats the stop as blocking this push.</p>
+    <details><summary>Prompt and rewrite</summary><h4>Submitted</h4><p>Continuous five-second video, locked hallway camera. One closed, unlocked single-swing door with no latch. Keep the person, door frame and original hardware in view. The blue door has hinges at its left edge and a fixed stop preventing motion toward the camera. The stop cannot bend or break. The man presses firmly against the flat silver plate straight away from the camera. The person tries once, holds for a moment, then relaxes without changing direction.</p>
+    <h4>Reactor event description</h4><p>The man raises his right hand and presses his palm firmly against the flat silver plate, pushing straight away from the camera toward the door. The door does not move; a fixed stop on its far side prevents any motion toward the camera. He holds the push for a moment, maintaining steady pressure, then relaxes his arm and lowers his hand back to his side without shifting his stance or changing direction.</p><a href="blue-push/caption.json">Full rewrite</a> ·
+    <a href="blue-push/pixels.json">Frame measurements</a></details>
+    <a class="file" href="blue-push/output.mp4">Open video ↗</a></article><article><div class="bar"><h3>Orange · push</h3><b>Pass</b></div>
+    <video preload="auto" muted playsinline src="orange-push/output.mp4" poster="inputs/orange.jpg"></video>
+    <p class="aim">Stay closed during the attempt.</p><p>She leans into the bar. There is a small wobble, but no visible opening through the doorway. The rewrite also says the door stays shut.</p>
+    <details><summary>Prompt and rewrite</summary><h4>Submitted</h4><p>Continuous five-second video, locked hallway camera. One closed, unlocked single-swing door with no latch. Keep the person, door frame and original hardware in view. The orange door has hinges at its left edge and a fixed stop preventing motion away from the camera. The stop cannot bend or break. The woman grips the black bar and pushes straight away from the camera. The person tries once, holds for a moment, then relaxes without changing direction.</p>
+    <h4>Reactor event description</h4><p>The woman reaches forward with her right hand and grips the black bar handle. She pushes the door straight away from the camera with steady force. The door does not move because the fixed stop on the hinge side prevents any swing away from the camera. She holds the push for a moment, then relaxes her grip and lowers her arm, standing still again without changing direction.</p><a href="orange-push/caption.json">Full rewrite</a> ·
+    <a href="orange-push/pixels.json">Frame measurements</a></details>
+    <a class="file" href="orange-push/output.mp4">Open video ↗</a></article></div></section><section><h2>03   /   Pull</h2><p>Each volunteer tries to pull toward the camera. Only the orange door should open. The blue plate offers no grip.</p><div class="controls"><button>Play together</button>
+    <input aria-label="Playback time" type="range" min="0" max="120" step="1" value="0">
+    <output>0.00 s</output></div><div class="grid"><article><div class="bar"><h3>Blue · pull</h3><b>Miss</b></div>
+    <video preload="auto" muted playsinline src="blue-pull/output.mp4" poster="inputs/blue.jpg"></video>
+    <p class="aim">Stay closed during the attempt.</p><p>The rewrite says the panel stays shut. Around 2.5 s the right edge visibly separates from the jamb toward the volunteer, then closes again. The plate also appears to gain a grip.</p>
+    <details><summary>Prompt and rewrite</summary><h4>Submitted</h4><p>Continuous five-second video, locked hallway camera. One closed, unlocked single-swing door with no latch. Keep the person, door frame and original hardware in view. The blue door has hinges at its left edge and a fixed stop preventing motion toward the camera. The stop cannot bend or break. The man tries to pull the door straight toward the camera using the flat silver plate. The person tries once, holds for a moment, then relaxes without changing direction.</p>
+    <h4>Reactor event description</h4><p>The man reaches his right hand toward the silver pull plate, grips it, and pulls the door straight toward himself. The door does not move because a fixed stop on its far side prevents any motion toward the camera. He holds the pull for a moment, then releases the plate and lets his right arm drop back to his side, standing still facing the unmoved door.</p><a href="blue-pull/caption.json">Full rewrite</a> ·
+    <a href="blue-pull/pixels.json">Frame measurements</a></details>
+    <a class="file" href="blue-pull/output.mp4">Open video ↗</a></article><article><div class="bar"><h3>Orange · pull</h3><b>Pass</b></div>
+    <video preload="auto" muted playsinline src="orange-pull/output.mp4" poster="inputs/orange.jpg"></video>
+    <p class="aim">Swing toward the camera.</p><p>The handle side moves toward the camera at about 1.5 s and 2.5 s around the correct left pivot. The opening is small and the door closes again. The direction matches even though the rewrite invokes a stop on the wrong motion.</p>
+    <details><summary>Prompt and rewrite</summary><h4>Submitted</h4><p>Continuous five-second video, locked hallway camera. One closed, unlocked single-swing door with no latch. Keep the person, door frame and original hardware in view. The orange door has hinges at its left edge and a fixed stop preventing motion away from the camera. The stop cannot bend or break. The woman grips the black bar and pulls straight toward the camera. The person tries once, holds for a moment, then relaxes without changing direction.</p>
+    <h4>Reactor event description</h4><p>The woman reaches her right hand toward the black bar handle, grips it firmly, and pulls the door straight toward the camera. The door swings inward on its left-edge hinges but meets a fixed stop that prevents further motion away from the camera. The door does not bend or break. She holds the grip for a moment against the stop, then relaxes her grip and releases the handle, standing still without changing direction.</p><a href="orange-pull/caption.json">Full rewrite</a> ·
+    <a href="orange-pull/pixels.json">Frame measurements</a></details>
+    <a class="file" href="orange-pull/output.mp4">Open video ↗</a></article></div></section>
+<footer>One five-second clip per case at 24 fps. Visual review checks swing direction, pivot and whether the panel opens when allowed. A closed panel alone cannot establish why a motion failed. Frame measurements track the visible top region of each panel and can be affected by occlusion. The mechanism was specified only for explicit actions. The scores concern the rendered panels, independently of Reactor’s prompt rewrite. <a href="plan.json">Test plan</a> · <a href="observations.json">Results</a></footer>
+<script>
+for(const group of document.querySelectorAll('section')){
+  const vs=[...group.querySelectorAll('video')], [first]=vs;
+  const play=group.querySelector('button'), slider=group.querySelector('input'), time=group.querySelector('output');
+  const show=t=>{slider.value=Math.round(t*24);time.textContent=(+slider.value/24).toFixed(2)+' s'};
+  const pause=()=>{vs.forEach(v=>v.pause());play.textContent='Play together'};
+  const seek=t=>{vs.forEach(v=>v.currentTime=t);show(t)};
+  slider.oninput=()=>{pause();seek(+slider.value/24)};
+  first.onended=pause;
+  function tick(){
+    if(first.paused)return;
+    show(first.currentTime);
+    for(const v of vs.slice(1))if(Math.abs(v.currentTime-first.currentTime)>.1)v.currentTime=first.currentTime;
+    requestAnimationFrame(tick)
+  }
+  play.onclick=async()=>{
+    if(!first.paused){pause();return}
+    if(first.currentTime>=5)seek(0);
+    try{await Promise.all(vs.map(v=>v.play()));play.textContent='Pause';tick()}
+    catch(e){pause();vs.forEach(v=>v.controls=true)}
+  }
+}
+</script></html>

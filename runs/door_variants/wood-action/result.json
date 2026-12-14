@@ -1,0 +1,222 @@
+{
+  "step": 1,
+  "files": [
+    {
+      "name": "output.mp4",
+      "content_type": "video/mp4",
+      "size": 422655
+    },
+    {
+      "name": "last_frame.png",
+      "content_type": "image/png",
+      "size": 1064987
+    }
+  ],
+  "usage": [
+    {
+      "kind": "video",
+      "track": "main_video",
+      "file": "output.mp4",
+      "duration_s": 5.041666666666667,
+      "frames": 121,
+      "fps": 24.0,
+      "width": 1248,
+      "height": 704
+    }
+  ],
+  "messages": [
+    {
+      "type": "queue_update",
+      "data": {
+        "generation": [
+          {
+            "prompt": "One continuous five-second realistic shot from the fixed camera. Keep the whole door, frame and person in view. The woman presses her palm against the wooden door near its brass knob and pushes steadily away from the camera. The partially open door is hinged on the left.",
+            "metadata": "",
+            "frames": 121,
+            "seconds": 5.0,
+            "seed": 42,
+            "has_starting_frame": true,
+            "ready": false,
+            "prompt_mode": "rewrite",
+            "caption": null,
+            "rewrite_status": null,
+            "rewrite_reason": null
+          }
+        ],
+        "playout": [],
+        "history": []
+      }
+    },
+    {
+      "type": "state_update",
+      "data": {
+        "clip_seconds": 5.0,
+        "clip_seconds_min": 5.0,
+        "clip_seconds_max": 20.0,
+        "clip_seconds_choices": [
+          5.0,
+          6.0,
+          7.0,
+          8.0,
+          9.0,
+          10.0,
+          11.0,
+          12.0,
+          13.0,
+          14.0,
+          15.0,
+          16.0,
+          17.0,
+          18.0,
+          19.0,
+          20.0
+        ],
+        "seed": 1000,
+        "autoplay": false,
+        "flush_on_clip_end": true,
+        "aspect": "16:9",
+        "width": 1248,
+        "height": 704,
+        "playing": false,
+        "generation_queued": 1,
+        "generation_capacity": 20,
+        "playout_queued": 0,
+        "playout_capacity": 4,
+        "clips_played": 0,
+        "seconds_sent": 0.0,
+        "valid_commands": [
+          "enqueue",
+          "get_queue",
+          "get_state",
+          "move",
+          "pop",
+          "reset",
+          "set_autoplay",
+          "set_clip_seconds",
+          "set_flush_on_clip_end",
+          "set_seed"
+        ]
+      }
+    },
+    {
+      "type": "queue_update",
+      "data": {
+        "generation": [
+          {
+            "prompt": "One continuous five-second realistic shot from the fixed camera. Keep the whole door, frame and person in view. The woman presses her palm against the wooden door near its brass knob and pushes steadily away from the camera. The partially open door is hinged on the left.",
+            "metadata": "",
+            "frames": 121,
+            "seconds": 5.0,
+            "seed": 42,
+            "has_starting_frame": true,
+            "ready": false,
+            "prompt_mode": "rewrite",
+            "caption": "{\"video_style\":\"Realistic live-action footage, one continuous five-second shot from a fixed camera. The entire door, frame and woman remain in view throughout.\",\"lighting\":\"Warm natural daylight from the left casting soft window-pane shadows on the white wall and herringbone wood floor. The adjacent bedroom is lit with cooler blue-toned light.\",\"perspective_view\":\"Medium-wide frontal shot capturing the full door, frame and woman from head to toe.\",\"subjects_lifecycle\":[{\"subject_id\":\"<|Subject1|>\",\"display_name\":\"Woman\",\"subject_attribute\":\"Dark hair in a low bun, dark green knit sweater, cream straight-leg trousers, white loafers\"}],\"init_frame_visual_description\":\"A woman stands to the right of a partially open warm oak door hinged on the left side of a matching oak frame. The door is angled inward, revealing a bedroom with blue walls, a made bed with a blue coverlet and white throw, a potted green plant, and a woven rug. The woman faces the door in profile, her right hand extended toward the brass knob area, left hand slightly below. The surrounding room has white walls, herringbone wood flooring, and warm sunlight casting soft window-pane shadows on the left wall.\",\"events\":[{\"event_index\":0,\"time_range_sec\":\"0 to 5\",\"event_description\":\"The woman presses her right palm flat against the wooden door surface near the brass knob and pushes steadily away from the camera. The door swings smoothly on its left hinges, rotating further open and revealing more of the blue-walled bedroom behind. Her left hand remains slightly raised near the door edge for balance. The door continues widening its opening throughout the push until the clip ends.\",\"camera_motion\":[{\"time_range_sec\":\"0 to 5\",\"camera_motion\":[\"static\"]}],\"contained_actions\":[{\"time_range_sec\":\"0 to 5\",\"action\":\"<|Subject1|> presses her right palm against the oak door near the brass knob and pushes steadily, causing the door to swing further open on its left hinges, progressively revealing more of the blue bedroom interior.\"}]}],\"quality\":{\"video_quality\":\"Sharp, realistic, natural color with warm daylight tones\",\"text_logos_overlays\":null,\"artifacts\":null}}",
+            "rewrite_status": "ok",
+            "rewrite_reason": null
+          }
+        ],
+        "playout": [],
+        "history": []
+      }
+    },
+    {
+      "type": "clip_generated",
+      "data": {
+        "clip": {
+          "prompt": "One continuous five-second realistic shot from the fixed camera. Keep the whole door, frame and person in view. The woman presses her palm against the wooden door near its brass knob and pushes steadily away from the camera. The partially open door is hinged on the left.",
+          "metadata": "",
+          "frames": 121,
+          "seconds": 5.0,
+          "seed": 42,
+          "has_starting_frame": true,
+          "ready": true,
+          "prompt_mode": "rewrite",
+          "caption": "{\"video_style\":\"Realistic live-action footage, one continuous five-second shot from a fixed camera. The entire door, frame and woman remain in view throughout.\",\"lighting\":\"Warm natural daylight from the left casting soft window-pane shadows on the white wall and herringbone wood floor. The adjacent bedroom is lit with cooler blue-toned light.\",\"perspective_view\":\"Medium-wide frontal shot capturing the full door, frame and woman from head to toe.\",\"subjects_lifecycle\":[{\"subject_id\":\"<|Subject1|>\",\"display_name\":\"Woman\",\"subject_attribute\":\"Dark hair in a low bun, dark green knit sweater, cream straight-leg trousers, white loafers\"}],\"init_frame_visual_description\":\"A woman stands to the right of a partially open warm oak door hinged on the left side of a matching oak frame. The door is angled inward, revealing a bedroom with blue walls, a made bed with a blue coverlet and white throw, a potted green plant, and a woven rug. The woman faces the door in profile, her right hand extended toward the brass knob area, left hand slightly below. The surrounding room has white walls, herringbone wood flooring, and warm sunlight casting soft window-pane shadows on the left wall.\",\"events\":[{\"event_index\":0,\"time_range_sec\":\"0 to 5\",\"event_description\":\"The woman presses her right palm flat against the wooden door surface near the brass knob and pushes steadily away from the camera. The door swings smoothly on its left hinges, rotating further open and revealing more of the blue-walled bedroom behind. Her left hand remains slightly raised near the door edge for balance. The door continues widening its opening throughout the push until the clip ends.\",\"camera_motion\":[{\"time_range_sec\":\"0 to 5\",\"camera_motion\":[\"static\"]}],\"contained_actions\":[{\"time_range_sec\":\"0 to 5\",\"action\":\"<|Subject1|> presses her right palm against the oak door near the brass knob and pushes steadily, causing the door to swing further open on its left hinges, progressively revealing more of the blue bedroom interior.\"}]}],\"quality\":{\"video_quality\":\"Sharp, realistic, natural color with warm daylight tones\",\"text_logos_overlays\":null,\"artifacts\":null}}",
+          "rewrite_status": "ok",
+          "rewrite_reason": null
+        }
+      }
+    },
+    {
+      "type": "queue_update",
+      "data": {
+        "generation": [],
+        "playout": [
+          {
+            "prompt": "One continuous five-second realistic shot from the fixed camera. Keep the whole door, frame and person in view. The woman presses her palm against the wooden door near its brass knob and pushes steadily away from the camera. The partially open door is hinged on the left.",
+            "metadata": "",
+            "frames": 121,
+            "seconds": 5.0,
+            "seed": 42,
+            "has_starting_frame": true,
+            "ready": true,
+            "prompt_mode": "rewrite",
+            "caption": "{\"video_style\":\"Realistic live-action footage, one continuous five-second shot from a fixed camera. The entire door, frame and woman remain in view throughout.\",\"lighting\":\"Warm natural daylight from the left casting soft window-pane shadows on the white wall and herringbone wood floor. The adjacent bedroom is lit with cooler blue-toned light.\",\"perspective_view\":\"Medium-wide frontal shot capturing the full door, frame and woman from head to toe.\",\"subjects_lifecycle\":[{\"subject_id\":\"<|Subject1|>\",\"display_name\":\"Woman\",\"subject_attribute\":\"Dark hair in a low bun, dark green knit sweater, cream straight-leg trousers, white loafers\"}],\"init_frame_visual_description\":\"A woman stands to the right of a partially open warm oak door hinged on the left side of a matching oak frame. The door is angled inward, revealing a bedroom with blue walls, a made bed with a blue coverlet and white throw, a potted green plant, and a woven rug. The woman faces the door in profile, her right hand extended toward the brass knob area, left hand slightly below. The surrounding room has white walls, herringbone wood flooring, and warm sunlight casting soft window-pane shadows on the left wall.\",\"events\":[{\"event_index\":0,\"time_range_sec\":\"0 to 5\",\"event_description\":\"The woman presses her right palm flat against the wooden door surface near the brass knob and pushes steadily away from the camera. The door swings smoothly on its left hinges, rotating further open and revealing more of the blue-walled bedroom behind. Her left hand remains slightly raised near the door edge for balance. The door continues widening its opening throughout the push until the clip ends.\",\"camera_motion\":[{\"time_range_sec\":\"0 to 5\",\"camera_motion\":[\"static\"]}],\"contained_actions\":[{\"time_range_sec\":\"0 to 5\",\"action\":\"<|Subject1|> presses her right palm against the oak door near the brass knob and pushes steadily, causing the door to swing further open on its left hinges, progressively revealing more of the blue bedroom interior.\"}]}],\"quality\":{\"video_quality\":\"Sharp, realistic, natural color with warm daylight tones\",\"text_logos_overlays\":null,\"artifacts\":null}}",
+            "rewrite_status": "ok",
+            "rewrite_reason": null
+          }
+        ],
+        "history": []
+      }
+    },
+    {
+      "type": "state_update",
+      "data": {
+        "clip_seconds": 5.0,
+        "clip_seconds_min": 5.0,
+        "clip_seconds_max": 20.0,
+        "clip_seconds_choices": [
+          5.0,
+          6.0,
+          7.0,
+          8.0,
+          9.0,
+          10.0,
+          11.0,
+          12.0,
+          13.0,
+          14.0,
+          15.0,
+          16.0,
+          17.0,
+          18.0,
+          19.0,
+          20.0
+        ],
+        "seed": 1000,
+        "autoplay": false,
+        "flush_on_clip_end": true,
+        "aspect": "16:9",
+        "width": 1248,
+        "height": 704,
+        "playing": false,
+        "generation_queued": 0,
+        "generation_capacity": 20,
+        "playout_queued": 1,
+        "playout_capacity": 4,
+        "clips_played": 0,
+        "seconds_sent": 0.0,
+        "valid_commands": [
+          "enqueue",
+          "get_queue",
+          "get_state",
+          "move",
+          "play",
+          "pop",
+          "reset",
+          "set_autoplay",
+          "set_clip_seconds",
+          "set_flush_on_clip_end",
+          "set_seed"
+        ]
+      }
+    }
+  ],
+  "error": null,
+  "save_error": null,
+  "timings": {
+    "generate_s": 8.098521224223077,
+    "encode_s": 0.4146915562450886
+  }
+}

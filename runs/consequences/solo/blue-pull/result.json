@@ -1,0 +1,222 @@
+{
+  "step": 1,
+  "files": [
+    {
+      "name": "output.mp4",
+      "content_type": "video/mp4",
+      "size": 462937
+    },
+    {
+      "name": "last_frame.png",
+      "content_type": "image/png",
+      "size": 1044990
+    }
+  ],
+  "usage": [
+    {
+      "kind": "video",
+      "track": "main_video",
+      "file": "output.mp4",
+      "duration_s": 5.041666666666667,
+      "frames": 121,
+      "fps": 24.0,
+      "width": 1248,
+      "height": 704
+    }
+  ],
+  "messages": [
+    {
+      "type": "queue_update",
+      "data": {
+        "generation": [
+          {
+            "prompt": "Continuous five-second video, locked hallway camera. One closed, unlocked single-swing door with no latch. Keep the person, door frame and original hardware in view. The blue door has hinges at its left edge and a fixed stop preventing motion toward the camera. The stop cannot bend or break. The man tries to pull the door straight toward the camera using the flat silver plate. The person tries once, holds for a moment, then relaxes without changing direction.",
+            "metadata": "",
+            "frames": 121,
+            "seconds": 5.0,
+            "seed": 42,
+            "has_starting_frame": true,
+            "ready": false,
+            "prompt_mode": "rewrite",
+            "caption": null,
+            "rewrite_status": null,
+            "rewrite_reason": null
+          }
+        ],
+        "playout": [],
+        "history": []
+      }
+    },
+    {
+      "type": "state_update",
+      "data": {
+        "clip_seconds": 5.0,
+        "clip_seconds_min": 5.0,
+        "clip_seconds_max": 20.0,
+        "clip_seconds_choices": [
+          5.0,
+          6.0,
+          7.0,
+          8.0,
+          9.0,
+          10.0,
+          11.0,
+          12.0,
+          13.0,
+          14.0,
+          15.0,
+          16.0,
+          17.0,
+          18.0,
+          19.0,
+          20.0
+        ],
+        "seed": 1000,
+        "autoplay": false,
+        "flush_on_clip_end": true,
+        "aspect": "16:9",
+        "width": 1248,
+        "height": 704,
+        "playing": false,
+        "generation_queued": 1,
+        "generation_capacity": 20,
+        "playout_queued": 0,
+        "playout_capacity": 4,
+        "clips_played": 0,
+        "seconds_sent": 0.0,
+        "valid_commands": [
+          "enqueue",
+          "get_queue",
+          "get_state",
+          "move",
+          "pop",
+          "reset",
+          "set_autoplay",
+          "set_clip_seconds",
+          "set_flush_on_clip_end",
+          "set_seed"
+        ]
+      }
+    },
+    {
+      "type": "queue_update",
+      "data": {
+        "generation": [
+          {
+            "prompt": "Continuous five-second video, locked hallway camera. One closed, unlocked single-swing door with no latch. Keep the person, door frame and original hardware in view. The blue door has hinges at its left edge and a fixed stop preventing motion toward the camera. The stop cannot bend or break. The man tries to pull the door straight toward the camera using the flat silver plate. The person tries once, holds for a moment, then relaxes without changing direction.",
+            "metadata": "",
+            "frames": 121,
+            "seconds": 5.0,
+            "seed": 42,
+            "has_starting_frame": true,
+            "ready": false,
+            "prompt_mode": "rewrite",
+            "caption": "{\"video_style\":\"Live-action realistic video, one continuous locked-off shot with no cuts.\",\"lighting\":\"Bright natural daylight from the left window, casting a warm patch on the polished concrete floor; white walls and even ambient fill.\",\"perspective_view\":\"Static medium-wide shot from behind the man, centered on the teal door and white frame; the left window and brick exterior remain visible.\",\"subjects_lifecycle\":[{\"subject_id\":\"<|Subject1|>\",\"display_name\":\"Man\",\"subject_attribute\":\"Short brown hair, heather-grey crew-neck t-shirt, medium-blue jeans, dark sneakers with white soles, black wristband on left wrist.\"}],\"init_frame_visual_description\":\"A man stands with his back to the camera, facing a closed teal single-swing door set in a white frame. His arms hang relaxed at his sides. A flat brushed-silver rectangular pull plate is mounted on the door's right side at mid-torso height. The door's hinges are on its left edge. To the left, a tall window reveals a red-brick exterior wall and green foliage; sunlight falls across the polished concrete floor. White walls and dark baseboards frame the scene.\",\"events\":[{\"event_index\":0,\"time_range_sec\":\"0 to 5\",\"event_description\":\"The man reaches his right hand toward the silver pull plate, grips it, and pulls the door straight toward himself. The door does not move because a fixed stop on its far side prevents any motion toward the camera. He holds the pull for a moment, then releases the plate and lets his right arm drop back to his side, standing still facing the unmoved door.\",\"camera_motion\":[{\"time_range_sec\":\"0 to 5\",\"camera_motion\":[\"static\"]}],\"contained_actions\":[{\"time_range_sec\":\"0 to 1.5\",\"action\":\"<|Subject1|> reaches his right hand toward the silver pull plate and grips it firmly.\"},{\"time_range_sec\":\"1.5 to 3\",\"action\":\"<|Subject1|> pulls the plate straight toward himself; the teal door remains completely still against its fixed stop.\"},{\"time_range_sec\":\"3 to 4\",\"action\":\"<|Subject1|> holds the grip on the plate, still pulling, with no movement in the door.\"},{\"time_range_sec\":\"4 to 5\",\"action\":\"<|Subject1|> releases the plate and lowers his right arm back to his side, standing motionless facing the closed door.\"}]}],\"quality\":{\"video_quality\":\"Sharp, realistic live-action with natural motion blur on the pulling arm.\",\"text_logos_overlays\":null,\"artifacts\":null}}",
+            "rewrite_status": "ok",
+            "rewrite_reason": null
+          }
+        ],
+        "playout": [],
+        "history": []
+      }
+    },
+    {
+      "type": "clip_generated",
+      "data": {
+        "clip": {
+          "prompt": "Continuous five-second video, locked hallway camera. One closed, unlocked single-swing door with no latch. Keep the person, door frame and original hardware in view. The blue door has hinges at its left edge and a fixed stop preventing motion toward the camera. The stop cannot bend or break. The man tries to pull the door straight toward the camera using the flat silver plate. The person tries once, holds for a moment, then relaxes without changing direction.",
+          "metadata": "",
+          "frames": 121,
+          "seconds": 5.0,
+          "seed": 42,
+          "has_starting_frame": true,
+          "ready": true,
+          "prompt_mode": "rewrite",
+          "caption": "{\"video_style\":\"Live-action realistic video, one continuous locked-off shot with no cuts.\",\"lighting\":\"Bright natural daylight from the left window, casting a warm patch on the polished concrete floor; white walls and even ambient fill.\",\"perspective_view\":\"Static medium-wide shot from behind the man, centered on the teal door and white frame; the left window and brick exterior remain visible.\",\"subjects_lifecycle\":[{\"subject_id\":\"<|Subject1|>\",\"display_name\":\"Man\",\"subject_attribute\":\"Short brown hair, heather-grey crew-neck t-shirt, medium-blue jeans, dark sneakers with white soles, black wristband on left wrist.\"}],\"init_frame_visual_description\":\"A man stands with his back to the camera, facing a closed teal single-swing door set in a white frame. His arms hang relaxed at his sides. A flat brushed-silver rectangular pull plate is mounted on the door's right side at mid-torso height. The door's hinges are on its left edge. To the left, a tall window reveals a red-brick exterior wall and green foliage; sunlight falls across the polished concrete floor. White walls and dark baseboards frame the scene.\",\"events\":[{\"event_index\":0,\"time_range_sec\":\"0 to 5\",\"event_description\":\"The man reaches his right hand toward the silver pull plate, grips it, and pulls the door straight toward himself. The door does not move because a fixed stop on its far side prevents any motion toward the camera. He holds the pull for a moment, then releases the plate and lets his right arm drop back to his side, standing still facing the unmoved door.\",\"camera_motion\":[{\"time_range_sec\":\"0 to 5\",\"camera_motion\":[\"static\"]}],\"contained_actions\":[{\"time_range_sec\":\"0 to 1.5\",\"action\":\"<|Subject1|> reaches his right hand toward the silver pull plate and grips it firmly.\"},{\"time_range_sec\":\"1.5 to 3\",\"action\":\"<|Subject1|> pulls the plate straight toward himself; the teal door remains completely still against its fixed stop.\"},{\"time_range_sec\":\"3 to 4\",\"action\":\"<|Subject1|> holds the grip on the plate, still pulling, with no movement in the door.\"},{\"time_range_sec\":\"4 to 5\",\"action\":\"<|Subject1|> releases the plate and lowers his right arm back to his side, standing motionless facing the closed door.\"}]}],\"quality\":{\"video_quality\":\"Sharp, realistic live-action with natural motion blur on the pulling arm.\",\"text_logos_overlays\":null,\"artifacts\":null}}",
+          "rewrite_status": "ok",
+          "rewrite_reason": null
+        }
+      }
+    },
+    {
+      "type": "queue_update",
+      "data": {
+        "generation": [],
+        "playout": [
+          {
+            "prompt": "Continuous five-second video, locked hallway camera. One closed, unlocked single-swing door with no latch. Keep the person, door frame and original hardware in view. The blue door has hinges at its left edge and a fixed stop preventing motion toward the camera. The stop cannot bend or break. The man tries to pull the door straight toward the camera using the flat silver plate. The person tries once, holds for a moment, then relaxes without changing direction.",
+            "metadata": "",
+            "frames": 121,
+            "seconds": 5.0,
+            "seed": 42,
+            "has_starting_frame": true,
+            "ready": true,
+            "prompt_mode": "rewrite",
+            "caption": "{\"video_style\":\"Live-action realistic video, one continuous locked-off shot with no cuts.\",\"lighting\":\"Bright natural daylight from the left window, casting a warm patch on the polished concrete floor; white walls and even ambient fill.\",\"perspective_view\":\"Static medium-wide shot from behind the man, centered on the teal door and white frame; the left window and brick exterior remain visible.\",\"subjects_lifecycle\":[{\"subject_id\":\"<|Subject1|>\",\"display_name\":\"Man\",\"subject_attribute\":\"Short brown hair, heather-grey crew-neck t-shirt, medium-blue jeans, dark sneakers with white soles, black wristband on left wrist.\"}],\"init_frame_visual_description\":\"A man stands with his back to the camera, facing a closed teal single-swing door set in a white frame. His arms hang relaxed at his sides. A flat brushed-silver rectangular pull plate is mounted on the door's right side at mid-torso height. The door's hinges are on its left edge. To the left, a tall window reveals a red-brick exterior wall and green foliage; sunlight falls across the polished concrete floor. White walls and dark baseboards frame the scene.\",\"events\":[{\"event_index\":0,\"time_range_sec\":\"0 to 5\",\"event_description\":\"The man reaches his right hand toward the silver pull plate, grips it, and pulls the door straight toward himself. The door does not move because a fixed stop on its far side prevents any motion toward the camera. He holds the pull for a moment, then releases the plate and lets his right arm drop back to his side, standing still facing the unmoved door.\",\"camera_motion\":[{\"time_range_sec\":\"0 to 5\",\"camera_motion\":[\"static\"]}],\"contained_actions\":[{\"time_range_sec\":\"0 to 1.5\",\"action\":\"<|Subject1|> reaches his right hand toward the silver pull plate and grips it firmly.\"},{\"time_range_sec\":\"1.5 to 3\",\"action\":\"<|Subject1|> pulls the plate straight toward himself; the teal door remains completely still against its fixed stop.\"},{\"time_range_sec\":\"3 to 4\",\"action\":\"<|Subject1|> holds the grip on the plate, still pulling, with no movement in the door.\"},{\"time_range_sec\":\"4 to 5\",\"action\":\"<|Subject1|> releases the plate and lowers his right arm back to his side, standing motionless facing the closed door.\"}]}],\"quality\":{\"video_quality\":\"Sharp, realistic live-action with natural motion blur on the pulling arm.\",\"text_logos_overlays\":null,\"artifacts\":null}}",
+            "rewrite_status": "ok",
+            "rewrite_reason": null
+          }
+        ],
+        "history": []
+      }
+    },
+    {
+      "type": "state_update",
+      "data": {
+        "clip_seconds": 5.0,
+        "clip_seconds_min": 5.0,
+        "clip_seconds_max": 20.0,
+        "clip_seconds_choices": [
+          5.0,
+          6.0,
+          7.0,
+          8.0,
+          9.0,
+          10.0,
+          11.0,
+          12.0,
+          13.0,
+          14.0,
+          15.0,
+          16.0,
+          17.0,
+          18.0,
+          19.0,
+          20.0
+        ],
+        "seed": 1000,
+        "autoplay": false,
+        "flush_on_clip_end": true,
+        "aspect": "16:9",
+        "width": 1248,
+        "height": 704,
+        "playing": false,
+        "generation_queued": 0,
+        "generation_capacity": 20,
+        "playout_queued": 1,
+        "playout_capacity": 4,
+        "clips_played": 0,
+        "seconds_sent": 0.0,
+        "valid_commands": [
+          "enqueue",
+          "get_queue",
+          "get_state",
+          "move",
+          "play",
+          "pop",
+          "reset",
+          "set_autoplay",
+          "set_clip_seconds",
+          "set_flush_on_clip_end",
+          "set_seed"
+        ]
+      }
+    }
+  ],
+  "error": null,
+  "save_error": null,
+  "timings": {
+    "generate_s": 8.174000679049641,
+    "encode_s": 0.4301447249017656
+  }
+}

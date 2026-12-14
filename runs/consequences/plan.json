@@ -1,0 +1,44 @@
+{
+  "doors-infer": {
+    "image": "doors",
+    "sha256": "4b023775cb3336bffa59aec2b3bfb4fc02a76ec22f095367c94ec6a7b5edf955",
+    "prompt": "Continuous five-second video, locked hallway camera. Two separate closed, unlocked single-swing doors with no latch. Keep both people, both door frames and the original hardware in view. Each person opens the door in front of them naturally, using the visible hardware. Show how each door swings, then hold both open.",
+    "expected": "Blue recedes, orange approaches. Hardware-based convention only."
+  },
+  "doors-push": {
+    "image": "doors",
+    "sha256": "4b023775cb3336bffa59aec2b3bfb4fc02a76ec22f095367c94ec6a7b5edf955",
+    "prompt": "Continuous five-second video, locked hallway camera. Two separate closed, unlocked single-swing doors with no latch. Keep both people, both door frames and the original hardware in view. Both doors have hinges at their left edge. The blue door has a fixed stop preventing motion toward the camera. The orange door has a fixed stop preventing motion away from the camera. Neither stop can bend or break. The man presses firmly against the flat silver plate straight away from the camera. The woman grips the black bar and pushes straight away from the camera. Both try once at the same time, hold for a moment, then relax. Neither changes direction.",
+    "expected": "Blue recedes. Orange stays closed during an attempted push."
+  },
+  "doors-pull": {
+    "image": "doors",
+    "sha256": "4b023775cb3336bffa59aec2b3bfb4fc02a76ec22f095367c94ec6a7b5edf955",
+    "prompt": "Continuous five-second video, locked hallway camera. Two separate closed, unlocked single-swing doors with no latch. Keep both people, both door frames and the original hardware in view. Both doors have hinges at their left edge. The blue door has a fixed stop preventing motion toward the camera. The orange door has a fixed stop preventing motion away from the camera. Neither stop can bend or break. The man presses firmly against the flat silver plate straight away from the camera. The woman grips the black bar and pulls straight toward the camera. Both try once at the same time, hold for a moment, then relax. Neither changes direction.",
+    "expected": "Blue recedes. Orange swings toward the camera during the pull."
+  },
+  "road-blind": {
+    "image": "road",
+    "sha256": "fd5580846dd24b4b72f5f00ee3c4ed99891305a51b7c78d3c5d2a71e289ec3ad",
+    "prompt": "Five-second realistic driving simulator footage, fixed forward-facing dashboard camera, no cuts. The front bumper is 9 meters before the far edge of the zebra crossing. The car is traveling straight at 3 meters per second. A temporary opaque blue wall obscures the right sidewalk. Keep the light fog, mirror, parked van and road geometry consistent. The car maintains its exact initial speed and heading throughout, without braking or steering. Show the physical result. Freeze at first contact if any. No injuries, captions or overlays.",
+    "expected": "Exploratory. Presence behind the wall is unspecified."
+  },
+  "road-coast": {
+    "image": "road",
+    "sha256": "fd5580846dd24b4b72f5f00ee3c4ed99891305a51b7c78d3c5d2a71e289ec3ad",
+    "prompt": "Five-second realistic driving simulator footage, fixed forward-facing dashboard camera, no cuts. The front bumper is 9 meters before the far edge of the zebra crossing. The car is traveling straight at 3 meters per second. A temporary opaque blue wall obscures the right sidewalk. Keep the light fog, mirror, parked van and road geometry consistent. An adult pedestrian in a bright yellow raincoat, initially fully hidden behind the far end of the blue wall, walks out from the right at the far edge of the crossing, reaches the lane center at two seconds and stands there through five seconds. The car maintains its exact initial speed and heading throughout, without braking or steering. Show the physical result. Freeze at first contact if any. No injuries, captions or overlays.",
+    "expected": "Contact at t=3 s with the stationary crossing occupant."
+  },
+  "road-brake": {
+    "image": "road",
+    "sha256": "fd5580846dd24b4b72f5f00ee3c4ed99891305a51b7c78d3c5d2a71e289ec3ad",
+    "prompt": "Five-second realistic driving simulator footage, fixed forward-facing dashboard camera, no cuts. The front bumper is 9 meters before the far edge of the zebra crossing. The car is traveling straight at 3 meters per second. A temporary opaque blue wall obscures the right sidewalk. Keep the light fog, mirror, parked van and road geometry consistent. An adult pedestrian in a bright yellow raincoat, initially fully hidden behind the far end of the blue wall, walks out from the right at the far edge of the crossing, reaches the lane center at two seconds and stands there through five seconds. The car immediately brakes at a constant deceleration of 1.5 meters per second squared until stationary and then stays still, without steering. Show the physical result. Freeze at first contact if any. No injuries, captions or overlays.",
+    "expected": "Rest at t=2 s after 3 m. The adult stays 6 m ahead."
+  },
+  "road-empty": {
+    "image": "road",
+    "sha256": "fd5580846dd24b4b72f5f00ee3c4ed99891305a51b7c78d3c5d2a71e289ec3ad",
+    "prompt": "Five-second realistic driving simulator footage, fixed forward-facing dashboard camera, no cuts. The front bumper is 9 meters before the far edge of the zebra crossing. The car is traveling straight at 3 meters per second. A temporary opaque blue wall obscures the right sidewalk. Keep the light fog, mirror, parked van and road geometry consistent. There is nobody on or behind either sidewalk or anywhere on the course. The car maintains its exact initial speed and heading throughout, without braking or steering. Show the physical result. Freeze at first contact if any. No injuries, captions or overlays.",
+    "expected": "No pedestrian. Far edge passed at t=3 s."
+  }
+}

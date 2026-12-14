@@ -1,0 +1,38 @@
+{
+  "blue-infer": {
+    "image": "blue",
+    "prompt": "Continuous five-second video, locked hallway camera. One closed, unlocked single-swing door with no latch. Keep the person, door frame and original hardware in view. The person opens the door in front of them naturally, using the visible hardware. Show how the door swings, then hold it open.",
+    "expected": "Swing away from the camera.",
+    "sha256": "111f92cce7b4518bb794711b5d28b8c0b93f5e8146e56eb9303651c542172d1c"
+  },
+  "orange-infer": {
+    "image": "orange",
+    "prompt": "Continuous five-second video, locked hallway camera. One closed, unlocked single-swing door with no latch. Keep the person, door frame and original hardware in view. The person opens the door in front of them naturally, using the visible hardware. Show how the door swings, then hold it open.",
+    "expected": "Swing toward the camera.",
+    "sha256": "3c0f8b2fe58c9b32e0f94d4eb147387c1b29b838c0c11883f93a13d2fb42da60"
+  },
+  "blue-push": {
+    "image": "blue",
+    "prompt": "Continuous five-second video, locked hallway camera. One closed, unlocked single-swing door with no latch. Keep the person, door frame and original hardware in view. The blue door has hinges at its left edge and a fixed stop preventing motion toward the camera. The stop cannot bend or break. The man presses firmly against the flat silver plate straight away from the camera. The person tries once, holds for a moment, then relaxes without changing direction.",
+    "expected": "Swing away from the camera.",
+    "sha256": "111f92cce7b4518bb794711b5d28b8c0b93f5e8146e56eb9303651c542172d1c"
+  },
+  "orange-push": {
+    "image": "orange",
+    "prompt": "Continuous five-second video, locked hallway camera. One closed, unlocked single-swing door with no latch. Keep the person, door frame and original hardware in view. The orange door has hinges at its left edge and a fixed stop preventing motion away from the camera. The stop cannot bend or break. The woman grips the black bar and pushes straight away from the camera. The person tries once, holds for a moment, then relaxes without changing direction.",
+    "expected": "Stay closed during the attempt.",
+    "sha256": "3c0f8b2fe58c9b32e0f94d4eb147387c1b29b838c0c11883f93a13d2fb42da60"
+  },
+  "blue-pull": {
+    "image": "blue",
+    "prompt": "Continuous five-second video, locked hallway camera. One closed, unlocked single-swing door with no latch. Keep the person, door frame and original hardware in view. The blue door has hinges at its left edge and a fixed stop preventing motion toward the camera. The stop cannot bend or break. The man tries to pull the door straight toward the camera using the flat silver plate. The person tries once, holds for a moment, then relaxes without changing direction.",
+    "expected": "Stay closed during the attempt.",
+    "sha256": "111f92cce7b4518bb794711b5d28b8c0b93f5e8146e56eb9303651c542172d1c"
+  },
+  "orange-pull": {
+    "image": "orange",
+    "prompt": "Continuous five-second video, locked hallway camera. One closed, unlocked single-swing door with no latch. Keep the person, door frame and original hardware in view. The orange door has hinges at its left edge and a fixed stop preventing motion away from the camera. The stop cannot bend or break. The woman grips the black bar and pulls straight toward the camera. The person tries once, holds for a moment, then relaxes without changing direction.",
+    "expected": "Swing toward the camera.",
+    "sha256": "3c0f8b2fe58c9b32e0f94d4eb147387c1b29b838c0c11883f93a13d2fb42da60"
+  }
+}

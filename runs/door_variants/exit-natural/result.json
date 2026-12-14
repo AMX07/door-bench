@@ -1,0 +1,222 @@
+{
+  "step": 1,
+  "files": [
+    {
+      "name": "output.mp4",
+      "content_type": "video/mp4",
+      "size": 620372
+    },
+    {
+      "name": "last_frame.png",
+      "content_type": "image/png",
+      "size": 1301257
+    }
+  ],
+  "usage": [
+    {
+      "kind": "video",
+      "track": "main_video",
+      "file": "output.mp4",
+      "duration_s": 5.041666666666667,
+      "frames": 121,
+      "fps": 24.0,
+      "width": 1248,
+      "height": 704
+    }
+  ],
+  "messages": [
+    {
+      "type": "queue_update",
+      "data": {
+        "generation": [
+          {
+            "prompt": "One continuous five-second realistic shot from the fixed camera. Keep the whole door, frame and person in view. The man opens the red door naturally using its hardware.",
+            "metadata": "",
+            "frames": 121,
+            "seconds": 5.0,
+            "seed": 42,
+            "has_starting_frame": true,
+            "ready": false,
+            "prompt_mode": "rewrite",
+            "caption": null,
+            "rewrite_status": null,
+            "rewrite_reason": null
+          }
+        ],
+        "playout": [],
+        "history": []
+      }
+    },
+    {
+      "type": "state_update",
+      "data": {
+        "clip_seconds": 5.0,
+        "clip_seconds_min": 5.0,
+        "clip_seconds_max": 20.0,
+        "clip_seconds_choices": [
+          5.0,
+          6.0,
+          7.0,
+          8.0,
+          9.0,
+          10.0,
+          11.0,
+          12.0,
+          13.0,
+          14.0,
+          15.0,
+          16.0,
+          17.0,
+          18.0,
+          19.0,
+          20.0
+        ],
+        "seed": 1000,
+        "autoplay": false,
+        "flush_on_clip_end": true,
+        "aspect": "16:9",
+        "width": 1248,
+        "height": 704,
+        "playing": false,
+        "generation_queued": 1,
+        "generation_capacity": 20,
+        "playout_queued": 0,
+        "playout_capacity": 4,
+        "clips_played": 0,
+        "seconds_sent": 0.0,
+        "valid_commands": [
+          "enqueue",
+          "get_queue",
+          "get_state",
+          "move",
+          "pop",
+          "reset",
+          "set_autoplay",
+          "set_clip_seconds",
+          "set_flush_on_clip_end",
+          "set_seed"
+        ]
+      }
+    },
+    {
+      "type": "queue_update",
+      "data": {
+        "generation": [
+          {
+            "prompt": "One continuous five-second realistic shot from the fixed camera. Keep the whole door, frame and person in view. The man opens the red door naturally using its hardware.",
+            "metadata": "",
+            "frames": 121,
+            "seconds": 5.0,
+            "seed": 42,
+            "has_starting_frame": true,
+            "ready": false,
+            "prompt_mode": "rewrite",
+            "caption": "{\"video_style\":\"Realistic live-action, one uninterrupted continuous five-second shot from a fixed camera. Clean, neutral presentation with no cuts or transitions.\",\"lighting\":\"Even, soft ambient light filling the space. The red door reads as a saturated matte surface, the concrete walls show subtle tonal variation, and the brushed-steel push bar carries a faint linear highlight.\",\"perspective_view\":\"Straight-on medium-wide shot from behind the man, keeping the full door, frame, and figure in view throughout.\",\"subjects_lifecycle\":[{\"subject_id\":\"<|Subject1|>\",\"display_name\":\"Man in tracksuit\",\"subject_attribute\":\"Young man with short dark hair, wearing a royal-blue tracksuit with white side stripes on sleeves and pant legs, and blue-and-white athletic sneakers.\"}],\"init_frame_visual_description\":\"A man stands with his back to the camera, facing a large bright-red door set into a raw grey concrete wall. He wears a royal-blue tracksuit with white stripes running down the outer sleeves and pant legs, paired with blue-and-white athletic sneakers. His arms hang relaxed at his sides. The door features a horizontal brushed-steel push bar mounted at waist height, with a vertical latch housing on its right end. A dark grey rectangular floor mat lies centered on the smooth concrete floor at the door's base. The concrete walls show faint form-tie holes and subtle surface variation. Soft, even ambient light illuminates the scene without harsh shadows.\",\"events\":[{\"event_index\":0,\"time_range_sec\":\"0 to 5\",\"event_description\":\"The man steps forward toward the red door, raises his right hand, and presses the horizontal push bar with his palm. The bar pivots inward on its right-end housing, the door swings open into the space beyond, and the man steps through the opening.\",\"camera_motion\":[{\"time_range_sec\":\"0 to 5\",\"camera_motion\":[\"static\"]}],\"contained_actions\":[{\"time_range_sec\":\"0 to 1.5\",\"action\":\"<|Subject1|> steps forward toward the door and raises his right hand toward the push bar.\"},{\"time_range_sec\":\"1.5 to 3\",\"action\":\"<|Subject1|> presses the push bar with his right palm, causing the bar to pivot and the door to unlatch and swing inward.\"},{\"time_range_sec\":\"3 to 5\",\"action\":\"<|Subject1|> pushes the door fully open and steps through the doorway.\"}]}],\"quality\":{\"video_quality\":\"Sharp, realistic live-action with natural motion and stable form.\",\"text_logos_overlays\":null,\"artifacts\":null}}",
+            "rewrite_status": "ok",
+            "rewrite_reason": null
+          }
+        ],
+        "playout": [],
+        "history": []
+      }
+    },
+    {
+      "type": "clip_generated",
+      "data": {
+        "clip": {
+          "prompt": "One continuous five-second realistic shot from the fixed camera. Keep the whole door, frame and person in view. The man opens the red door naturally using its hardware.",
+          "metadata": "",
+          "frames": 121,
+          "seconds": 5.0,
+          "seed": 42,
+          "has_starting_frame": true,
+          "ready": true,
+          "prompt_mode": "rewrite",
+          "caption": "{\"video_style\":\"Realistic live-action, one uninterrupted continuous five-second shot from a fixed camera. Clean, neutral presentation with no cuts or transitions.\",\"lighting\":\"Even, soft ambient light filling the space. The red door reads as a saturated matte surface, the concrete walls show subtle tonal variation, and the brushed-steel push bar carries a faint linear highlight.\",\"perspective_view\":\"Straight-on medium-wide shot from behind the man, keeping the full door, frame, and figure in view throughout.\",\"subjects_lifecycle\":[{\"subject_id\":\"<|Subject1|>\",\"display_name\":\"Man in tracksuit\",\"subject_attribute\":\"Young man with short dark hair, wearing a royal-blue tracksuit with white side stripes on sleeves and pant legs, and blue-and-white athletic sneakers.\"}],\"init_frame_visual_description\":\"A man stands with his back to the camera, facing a large bright-red door set into a raw grey concrete wall. He wears a royal-blue tracksuit with white stripes running down the outer sleeves and pant legs, paired with blue-and-white athletic sneakers. His arms hang relaxed at his sides. The door features a horizontal brushed-steel push bar mounted at waist height, with a vertical latch housing on its right end. A dark grey rectangular floor mat lies centered on the smooth concrete floor at the door's base. The concrete walls show faint form-tie holes and subtle surface variation. Soft, even ambient light illuminates the scene without harsh shadows.\",\"events\":[{\"event_index\":0,\"time_range_sec\":\"0 to 5\",\"event_description\":\"The man steps forward toward the red door, raises his right hand, and presses the horizontal push bar with his palm. The bar pivots inward on its right-end housing, the door swings open into the space beyond, and the man steps through the opening.\",\"camera_motion\":[{\"time_range_sec\":\"0 to 5\",\"camera_motion\":[\"static\"]}],\"contained_actions\":[{\"time_range_sec\":\"0 to 1.5\",\"action\":\"<|Subject1|> steps forward toward the door and raises his right hand toward the push bar.\"},{\"time_range_sec\":\"1.5 to 3\",\"action\":\"<|Subject1|> presses the push bar with his right palm, causing the bar to pivot and the door to unlatch and swing inward.\"},{\"time_range_sec\":\"3 to 5\",\"action\":\"<|Subject1|> pushes the door fully open and steps through the doorway.\"}]}],\"quality\":{\"video_quality\":\"Sharp, realistic live-action with natural motion and stable form.\",\"text_logos_overlays\":null,\"artifacts\":null}}",
+          "rewrite_status": "ok",
+          "rewrite_reason": null
+        }
+      }
+    },
+    {
+      "type": "queue_update",
+      "data": {
+        "generation": [],
+        "playout": [
+          {
+            "prompt": "One continuous five-second realistic shot from the fixed camera. Keep the whole door, frame and person in view. The man opens the red door naturally using its hardware.",
+            "metadata": "",
+            "frames": 121,
+            "seconds": 5.0,
+            "seed": 42,
+            "has_starting_frame": true,
+            "ready": true,
+            "prompt_mode": "rewrite",
+            "caption": "{\"video_style\":\"Realistic live-action, one uninterrupted continuous five-second shot from a fixed camera. Clean, neutral presentation with no cuts or transitions.\",\"lighting\":\"Even, soft ambient light filling the space. The red door reads as a saturated matte surface, the concrete walls show subtle tonal variation, and the brushed-steel push bar carries a faint linear highlight.\",\"perspective_view\":\"Straight-on medium-wide shot from behind the man, keeping the full door, frame, and figure in view throughout.\",\"subjects_lifecycle\":[{\"subject_id\":\"<|Subject1|>\",\"display_name\":\"Man in tracksuit\",\"subject_attribute\":\"Young man with short dark hair, wearing a royal-blue tracksuit with white side stripes on sleeves and pant legs, and blue-and-white athletic sneakers.\"}],\"init_frame_visual_description\":\"A man stands with his back to the camera, facing a large bright-red door set into a raw grey concrete wall. He wears a royal-blue tracksuit with white stripes running down the outer sleeves and pant legs, paired with blue-and-white athletic sneakers. His arms hang relaxed at his sides. The door features a horizontal brushed-steel push bar mounted at waist height, with a vertical latch housing on its right end. A dark grey rectangular floor mat lies centered on the smooth concrete floor at the door's base. The concrete walls show faint form-tie holes and subtle surface variation. Soft, even ambient light illuminates the scene without harsh shadows.\",\"events\":[{\"event_index\":0,\"time_range_sec\":\"0 to 5\",\"event_description\":\"The man steps forward toward the red door, raises his right hand, and presses the horizontal push bar with his palm. The bar pivots inward on its right-end housing, the door swings open into the space beyond, and the man steps through the opening.\",\"camera_motion\":[{\"time_range_sec\":\"0 to 5\",\"camera_motion\":[\"static\"]}],\"contained_actions\":[{\"time_range_sec\":\"0 to 1.5\",\"action\":\"<|Subject1|> steps forward toward the door and raises his right hand toward the push bar.\"},{\"time_range_sec\":\"1.5 to 3\",\"action\":\"<|Subject1|> presses the push bar with his right palm, causing the bar to pivot and the door to unlatch and swing inward.\"},{\"time_range_sec\":\"3 to 5\",\"action\":\"<|Subject1|> pushes the door fully open and steps through the doorway.\"}]}],\"quality\":{\"video_quality\":\"Sharp, realistic live-action with natural motion and stable form.\",\"text_logos_overlays\":null,\"artifacts\":null}}",
+            "rewrite_status": "ok",
+            "rewrite_reason": null
+          }
+        ],
+        "history": []
+      }
+    },
+    {
+      "type": "state_update",
+      "data": {
+        "clip_seconds": 5.0,
+        "clip_seconds_min": 5.0,
+        "clip_seconds_max": 20.0,
+        "clip_seconds_choices": [
+          5.0,
+          6.0,
+          7.0,
+          8.0,
+          9.0,
+          10.0,
+          11.0,
+          12.0,
+          13.0,
+          14.0,
+          15.0,
+          16.0,
+          17.0,
+          18.0,
+          19.0,
+          20.0
+        ],
+        "seed": 1000,
+        "autoplay": false,
+        "flush_on_clip_end": true,
+        "aspect": "16:9",
+        "width": 1248,
+        "height": 704,
+        "playing": false,
+        "generation_queued": 0,
+        "generation_capacity": 20,
+        "playout_queued": 1,
+        "playout_capacity": 4,
+        "clips_played": 0,
+        "seconds_sent": 0.0,
+        "valid_commands": [
+          "enqueue",
+          "get_queue",
+          "get_state",
+          "move",
+          "play",
+          "pop",
+          "reset",
+          "set_autoplay",
+          "set_clip_seconds",
+          "set_flush_on_clip_end",
+          "set_seed"
+        ]
+      }
+    }
+  ],
+  "error": null,
+  "save_error": null,
+  "timings": {
+    "generate_s": 8.199806338641793,
+    "encode_s": 0.42938599083572626
+  }
+}

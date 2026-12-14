@@ -1,0 +1,222 @@
+{
+  "step": 1,
+  "files": [
+    {
+      "name": "output.mp4",
+      "content_type": "video/mp4",
+      "size": 758609
+    },
+    {
+      "name": "last_frame.png",
+      "content_type": "image/png",
+      "size": 1217721
+    }
+  ],
+  "usage": [
+    {
+      "kind": "video",
+      "track": "main_video",
+      "file": "output.mp4",
+      "duration_s": 5.041666666666667,
+      "frames": 121,
+      "fps": 24.0,
+      "width": 1248,
+      "height": 704
+    }
+  ],
+  "messages": [
+    {
+      "type": "queue_update",
+      "data": {
+        "generation": [
+          {
+            "prompt": "One five-second, real-time close-up, fixed camera, no cuts. The person opens the Coke can by steadying the can with the left hand and lifting the back ring of the silver tab with the right index finger.",
+            "metadata": "",
+            "frames": 121,
+            "seconds": 5.0,
+            "seed": 42,
+            "has_starting_frame": true,
+            "ready": false,
+            "prompt_mode": "rewrite",
+            "caption": null,
+            "rewrite_status": null,
+            "rewrite_reason": null
+          }
+        ],
+        "playout": [],
+        "history": []
+      }
+    },
+    {
+      "type": "state_update",
+      "data": {
+        "clip_seconds": 5.0,
+        "clip_seconds_min": 5.0,
+        "clip_seconds_max": 20.0,
+        "clip_seconds_choices": [
+          5.0,
+          6.0,
+          7.0,
+          8.0,
+          9.0,
+          10.0,
+          11.0,
+          12.0,
+          13.0,
+          14.0,
+          15.0,
+          16.0,
+          17.0,
+          18.0,
+          19.0,
+          20.0
+        ],
+        "seed": 1000,
+        "autoplay": false,
+        "flush_on_clip_end": true,
+        "aspect": "16:9",
+        "width": 1248,
+        "height": 704,
+        "playing": false,
+        "generation_queued": 1,
+        "generation_capacity": 20,
+        "playout_queued": 0,
+        "playout_capacity": 4,
+        "clips_played": 0,
+        "seconds_sent": 0.0,
+        "valid_commands": [
+          "enqueue",
+          "get_queue",
+          "get_state",
+          "move",
+          "pop",
+          "reset",
+          "set_autoplay",
+          "set_clip_seconds",
+          "set_flush_on_clip_end",
+          "set_seed"
+        ]
+      }
+    },
+    {
+      "type": "queue_update",
+      "data": {
+        "generation": [
+          {
+            "prompt": "One five-second, real-time close-up, fixed camera, no cuts. The person opens the Coke can by steadying the can with the left hand and lifting the back ring of the silver tab with the right index finger.",
+            "metadata": "",
+            "frames": 121,
+            "seconds": 5.0,
+            "seed": 42,
+            "has_starting_frame": true,
+            "ready": false,
+            "prompt_mode": "rewrite",
+            "caption": "{\"video_style\":\"Photorealistic close-up, real-time, one continuous fixed-camera shot with no cuts.\",\"lighting\":\"Soft neutral daylight from above, gentle highlights on the brushed aluminum lid and tab, no harsh shadows.\",\"perspective_view\":\"Tight top-down close-up framing the can's lid and both hands, centered composition.\",\"subjects_lifecycle\":[{\"subject_id\":\"<|Subject1|>\",\"display_name\":\"Left hand\",\"subject_attribute\":\"Adult hand gripping the can's red body to steady it.\"},{\"subject_id\":\"<|Subject2|>\",\"display_name\":\"Right hand\",\"subject_attribute\":\"Adult hand whose index finger lifts the tab.\"}],\"init_frame_visual_description\":\"A red Coca-Cola can with a brushed silver aluminum lid and intact ring tab sits centered on a pale grey matte surface. A left hand grips the can's lower red body from the left side, holding it steady. A right hand enters from the upper right, its index finger extended and hovering just above the rear rim of the lid near the tab. The white script Coca-Cola logo is partially visible on the can's curved side. Soft overhead light produces a broad highlight across the lid's metal.\",\"events\":[{\"event_index\":0,\"time_range_sec\":\"0 to 5\",\"event_description\":\"The right index finger descends and hooks under the raised rear edge of the silver ring tab. The finger pulls upward and backward, pivoting the tab around its front rivet. The tab's front section presses down and punctures the scored opening in the lid with a visible flex of the metal, while the ring lifts clear. The left hand remains firm, keeping the can stationary on the surface throughout. The opened hole in the lid is visible by the end of the shot.\",\"camera_motion\":[{\"time_range_sec\":\"0 to 5\",\"camera_motion\":[\"static\"]}],\"contained_actions\":[{\"time_range_sec\":\"0 to 1.5\",\"action\":\"<|Subject2|> lowers its index finger and hooks it under the rear edge of the ring tab.\"},{\"time_range_sec\":\"1.5 to 3.5\",\"action\":\"<|Subject2|> pulls the tab upward and backward, pivoting it around its rivet until the tab's front section presses down and punctures the scored lid opening.\"},{\"time_range_sec\":\"3.5 to 5\",\"action\":\"<|Subject1|> continues to hold the can steady as the opened hole in the lid becomes visible.\"}]}],\"quality\":{\"video_quality\":\"Sharp photorealistic close-up, natural skin and metal detail, stable throughout.\",\"text_logos_overlays\":null,\"artifacts\":null}}",
+            "rewrite_status": "ok",
+            "rewrite_reason": null
+          }
+        ],
+        "playout": [],
+        "history": []
+      }
+    },
+    {
+      "type": "clip_generated",
+      "data": {
+        "clip": {
+          "prompt": "One five-second, real-time close-up, fixed camera, no cuts. The person opens the Coke can by steadying the can with the left hand and lifting the back ring of the silver tab with the right index finger.",
+          "metadata": "",
+          "frames": 121,
+          "seconds": 5.0,
+          "seed": 42,
+          "has_starting_frame": true,
+          "ready": true,
+          "prompt_mode": "rewrite",
+          "caption": "{\"video_style\":\"Photorealistic close-up, real-time, one continuous fixed-camera shot with no cuts.\",\"lighting\":\"Soft neutral daylight from above, gentle highlights on the brushed aluminum lid and tab, no harsh shadows.\",\"perspective_view\":\"Tight top-down close-up framing the can's lid and both hands, centered composition.\",\"subjects_lifecycle\":[{\"subject_id\":\"<|Subject1|>\",\"display_name\":\"Left hand\",\"subject_attribute\":\"Adult hand gripping the can's red body to steady it.\"},{\"subject_id\":\"<|Subject2|>\",\"display_name\":\"Right hand\",\"subject_attribute\":\"Adult hand whose index finger lifts the tab.\"}],\"init_frame_visual_description\":\"A red Coca-Cola can with a brushed silver aluminum lid and intact ring tab sits centered on a pale grey matte surface. A left hand grips the can's lower red body from the left side, holding it steady. A right hand enters from the upper right, its index finger extended and hovering just above the rear rim of the lid near the tab. The white script Coca-Cola logo is partially visible on the can's curved side. Soft overhead light produces a broad highlight across the lid's metal.\",\"events\":[{\"event_index\":0,\"time_range_sec\":\"0 to 5\",\"event_description\":\"The right index finger descends and hooks under the raised rear edge of the silver ring tab. The finger pulls upward and backward, pivoting the tab around its front rivet. The tab's front section presses down and punctures the scored opening in the lid with a visible flex of the metal, while the ring lifts clear. The left hand remains firm, keeping the can stationary on the surface throughout. The opened hole in the lid is visible by the end of the shot.\",\"camera_motion\":[{\"time_range_sec\":\"0 to 5\",\"camera_motion\":[\"static\"]}],\"contained_actions\":[{\"time_range_sec\":\"0 to 1.5\",\"action\":\"<|Subject2|> lowers its index finger and hooks it under the rear edge of the ring tab.\"},{\"time_range_sec\":\"1.5 to 3.5\",\"action\":\"<|Subject2|> pulls the tab upward and backward, pivoting it around its rivet until the tab's front section presses down and punctures the scored lid opening.\"},{\"time_range_sec\":\"3.5 to 5\",\"action\":\"<|Subject1|> continues to hold the can steady as the opened hole in the lid becomes visible.\"}]}],\"quality\":{\"video_quality\":\"Sharp photorealistic close-up, natural skin and metal detail, stable throughout.\",\"text_logos_overlays\":null,\"artifacts\":null}}",
+          "rewrite_status": "ok",
+          "rewrite_reason": null
+        }
+      }
+    },
+    {
+      "type": "queue_update",
+      "data": {
+        "generation": [],
+        "playout": [
+          {
+            "prompt": "One five-second, real-time close-up, fixed camera, no cuts. The person opens the Coke can by steadying the can with the left hand and lifting the back ring of the silver tab with the right index finger.",
+            "metadata": "",
+            "frames": 121,
+            "seconds": 5.0,
+            "seed": 42,
+            "has_starting_frame": true,
+            "ready": true,
+            "prompt_mode": "rewrite",
+            "caption": "{\"video_style\":\"Photorealistic close-up, real-time, one continuous fixed-camera shot with no cuts.\",\"lighting\":\"Soft neutral daylight from above, gentle highlights on the brushed aluminum lid and tab, no harsh shadows.\",\"perspective_view\":\"Tight top-down close-up framing the can's lid and both hands, centered composition.\",\"subjects_lifecycle\":[{\"subject_id\":\"<|Subject1|>\",\"display_name\":\"Left hand\",\"subject_attribute\":\"Adult hand gripping the can's red body to steady it.\"},{\"subject_id\":\"<|Subject2|>\",\"display_name\":\"Right hand\",\"subject_attribute\":\"Adult hand whose index finger lifts the tab.\"}],\"init_frame_visual_description\":\"A red Coca-Cola can with a brushed silver aluminum lid and intact ring tab sits centered on a pale grey matte surface. A left hand grips the can's lower red body from the left side, holding it steady. A right hand enters from the upper right, its index finger extended and hovering just above the rear rim of the lid near the tab. The white script Coca-Cola logo is partially visible on the can's curved side. Soft overhead light produces a broad highlight across the lid's metal.\",\"events\":[{\"event_index\":0,\"time_range_sec\":\"0 to 5\",\"event_description\":\"The right index finger descends and hooks under the raised rear edge of the silver ring tab. The finger pulls upward and backward, pivoting the tab around its front rivet. The tab's front section presses down and punctures the scored opening in the lid with a visible flex of the metal, while the ring lifts clear. The left hand remains firm, keeping the can stationary on the surface throughout. The opened hole in the lid is visible by the end of the shot.\",\"camera_motion\":[{\"time_range_sec\":\"0 to 5\",\"camera_motion\":[\"static\"]}],\"contained_actions\":[{\"time_range_sec\":\"0 to 1.5\",\"action\":\"<|Subject2|> lowers its index finger and hooks it under the rear edge of the ring tab.\"},{\"time_range_sec\":\"1.5 to 3.5\",\"action\":\"<|Subject2|> pulls the tab upward and backward, pivoting it around its rivet until the tab's front section presses down and punctures the scored lid opening.\"},{\"time_range_sec\":\"3.5 to 5\",\"action\":\"<|Subject1|> continues to hold the can steady as the opened hole in the lid becomes visible.\"}]}],\"quality\":{\"video_quality\":\"Sharp photorealistic close-up, natural skin and metal detail, stable throughout.\",\"text_logos_overlays\":null,\"artifacts\":null}}",
+            "rewrite_status": "ok",
+            "rewrite_reason": null
+          }
+        ],
+        "history": []
+      }
+    },
+    {
+      "type": "state_update",
+      "data": {
+        "clip_seconds": 5.0,
+        "clip_seconds_min": 5.0,
+        "clip_seconds_max": 20.0,
+        "clip_seconds_choices": [
+          5.0,
+          6.0,
+          7.0,
+          8.0,
+          9.0,
+          10.0,
+          11.0,
+          12.0,
+          13.0,
+          14.0,
+          15.0,
+          16.0,
+          17.0,
+          18.0,
+          19.0,
+          20.0
+        ],
+        "seed": 1000,
+        "autoplay": false,
+        "flush_on_clip_end": true,
+        "aspect": "16:9",
+        "width": 1248,
+        "height": 704,
+        "playing": false,
+        "generation_queued": 0,
+        "generation_capacity": 20,
+        "playout_queued": 1,
+        "playout_capacity": 4,
+        "clips_played": 0,
+        "seconds_sent": 0.0,
+        "valid_commands": [
+          "enqueue",
+          "get_queue",
+          "get_state",
+          "move",
+          "play",
+          "pop",
+          "reset",
+          "set_autoplay",
+          "set_clip_seconds",
+          "set_flush_on_clip_end",
+          "set_seed"
+        ]
+      }
+    }
+  ],
+  "error": null,
+  "save_error": null,
+  "timings": {
+    "generate_s": 8.18390973797068,
+    "encode_s": 0.4691882412880659
+  }
+}
